@@ -2,15 +2,15 @@ Origin: Termux-user-repository tur-packages
 Label: Termux-user-repository tur-packages
 Suite: tur-packages
 Codename: tur-packages
-Date: Sat, 28 Nov 2026 16:07:03 +0000
+Date: Sat, 28 Nov 2026 23:56:49 +0000
 Architectures: aarch64 arm i686 x86_64
 Components: tur tur-on-device tur-hacking tur-continuous tur-multilib tur-nightly 
 Description: Created with love for Termux community
 MD5:
- 0a05d04ff07f02dadb49d78ed6f2d3e8 99862 tur/binary-x86_64/Packages.gz
- 8559fc355698bb434b921ec3798fc41d 303542 tur/binary-x86_64/Packages
- b29c8882b7d2c8c049dfc87d10c9ef15 100752 tur/binary-aarch64/Packages.gz
- 017982f98d614c7222685def38fe9b9d 307856 tur/binary-aarch64/Packages
+ 272f877ba098647c0d8e412538f4ecf9 99863 tur/binary-x86_64/Packages.gz
+ 46a70342677593f85129fcd26fa00c6b 303542 tur/binary-x86_64/Packages
+ ac357a1a5bc5cb5a08494f8e7525974e 100753 tur/binary-aarch64/Packages.gz
+ 364ddb528b6e889eac2245328327e008 307856 tur/binary-aarch64/Packages
  5e17094adac2fabf726db2f8d9645afc 93541 tur/binary-i686/Packages.gz
  295ace21bdb40779a224476bac7be706 287653 tur/binary-i686/Packages
  4872887b13f9e47a8db05d0f0517b198 95716 tur/binary-arm/Packages.gz
@@ -56,10 +56,10 @@ MD5:
  0b9912c874ac309d8db1c7b4ec544ea1 2194 tur-nightly/binary-arm/Packages.gz
  c4c0ad144bddef0d63ef1c3fc5dc12be 7892 tur-nightly/binary-arm/Packages
 SHA1:
- 8d24f071cf5e7ed0e0e4ad2ab33e7ad9e3b604fe 99862 tur/binary-x86_64/Packages.gz
- a3cf4acc779bdbd14ac8851fc04e3015246a91e8 303542 tur/binary-x86_64/Packages
- 11aa5b3ed8c57e2c925e3a1dfd5dfa32ae036525 100752 tur/binary-aarch64/Packages.gz
- 92a2797af1238fa00eff451c380cdef47df74da2 307856 tur/binary-aarch64/Packages
+ ae281f1dd9bbce43ea2bf4f855a0a31bca3709dd 99863 tur/binary-x86_64/Packages.gz
+ 8d6749a9b54530f37bf8bbce32e313df172ad972 303542 tur/binary-x86_64/Packages
+ 4473405dda1f347a99cfc1d14136ca0514f88bd6 100753 tur/binary-aarch64/Packages.gz
+ 07baac77f2291f09732b657bd087d175e1dc92f5 307856 tur/binary-aarch64/Packages
  73c3b7afb993610d702b1b67e20e99343af4f6e0 93541 tur/binary-i686/Packages.gz
  d9d0dcb949a82c7dc06b564a1b2db6b025bac0a5 287653 tur/binary-i686/Packages
  f6c6afee465de8cfb323c6a172f8cb00ffe269bb 95716 tur/binary-arm/Packages.gz
@@ -105,10 +105,10 @@ SHA1:
  5f3b20d731d8dab1af5259dbd04428ec7c306bd2 2194 tur-nightly/binary-arm/Packages.gz
  9278e1fe121c5cfe255f5fb46f8b91ad64e53f23 7892 tur-nightly/binary-arm/Packages
 SHA256:
- 38fa2e2e80e5de7e32e9b6ddf0b414b3f1a8b707dc8305423eb281f24f02581c 99862 tur/binary-x86_64/Packages.gz
- 3d1e795e476ba5fcaa62d12e991fb7bf116a494a46f2fc18c25551bf99ba9d0b 303542 tur/binary-x86_64/Packages
- fa481a805dfce4dc93875b277412ff4acc3b963b726ceccda0920c41709ccaf9 100752 tur/binary-aarch64/Packages.gz
- 9df145a64bd0f8399a3e4529c5a2c20fa2081cfa1d9294d947001c995b8c4dbb 307856 tur/binary-aarch64/Packages
+ a99a80954a331ac1626bc9d59165447bdfb034dcb9f29a79ab27bf438e150829 99863 tur/binary-x86_64/Packages.gz
+ ae40b2f09a158f616649b8ed5ae3c9ceb77d676c708819e3170f7326cb304f02 303542 tur/binary-x86_64/Packages
+ 3cb14ba816d36cfea0b20050437a3d570edee2302aa79f5a3d9c2adc792b45a8 100753 tur/binary-aarch64/Packages.gz
+ eb5412a4cda35f5c619f32edfe1cfb21f6394dd3710b0d1184bd082ee2b0fe6e 307856 tur/binary-aarch64/Packages
  246e97fb23ba787afbb8a3e96a1ee780e3230711c5105cde02298cbb1825dead 93541 tur/binary-i686/Packages.gz
  191fc17538e68c11f5cb46840bb8b9bcd09b4268c6d76adbdd3c9c056b478877 287653 tur/binary-i686/Packages
  5e2d8819d314b392cd0149f81c3bd3142782fa85a9722b883f0b144549845f3d 95716 tur/binary-arm/Packages.gz
@@ -154,10 +154,10 @@ SHA256:
  0c6f624634e29dcbe1c399794e7c2c11f2d15b3fbaabe743ea464955e6c29ba2 2194 tur-nightly/binary-arm/Packages.gz
  6fb7214e27bcba8941204e3df83a301525a5e558c4909b9144e3e20ebeb61871 7892 tur-nightly/binary-arm/Packages
 SHA512:
- 1f49d31b55749c12fbfe3af13ca17c0c38c139d890cde76c930287721f5308b8563f178e55d3852050273560e8509e955efad7f9f30b3c26aff17a8e614de287 99862 tur/binary-x86_64/Packages.gz
- 7f221c79933457e4379e9050268255032548fcdc9a45e5fefb506cd3580c722bf21ab80fda2cef4fc768fc1e23cfd6933200f6a83b18e656a1f27f9d5b01cc27 303542 tur/binary-x86_64/Packages
- a7ccf63f08379d1f485a76b79671f7dd330f9ebb39440ae518bb0e194ceb9c75dca194a9176e742b14887065f12cbae5b2096728ef41e70aaa509ee1b2c72083 100752 tur/binary-aarch64/Packages.gz
- ce68f3e30ffa1f96d1d387aedd2316939d5b896541df210a280f3b42ab112bf3bea84168be8cd733bf292df5f20f00f1c18bf1f7e8f609af65887d143e8307fb 307856 tur/binary-aarch64/Packages
+ bb4a4d6ea090f3b3418d69a8f816a5fe02faa639a9a229e764c791dedccb9cc6610353022564692882e21b971239ded481503cca886e81fedbd5bd6b77319506 99863 tur/binary-x86_64/Packages.gz
+ 9fa266140dd5d843159326154691b3887f9862db61dd2c1d3518faf4ef44fb510055c35223c1e3af68780aeb00e0919b5941d0771282fcd80c2e757b90913509 303542 tur/binary-x86_64/Packages
+ 98adf0732d0aaf3b5fc1536d55dd2af5b1ab401c105eb62fa269cf8a654514c5410df99888a533bd019bf72962c7f0ea7da0950cb9786bac699264329978454b 100753 tur/binary-aarch64/Packages.gz
+ 14d6e07951ce9cb3788f5c4286f56a9b9c84f1cfcfb024fab89b70faac2f15206c6ab455c39f81d27ef7f0767d80b2c1f4a7a2d2f6066d333f411595505526ee 307856 tur/binary-aarch64/Packages
  44e8f75fc1b132f5772532a79bfe623d8dc71da273e101b930d48904ea2bba0d8ee7d44c0c033e0244b7e278234d07e7c8d289bc67eb180c4f9810d2768e63d7 93541 tur/binary-i686/Packages.gz
  753dd54bedf268a40b00aa638d33b1cfaa1fe4995ffadb3aa752b13759f99b1717838354ca443a661d8cac9ae0e9058ee080c0c7fa4d0f05e3811ce2422f4571 287653 tur/binary-i686/Packages
  69b557c3ab7f89765fc0438b1457b5d4c04f1c9e9953241797300488ac2ff838c7267177d4b7df0e9e7642a0dbe7d0e5fff47f9eb7b84514877ef9dcc39ea798 95716 tur/binary-arm/Packages.gz
