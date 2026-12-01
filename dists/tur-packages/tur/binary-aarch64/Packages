@@ -5004,6 +5004,21 @@ SHA256: 05d18f80dc5b13b7dc58306bea02d62a0bb4deda2e2eef1d7612c538e3e7b2d5
 Homepage: https://playit.gg
 Description: playit is a global proxy that allows anyone to host a server without port forwarding.
 
+Package: ppsspp
+Version: 1.20.4
+Architecture: aarch64
+Maintainer: @CosmyBeyondStars
+Installed-Size: 39160
+Depends: ffmpeg, fontconfig, glew, libcpufeatures, libcurl, libpng, libsnappy, libzip, miniupnpc, rapidjson, sdl2, sdl2-ttf, spirv-tools, zlib, zstd
+Recommends: spirv-cross
+Filename: pool/tur/ppsspp_1.20.4_aarch64.deb
+Size: 14541696
+MD5sum: f5e6610f8c69711a2504d624a4f4f0c4
+SHA1: fcc8b5d9d638dd472d155f73920c49e2e7a52eb7
+SHA256: e528968350f5070801c1d9844f7c08912a5057434218921759f241b21971ff9e
+Homepage: https://www.ppsspp.org/
+Description: PlayStation Portable emulator
+
 Package: pybind11
 Version: 2.13.6-2
 Architecture: aarch64
