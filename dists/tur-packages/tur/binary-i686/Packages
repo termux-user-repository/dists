@@ -3422,6 +3422,24 @@ SHA256: c7185a2c62a79aa9d4857da1a1e9a845d09663ef75a3d08e89e6460a11e6ba0b
 Homepage: https://www.mesa3d.org
 Description: An open-source implementation of the OpenGL specification
 
+Package: mfac-mesa
+Version: 27.0.0-devel-20261129-0
+Architecture: i686
+Maintainer: @lfdevs
+Installed-Size: 13796
+Depends: libandroid-shmem, libc++, libdrm, libglvnd, libllvm (<< 22), libwayland, libx11, libxext, libxfixes, libxshmfence, libxxf86vm, ncurses, vulkan-loader, zlib, zstd
+Conflicts: libmesa, mesa, mesa-vulkan-icd-freedreno, mesa-vulkan-icd-freedreno-dri3, mesa-zink, mesa-zink-vulkan-icd-freedreno, ndk-sysroot (<= 25b), osmesa
+Breaks: osmesa, osmesa-demos
+Replaces: libmesa, mesa, mesa-vulkan-icd-freedreno, mesa-vulkan-icd-freedreno-dri3, mesa-zink, mesa-zink-vulkan-icd-freedreno, osmesa
+Provides: mesa, mesa-vulkan-icd-freedreno, mesa-vulkan-icd-freedreno-dri3, mesa-zink, mesa-zink-vulkan-icd-freedreno
+Filename: pool/tur/mfac-mesa_27.0.0-devel-20261129-0_i686.deb
+Size: 3486272
+MD5sum: 66dc17653fceea6fd8570c0f66ed9f8e
+SHA1: e25a450265c4928084f4fdd763119cd36ceeb21b
+SHA256: 23033e1141cb772c1a60c81ad20d758006cbb51380d001c5eb69cbfea44940b1
+Homepage: https://github.com/lfdevs/mesa-for-android-container
+Description: A Mesa fork that adds the Freedreno KGSL backend and Anland support
+
 Package: mlir-16
 Version: 1:16.0.6-1
 Architecture: i686

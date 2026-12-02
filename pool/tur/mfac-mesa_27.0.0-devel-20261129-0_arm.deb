@@ -1,0 +1,18 @@
+Package: mfac-mesa
+Version: 27.0.0-devel-20261129-0
+Architecture: arm
+Maintainer: @lfdevs
+Installed-Size: 17432
+Depends: libandroid-shmem, libc++, libdrm, libglvnd, libllvm (<< 22), libwayland, libx11, libxext, libxfixes, libxshmfence, libxxf86vm, ncurses, vulkan-loader, zlib, zstd
+Conflicts: libmesa, mesa, mesa-vulkan-icd-freedreno, mesa-vulkan-icd-freedreno-dri3, mesa-zink, mesa-zink-vulkan-icd-freedreno, ndk-sysroot (<= 25b), osmesa
+Breaks: osmesa, osmesa-demos
+Replaces: libmesa, mesa, mesa-vulkan-icd-freedreno, mesa-vulkan-icd-freedreno-dri3, mesa-zink, mesa-zink-vulkan-icd-freedreno, osmesa
+Provides: mesa, mesa-vulkan-icd-freedreno, mesa-vulkan-icd-freedreno-dri3, mesa-zink, mesa-zink-vulkan-icd-freedreno
+Filename: pool/tur/mfac-mesa_27.0.0-devel-20261129-0_arm.deb
+Size: 4753304
+MD5sum: c38339b8cf1dac702b1c4e03f1cf9b7b
+SHA1: e04e03f8de94b54ed3d1c8ad6056eb7e597df5e5
+SHA256: 04e171c26fa780d09a5dd60bb97f42d2225d770af973fe8755a1efc2a644fbf0
+Homepage: https://github.com/lfdevs/mesa-for-android-container
+Description: A Mesa fork that adds the Freedreno KGSL backend and Anland support
+
