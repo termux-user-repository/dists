@@ -3972,21 +3972,31 @@ SHA256: e790ea75920ba74b20aebd438477cedd51f04404680c98f25b0d21f48ada32ff
 Homepage: https://www.mesa3d.org
 Description: An open-source implementation of the OpenGL specification
 
-Package: mfac-mesa
-Version: 27.0.0-devel-20261129-0
+Package: mfac-mesa-global
+Version: 27.0.0-devel-20261129-1
 Architecture: aarch64
 Maintainer: @lfdevs
-Installed-Size: 22992
+Installed-Size: 36
+Depends: mfac-mesa (= 27.0.0-devel-20261129-1)
+Filename: pool/tur/mfac-mesa-global_27.0.0-devel-20261129-1_aarch64.deb
+Size: 1236
+MD5sum: 72e70e7d2a32e0fec6e319a477990dc5
+SHA1: c93586b4b57bf53d636b2f118ed394cf060f0c38
+SHA256: f55a646ffdb098fb6763abf24698e72c3e76df538cec82b52a7c196ebb4a07fa
+Homepage: https://github.com/lfdevs/mesa-for-android-container
+Description: Enable mfac-mesa globally
+
+Package: mfac-mesa
+Version: 27.0.0-devel-20261129-1
+Architecture: aarch64
+Maintainer: @lfdevs
+Installed-Size: 23144
 Depends: libandroid-shmem, libc++, libdrm, libglvnd, libllvm (<< 22), libwayland, libx11, libxext, libxfixes, libxshmfence, libxxf86vm, ncurses, vulkan-loader, zlib, zstd
-Conflicts: libmesa, mesa, mesa-vulkan-icd-freedreno, mesa-vulkan-icd-freedreno-dri3, mesa-zink, mesa-zink-vulkan-icd-freedreno, ndk-sysroot (<= 25b), osmesa
-Breaks: osmesa, osmesa-demos
-Replaces: libmesa, mesa, mesa-vulkan-icd-freedreno, mesa-vulkan-icd-freedreno-dri3, mesa-zink, mesa-zink-vulkan-icd-freedreno, osmesa
-Provides: mesa, mesa-vulkan-icd-freedreno, mesa-vulkan-icd-freedreno-dri3, mesa-zink, mesa-zink-vulkan-icd-freedreno
-Filename: pool/tur/mfac-mesa_27.0.0-devel-20261129-0_aarch64.deb
-Size: 5374872
-MD5sum: 35fa1b69be813a83afb255f234555e92
-SHA1: ef383f7d2fd7f79c440c6c04abb1a1a450a1938b
-SHA256: 3ebcb0e57aa471ec5a7303e246692a37eccbdb3720bd04e69f9aabef06b8f162
+Filename: pool/tur/mfac-mesa_27.0.0-devel-20261129-1_aarch64.deb
+Size: 5394060
+MD5sum: 0f5f3dcdc84dc34d7f2ea017e470d3ad
+SHA1: ecc4f41e4070c4502660a04a9a6b4b855f85f20f
+SHA256: 38ff90eb8e0af56f66ed9f63b16242e2a596eccea1cdc3ff7b69888f0e97e7b8
 Homepage: https://github.com/lfdevs/mesa-for-android-container
 Description: A Mesa fork that adds the Freedreno KGSL backend and Anland support
 
