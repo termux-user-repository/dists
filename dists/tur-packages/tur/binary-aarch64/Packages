@@ -6076,6 +6076,21 @@ SHA256: a38cd576004f3fac42775b64247a6175c0f2cc4b0b34ef529664add46ed3441d
 Homepage: https://github.com/mpimd-csc/qrupdate-ng
 Description: A Library for Fast Updating of QR and Cholesky Decompositions.
 
+Package: quakespasm
+Version: 0.97.0
+Architecture: aarch64
+Maintainer: @IntinteDAO
+Installed-Size: 1484
+Depends: libflac, libmpg123, libogg, libvorbis, libxmp, opengl, opusfile, sdl2 | sdl2-compat
+Recommends: librequake
+Filename: pool/tur/quakespasm_0.97.0_aarch64.deb
+Size: 424644
+MD5sum: d97549f1307ac0b687a76a75b503714d
+SHA1: 6a32a79794d4fd78988ba8d0df44ff03eaf06dff
+SHA256: ce0cce25b4731be44469710e364d5010a5a63f9438810c2544c396a99e08572a
+Homepage: https://quakespasm.sourceforge.net/
+Description: A modern cross-platform Quake 1 engine based on FitzQuake
+
 Package: ramfs
 Version: 2015.01.12
 Architecture: aarch64
@@ -7093,6 +7108,21 @@ SHA256: 0a598070a4d68d2977d77d80c32c626abdb58c09e07981599a69a75ed7081c96
 Homepage: https://virgil3d.github.io/
 Description: A virtual 3D GPU for use inside qemu virtual machines
 
+Package: vkquake
+Version: 1.37.0
+Architecture: aarch64
+Maintainer: @IntinteDAO
+Installed-Size: 2400
+Depends: libandroid-execinfo, libflac, libmpg123, libogg, libopus, libvorbis, opusfile, sdl3, vulkan-loader
+Recommends: librequake
+Filename: pool/tur/vkquake_1.37.0_aarch64.deb
+Size: 855040
+MD5sum: 61bb9e3417eaf530edddfdaaaa15e38f
+SHA1: 163da2bf199bb2ff3a25c54f9c616eac40fcb94c
+SHA256: ef203af3565d10d56011e31624a34a303464b68cdc6bb7a24c977e0ef1767f5c
+Homepage: https://github.com/Novum/vkQuake
+Description: Vulkan Quake port based on QuakeSpasm
+
 Package: vomit
 Version: 0.4.0
 Architecture: aarch64
@@ -7916,6 +7946,20 @@ SHA1: c0dde379b471d69e79a06ece96803d86d93518ca
 SHA256: 9c36170064ae4e589f8749a66842d13e05a4a7e973fe9ffb92c840c81a8e47b5
 Homepage: https://github.com/ximimoments/katifetch
 Description: A cross-platform system information tool written in Bash
+
+Package: librequake
+Version: 0.09~beta
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 243800
+Depends: quakespasm | vkquake
+Filename: pool/tur/librequake_0.09.beta_all.deb
+Size: 94228644
+MD5sum: 4c9e5b27dfcaac730d6dec66a73c9265
+SHA1: c86e1b22f2e76d671cf3343a420285213907a97f
+SHA256: 766fdedbe8a5f2ec67096467c1f6d93329c94c51c8c7438d2f2d983e579a200f
+Homepage: https://librequake.queer.sh/
+Description: Complete, free content replacement for Quake 1
 
 Package: lure-of-the-temptress
 Version: 1.1

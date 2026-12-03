@@ -1,17 +1,17 @@
-Package: qemu-system-arm-10
-Version: 10.2.1-1
-Architecture: arm
+Package: qemu-system-ppc-10
+Version: 10.2.1-2
+Architecture: i686
 Maintainer: @termux
-Installed-Size: 15476
+Installed-Size: 10636
 Depends: alsa-lib, dtc, gdk-pixbuf, glib, jack2, gtk3, libbz2, libcairo, libcurl, libdw, libepoxy, libgmp, libgnutls, libiconv, libjpeg-turbo, liblzo, libnettle, libnfs, libpixman, libpng, libslirp, libspice-server, libssh, libusb, libusbredir, libx11, mesa, ncurses, pulseaudio, qemu-common-10, resolv-conf, sdl2 | sdl2-compat, sdl2-image, virglrenderer, zlib, zstd
-Breaks: qemu-system-arm-headless, qemu-system-arm
-Replaces: qemu-system-arm-headless, qemu-system-arm
-Provides: qemu-system-arm-headless, qemu-system-arm
-Filename: pool/tur/qemu-system-arm-10_10.2.1-1_arm.deb
-Size: 2840520
-MD5sum: 4fa897e386a9d0b4ffbfa10246eea0ad
-SHA1: 510b921fbb41cf864895251e479e38cbb8802bbb
-SHA256: e54d73e3c9493d7084b52ffa1620713c102b8ebf4054efd7dc47ee5d06340184
+Breaks: qemu-system-ppc-headless, qemu-system-ppc
+Replaces: qemu-system-ppc-headless, qemu-system-ppc
+Provides: qemu-system-ppc-headless, qemu-system-ppc
+Filename: pool/tur/qemu-system-ppc-10_10.2.1-2_i686.deb
+Size: 2732948
+MD5sum: 3a6f165369741a74e856d0beb337db45
+SHA1: 4bcb6d6533ea0e2209b8738254d5473bbbbea7cd
+SHA256: d35433b7a7099f7e4280fd73ea46e4a89f79bc342be2f2f288ae31073aaef470
 Homepage: https://www.qemu.org
 Description: A generic and open source machine emulator and virtualizer (headless)
 

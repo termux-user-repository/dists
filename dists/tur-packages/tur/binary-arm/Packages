@@ -5424,7 +5424,7 @@ Homepage: https://python.org/
 Description: Python 3 programming language intended to enable clear programs
 
 Package: qemu-common-10
-Version: 10.2.1-1
+Version: 10.2.1-2
 Architecture: arm
 Maintainer: @termux
 Installed-Size: 347904
@@ -5432,11 +5432,11 @@ Depends: glib, libbz2, libcap-ng, libcurl, libgmp, libgnutls, libnettle, libnfs,
 Breaks: qemu-system-x86-64 (<< 1:8.0.0), qemu-system-x86-64-headless (<< 1:8.0.0), qemu-common
 Replaces: qemu-system-x86-64 (<< 1:8.0.0), qemu-system-x86-64-headless (<< 1:8.0.0), qemu-common
 Provides: qemu-common
-Filename: pool/tur/qemu-common-10_10.2.1-1_arm.deb
-Size: 20987312
-MD5sum: e5f42ad92e598c71d71ced0ee33790ef
-SHA1: cbac79641609251060a4e5acfcbd69d1b4c5b2bc
-SHA256: 5858aa2dd3d237af28b5895431b36b93a1f32d49c6ec6dc3b0204fa9c6b6e95b
+Filename: pool/tur/qemu-common-10_10.2.1-2_arm.deb
+Size: 20987996
+MD5sum: 412e5a802b145886653544e5dda6eae4
+SHA1: 6d90a4d5025ab7c2f2eb3ea9ad21fd5a02c74e7c
+SHA256: 6ae5fe30bd9a4bd9f62df2673a96725c3629bfd0d21451cc562ba17d99b8a3bb
 Homepage: https://www.qemu.org
 Description: A set common files used by the QEMU emulators
 
@@ -5458,7 +5458,7 @@ Homepage: https://www.qemu.org
 Description: A generic and open source machine emulator and virtualizer
 
 Package: qemu-system-arm-10
-Version: 10.2.1-1
+Version: 10.2.1-2
 Architecture: arm
 Maintainer: @termux
 Installed-Size: 15476
@@ -5466,59 +5466,59 @@ Depends: alsa-lib, dtc, gdk-pixbuf, glib, jack2, gtk3, libbz2, libcairo, libcurl
 Breaks: qemu-system-arm-headless, qemu-system-arm
 Replaces: qemu-system-arm-headless, qemu-system-arm
 Provides: qemu-system-arm-headless, qemu-system-arm
-Filename: pool/tur/qemu-system-arm-10_10.2.1-1_arm.deb
-Size: 2840520
-MD5sum: 4fa897e386a9d0b4ffbfa10246eea0ad
-SHA1: 510b921fbb41cf864895251e479e38cbb8802bbb
-SHA256: e54d73e3c9493d7084b52ffa1620713c102b8ebf4054efd7dc47ee5d06340184
+Filename: pool/tur/qemu-system-arm-10_10.2.1-2_arm.deb
+Size: 2839160
+MD5sum: a013b7e760e4891496d3f7f1ae997d52
+SHA1: 7d09635656264c3ab728a17bcb922fa47dd8d0d4
+SHA256: e2e388f534c3b54d84a74afb32227e6b0ca653e3689c1dba5859e91fff9797c3
 Homepage: https://www.qemu.org
 Description: A generic and open source machine emulator and virtualizer (headless)
 
 Package: qemu-system-i386-10
-Version: 10.2.1-1
+Version: 10.2.1-2
 Architecture: arm
 Maintainer: @termux
 Installed-Size: 16380
 Depends: alsa-lib, dtc, gdk-pixbuf, glib, jack2, gtk3, libbz2, libcairo, libcurl, libdw, libepoxy, libgmp, libgnutls, libiconv, libjpeg-turbo, liblzo, libnettle, libnfs, libpixman, libpng, libslirp, libspice-server, libssh, libusb, libusbredir, libx11, mesa, ncurses, pulseaudio, qemu-common-10, resolv-conf, sdl2 | sdl2-compat, sdl2-image, virglrenderer, zlib, zstd
-Filename: pool/tur/qemu-system-i386-10_10.2.1-1_arm.deb
-Size: 2737176
-MD5sum: 48f7b6ad0e247cb400f57918dfb31ce9
-SHA1: 45f984bb1e770729bf361b199ef1ba663854902f
-SHA256: 30bb1b71df207711a6978f419450f96137228314feff9b10d4f82e87bb905304
+Filename: pool/tur/qemu-system-i386-10_10.2.1-2_arm.deb
+Size: 2737100
+MD5sum: 20af169cd72f6d438049b4f8cfe9460d
+SHA1: 354ce818c934bbbccfbae839223f3cc93b18fb3d
+SHA256: d312854b79c8f48d65bcec8a6c246f9b1999c7426f840a1f76fb94f127142f37
 Homepage: https://www.qemu.org
 Description: A generic and open source machine emulator and virtualizer
 
 Package: qemu-system-m68k-10
-Version: 10.2.1-1
+Version: 10.2.1-2
 Architecture: arm
 Maintainer: @termux
-Installed-Size: 4776
+Installed-Size: 4772
 Depends: alsa-lib, dtc, gdk-pixbuf, glib, jack2, gtk3, libbz2, libcairo, libcurl, libdw, libepoxy, libgmp, libgnutls, libiconv, libjpeg-turbo, liblzo, libnettle, libnfs, libpixman, libpng, libslirp, libspice-server, libssh, libusb, libusbredir, libx11, mesa, ncurses, pulseaudio, qemu-common-10, resolv-conf, sdl2 | sdl2-compat, sdl2-image, virglrenderer, zlib, zstd
 Breaks: qemu-system-m68k-headless, qemu-system-m68k
 Replaces: qemu-system-m68k-headless, qemu-system-m68k
 Provides: qemu-system-m68k-headless, qemu-system-m68k
-Filename: pool/tur/qemu-system-m68k-10_10.2.1-1_arm.deb
-Size: 1636936
-MD5sum: cea12fb2a3d75cf73c5025ff511e90af
-SHA1: 02fb4b916a5d14fb275118752be95d5f7e556768
-SHA256: f00c0986aee79769d2755b7dad44f1d2d18bf57c99d8628cb4a37d8f6facdb40
+Filename: pool/tur/qemu-system-m68k-10_10.2.1-2_arm.deb
+Size: 1636528
+MD5sum: 1af4ee8b588a2e7175e7b859d71c9ed3
+SHA1: 05501c10103e64aee9ae2f66d5efa7402fb27526
+SHA256: c18797d7c28d952204804cc1584ee1be70f2b59a8b45a9d0ec68f33708be6166
 Homepage: https://www.qemu.org
 Description: A generic and open source machine emulator and virtualizer (headless)
 
 Package: qemu-system-ppc-10
-Version: 10.2.1-1
+Version: 10.2.1-2
 Architecture: arm
 Maintainer: @termux
-Installed-Size: 7852
+Installed-Size: 7848
 Depends: alsa-lib, dtc, gdk-pixbuf, glib, jack2, gtk3, libbz2, libcairo, libcurl, libdw, libepoxy, libgmp, libgnutls, libiconv, libjpeg-turbo, liblzo, libnettle, libnfs, libpixman, libpng, libslirp, libspice-server, libssh, libusb, libusbredir, libx11, mesa, ncurses, pulseaudio, qemu-common-10, resolv-conf, sdl2 | sdl2-compat, sdl2-image, virglrenderer, zlib, zstd
 Breaks: qemu-system-ppc-headless, qemu-system-ppc
 Replaces: qemu-system-ppc-headless, qemu-system-ppc
 Provides: qemu-system-ppc-headless, qemu-system-ppc
-Filename: pool/tur/qemu-system-ppc-10_10.2.1-1_arm.deb
-Size: 2314220
-MD5sum: 0b6c7f79eadb17ee2aa4b579e2e2ceb1
-SHA1: 2701493a1929571e96ccdf9973c9b1c9b2e912da
-SHA256: 9881c3bb8d6bcfe9c57f0a4059c485f9b3c356d74c78dfccbcc3ec9200651ee2
+Filename: pool/tur/qemu-system-ppc-10_10.2.1-2_arm.deb
+Size: 2311192
+MD5sum: 14559d5f3629381882bceac9bd85d262
+SHA1: 96d4017cf473936411bc6b069e3060c06d190744
+SHA256: f0b2d5804eb690171a789636af8e12061788e38df8fa42bdb0163124de0899b1
 Homepage: https://www.qemu.org
 Description: A generic and open source machine emulator and virtualizer (headless)
 
@@ -5540,7 +5540,7 @@ Homepage: https://www.qemu.org
 Description: A generic and open source machine emulator and virtualizer
 
 Package: qemu-system-riscv32-10
-Version: 10.2.1-1
+Version: 10.2.1-2
 Architecture: arm
 Maintainer: @termux
 Installed-Size: 7984
@@ -5548,11 +5548,11 @@ Depends: alsa-lib, dtc, gdk-pixbuf, glib, jack2, gtk3, libbz2, libcairo, libcurl
 Breaks: qemu-system-riscv32-headless, qemu-system-riscv32
 Replaces: qemu-system-riscv32-headless, qemu-system-riscv32
 Provides: qemu-system-riscv32-headless, qemu-system-riscv32
-Filename: pool/tur/qemu-system-riscv32-10_10.2.1-1_arm.deb
-Size: 2265056
-MD5sum: ae6557220c175a02dd3b8df17d9896dc
-SHA1: 40b824f2cdf6160517c73aa00fe6c12eb97ee634
-SHA256: 3dc5b93947053cf77c16b76ec1bc9002b4f38caead0ad650a9f51ba127d6027f
+Filename: pool/tur/qemu-system-riscv32-10_10.2.1-2_arm.deb
+Size: 2264420
+MD5sum: 39aa745c48cdbca5f2ac8aac01812823
+SHA1: 68b0f14c8934aa2d993dfadcda5a99585bc4cd1c
+SHA256: b38bfe93919f21ffda0bb78904ec57014622fb61c926f0a8cd2dbd5c8f6d99eb
 Homepage: https://www.qemu.org
 Description: A generic and open source machine emulator and virtualizer (headless)
 
@@ -5608,7 +5608,7 @@ Homepage: https://www.qemu.org
 Description: QEMU Linux user mode emulator
 
 Package: qemu-user-arm-10
-Version: 10.2.1-1
+Version: 10.2.1-2
 Architecture: arm
 Maintainer: @termux
 Installed-Size: 1820
@@ -5616,16 +5616,16 @@ Depends: glib, libandroid-shmem, libdw, libgnutls, libpixman
 Breaks: qemu-user-arm
 Replaces: qemu-user-arm
 Provides: qemu-user-arm
-Filename: pool/tur/qemu-user-arm-10_10.2.1-1_arm.deb
-Size: 586288
-MD5sum: f610d605ce840487d4afb44d50cd9457
-SHA1: 29eee3ed46cae8a6fda29535b7e8218bab37c630
-SHA256: f3f8a0f3e8fb7805f79a892446191c49a3e92d4ef14335ab82299e9465b9ef4d
+Filename: pool/tur/qemu-user-arm-10_10.2.1-2_arm.deb
+Size: 586104
+MD5sum: 4f63d2179482fa218e0cfe0cdcd5e757
+SHA1: a616a2cde007a1247e17ececeb842dd3d7867953
+SHA256: 5ce13e240f7fb44eac2a1ac1bd3afd2c9bbfdd374276b9e64b295245310df6fc
 Homepage: https://www.qemu.org
 Description: QEMU Linux user mode emulator
 
 Package: qemu-user-i386-10
-Version: 10.2.1-1
+Version: 10.2.1-2
 Architecture: arm
 Maintainer: @termux
 Installed-Size: 1460
@@ -5633,16 +5633,16 @@ Depends: glib, libandroid-shmem, libdw, libgnutls, libpixman
 Breaks: qemu-user-i386
 Replaces: qemu-user-i386
 Provides: qemu-user-i386
-Filename: pool/tur/qemu-user-i386-10_10.2.1-1_arm.deb
-Size: 495940
-MD5sum: fae8593b0746075993afa3ba9201bc11
-SHA1: d181adac8b66869893a3795a80de7fb37650c5a9
-SHA256: a719701259691d5e577ab46322e7f5a629656f1246287f0992456230e8225efc
+Filename: pool/tur/qemu-user-i386-10_10.2.1-2_arm.deb
+Size: 496220
+MD5sum: c8c0f03010edaf7b46b36ee3da2c9a93
+SHA1: 37c6b353aabba89f48c08517f1ae7305c2ad8fca
+SHA256: 84494343a0482e809e2d612386e50db0d08eab0d4a295cd449e6b7c1c4baf7ea
 Homepage: https://www.qemu.org
 Description: QEMU Linux user mode emulator
 
 Package: qemu-user-m68k-10
-Version: 10.2.1-1
+Version: 10.2.1-2
 Architecture: arm
 Maintainer: @termux
 Installed-Size: 1208
@@ -5650,16 +5650,16 @@ Depends: glib, libandroid-shmem, libdw, libgnutls, libpixman
 Breaks: qemu-user-m68k
 Replaces: qemu-user-m68k
 Provides: qemu-user-m68k
-Filename: pool/tur/qemu-user-m68k-10_10.2.1-1_arm.deb
-Size: 446368
-MD5sum: 0d29a204515c97a6030d980b4fc5ea50
-SHA1: 8ae6e8a82db0a9bf48a12e7c3b43c76d05fdc34e
-SHA256: 3d4f6a43969c8284cfe48cb943d39faaee39db42a80198a1b4a19b49f1595e7e
+Filename: pool/tur/qemu-user-m68k-10_10.2.1-2_arm.deb
+Size: 446256
+MD5sum: 74e5fae866b8315da4196313bfdf9b1a
+SHA1: 6f68ce726cdd9d2a98857e1bf280b90419d49ecc
+SHA256: bcb039773a7d4037e155e904087c7847a29731a56f334de3a5fd6169e1ef58be
 Homepage: https://www.qemu.org
 Description: QEMU Linux user mode emulator
 
 Package: qemu-user-ppc-10
-Version: 10.2.1-1
+Version: 10.2.1-2
 Architecture: arm
 Maintainer: @termux
 Installed-Size: 1560
@@ -5667,11 +5667,11 @@ Depends: glib, libandroid-shmem, libdw, libgnutls, libpixman
 Breaks: qemu-user-ppc
 Replaces: qemu-user-ppc
 Provides: qemu-user-ppc
-Filename: pool/tur/qemu-user-ppc-10_10.2.1-1_arm.deb
-Size: 536748
-MD5sum: de6467cd1d8c241adb577e66eb216962
-SHA1: f884fac506cc9d81846dd35504e17f7786fd8cc6
-SHA256: 9983b50956ffcd84918a0faca595d2b5c58e858a8ef3a8602e148fcdb532aaa2
+Filename: pool/tur/qemu-user-ppc-10_10.2.1-2_arm.deb
+Size: 536184
+MD5sum: 2e62bdad42069a5dc87211bc0a86907f
+SHA1: 108004c1354b2782f2c9bb7a0506924097c775b2
+SHA256: 6dfeeabe8f80b10899ee9ff96fba271839f310c5839ed73936d94d56902d8eff
 Homepage: https://www.qemu.org
 Description: QEMU Linux user mode emulator
 
@@ -5727,19 +5727,19 @@ Homepage: https://www.qemu.org
 Description: QEMU Linux user mode emulator
 
 Package: qemu-utils-10
-Version: 10.2.1-1
+Version: 10.2.1-2
 Architecture: arm
 Maintainer: @termux
-Installed-Size: 3824
+Installed-Size: 3828
 Depends: glib, libbz2, libcurl, libgmp, libgnutls, libnettle, libnfs, libpixman, libssh, zlib, zstd
 Breaks: qemu-utils
 Replaces: qemu-utils
 Provides: qemu-utils
-Filename: pool/tur/qemu-utils-10_10.2.1-1_arm.deb
-Size: 863984
-MD5sum: f0c00074a1e280f73d517c865089a06d
-SHA1: edbac17ade76d617d08a5dc24254c1cc099c1d93
-SHA256: 0d6c7754bc7f581a639365e0738cadef199bf4bef21237e5c77fc6bf400d01bb
+Filename: pool/tur/qemu-utils-10_10.2.1-2_arm.deb
+Size: 864168
+MD5sum: 02d4a2a3b32c673b25c0e7d3679c2ccc
+SHA1: 27d2a52dc680f1dec5bef1e16ee905d0447609a8
+SHA256: 265490e6d2d6b44f01fc13c11d463ef392714417e4afcdfb5f1a54ea0174e3c7
 Homepage: https://www.qemu.org
 Description: A set of utilities for working with the QEMU emulators
 
@@ -5797,6 +5797,21 @@ SHA1: 40d92d39736b0cc8b4e4c3407aa7ff04a1308208
 SHA256: 916fa0fe34ed4f7a8b4ab8783aaa2b2ad8b94d6cfa7419c65c2a6f575ce8ec62
 Homepage: https://github.com/mpimd-csc/qrupdate-ng
 Description: A Library for Fast Updating of QR and Cholesky Decompositions.
+
+Package: quakespasm
+Version: 0.97.0
+Architecture: arm
+Maintainer: @IntinteDAO
+Installed-Size: 1272
+Depends: libflac, libmpg123, libogg, libvorbis, libxmp, opengl, opusfile, sdl2 | sdl2-compat
+Recommends: librequake
+Filename: pool/tur/quakespasm_0.97.0_arm.deb
+Size: 417788
+MD5sum: 826a4b1a8d6562bd64a4153a3fb5af72
+SHA1: 9355109a722a0223f7b82e9758bea527ceb8e247
+SHA256: e504bdc3222c1897a62c5e65ba4c32197c765c331a55a4cb5110890048b4d13e
+Homepage: https://quakespasm.sourceforge.net/
+Description: A modern cross-platform Quake 1 engine based on FitzQuake
 
 Package: ramfs
 Version: 2015.01.12
@@ -6778,6 +6793,21 @@ SHA256: 142256e33e56bc55d62924a18bdbffd0eda988c70288c5e210b0dd5ebc459d95
 Homepage: https://virgil3d.github.io/
 Description: A virtual 3D GPU for use inside qemu virtual machines
 
+Package: vkquake
+Version: 1.37.0
+Architecture: arm
+Maintainer: @IntinteDAO
+Installed-Size: 1992
+Depends: libandroid-execinfo, libflac, libmpg123, libogg, libopus, libvorbis, opusfile, sdl3, vulkan-loader
+Recommends: librequake
+Filename: pool/tur/vkquake_1.37.0_arm.deb
+Size: 826920
+MD5sum: dad2db5844d658ff521fa59688053a20
+SHA1: 3a4382d9ecfc037422e801666844d41fc85cf132
+SHA256: 7e1b7a8b62eb34c8aefc1ff073aa533389b4edbb71d31974ad53977e346371cd
+Homepage: https://github.com/Novum/vkQuake
+Description: Vulkan Quake port based on QuakeSpasm
+
 Package: vomit
 Version: 0.4.0
 Architecture: arm
@@ -7558,6 +7588,20 @@ SHA1: c0dde379b471d69e79a06ece96803d86d93518ca
 SHA256: 9c36170064ae4e589f8749a66842d13e05a4a7e973fe9ffb92c840c81a8e47b5
 Homepage: https://github.com/ximimoments/katifetch
 Description: A cross-platform system information tool written in Bash
+
+Package: librequake
+Version: 0.09~beta
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 243800
+Depends: quakespasm | vkquake
+Filename: pool/tur/librequake_0.09.beta_all.deb
+Size: 94228644
+MD5sum: 4c9e5b27dfcaac730d6dec66a73c9265
+SHA1: c86e1b22f2e76d671cf3343a420285213907a97f
+SHA256: 766fdedbe8a5f2ec67096467c1f6d93329c94c51c8c7438d2f2d983e579a200f
+Homepage: https://librequake.queer.sh/
+Description: Complete, free content replacement for Quake 1
 
 Package: lure-of-the-temptress
 Version: 1.1

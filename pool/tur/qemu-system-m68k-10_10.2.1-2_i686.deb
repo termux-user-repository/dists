@@ -1,17 +1,17 @@
-Package: qemu-system-ppc-10
-Version: 10.2.1-1
+Package: qemu-system-m68k-10
+Version: 10.2.1-2
 Architecture: i686
 Maintainer: @termux
-Installed-Size: 10640
+Installed-Size: 6644
 Depends: alsa-lib, dtc, gdk-pixbuf, glib, jack2, gtk3, libbz2, libcairo, libcurl, libdw, libepoxy, libgmp, libgnutls, libiconv, libjpeg-turbo, liblzo, libnettle, libnfs, libpixman, libpng, libslirp, libspice-server, libssh, libusb, libusbredir, libx11, mesa, ncurses, pulseaudio, qemu-common-10, resolv-conf, sdl2 | sdl2-compat, sdl2-image, virglrenderer, zlib, zstd
-Breaks: qemu-system-ppc-headless, qemu-system-ppc
-Replaces: qemu-system-ppc-headless, qemu-system-ppc
-Provides: qemu-system-ppc-headless, qemu-system-ppc
-Filename: pool/tur/qemu-system-ppc-10_10.2.1-1_i686.deb
-Size: 2736456
-MD5sum: b6ae0e4f63fe64c024aef6ef7b99352b
-SHA1: 7b2d71de255a4d56dbda4f7fbac428739206fc89
-SHA256: 2ac2218c50e7f76cea3e26f5beffdd90962c23e22670579b9573d1249f34040c
+Breaks: qemu-system-m68k-headless, qemu-system-m68k
+Replaces: qemu-system-m68k-headless, qemu-system-m68k
+Provides: qemu-system-m68k-headless, qemu-system-m68k
+Filename: pool/tur/qemu-system-m68k-10_10.2.1-2_i686.deb
+Size: 1913752
+MD5sum: 1b912a9ba7ef241efb6839950aa635a2
+SHA1: 66f296d8945c13df9d1f2356ac476089847a0bf7
+SHA256: 9f9b33424099c431252e9e65b95c08ee65532c8188485b35f81f6cb862f05b00
 Homepage: https://www.qemu.org
 Description: A generic and open source machine emulator and virtualizer (headless)
 
