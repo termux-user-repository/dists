@@ -6367,6 +6367,20 @@ SHA256: 1418f1f1e3706ebcfd7034b4e969074f170823ff9134d8e888992215818a8fac
 Homepage: https://www.rust-lang.org/
 Description: Rust compiler and utilities (nightly version)
 
+Package: scorched3d
+Version: 44
+Architecture: x86_64
+Maintainer: @IntinteDAO
+Installed-Size: 5360
+Depends: fftw, freetype, glew, glu, libc++, libexpat, libjpeg-turbo, libogg, libpng, libvorbis, lua54, openal-soft, openalut, opengl, scorched3d-data, sdl, sdl-net, wxwidgets, zlib
+Filename: pool/tur/scorched3d_44_x86_64.deb
+Size: 1279076
+MD5sum: 7ff8f86c5fa4e306075499d835f9afe2
+SHA1: 93d825dac036cca48f8781e20b38c34da002c4c0
+SHA256: 963f618621bb561cfd9b3b7b2931f93b845f652798ac3bf713178607dbe2aef0
+Homepage: http://www.scorched3d.co.uk/
+Description: 3D artillery game similar to classic Scorched Earth
+
 Package: scummvm
 Version: 2026.4.0
 Architecture: x86_64
@@ -8282,6 +8296,20 @@ SHA1: 8c52d431ddcab5706197574c91bc685b4c456c56
 SHA256: 9f159afb516b80822221adfdf36c19ba6a2fdf8f73e5c5dfcb77dce695e11b5e
 Homepage: https://www.rust-lang.org/
 Description: Rust compiler source code files (nightly version)
+
+Package: scorched3d-data
+Version: 44
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 88996
+Depends: ttf-dejavu
+Filename: pool/tur/scorched3d-data_44_all.deb
+Size: 31890976
+MD5sum: d19e3bb8277a6a86b36c7e3d8707fedf
+SHA1: fec1daa486719a6342162f7a988ee8b3c1eac83d
+SHA256: 0b0cafaa5961cbed8673f33784a8fe5976aa675b19e2b021577edf3f3555b846
+Homepage: http://www.scorched3d.co.uk/
+Description: Data files for Scorched3D
 
 Package: shark
 Version: 2.5.1.0-beta-0
