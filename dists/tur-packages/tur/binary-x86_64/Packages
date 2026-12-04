@@ -3831,6 +3831,20 @@ SHA256: 14477b8e119a4dfa929d86ce7ee38f6c1e5c6377035db033159f28a38847ac90
 Homepage: https://llvm.org/
 Description: LLVM Development Tools
 
+Package: marsshooter
+Version: 0.7.6-2021.10.17-0
+Architecture: x86_64
+Maintainer: @IntinteDAO
+Installed-Size: 928
+Depends: fribidi, libc++, marsshooter-data, opengl, sfml, taglib
+Filename: pool/tur/marsshooter_0.7.6-2021.10.17-0_x86_64.deb
+Size: 317520
+MD5sum: 5707010c35fa46c63368ee5836b3082f
+SHA1: 27d079ee72dbf556a0185a949abc93441777b4ac
+SHA256: e35e7b1ef85231f3e73bbc0175d7f36204279edd7fb9f8837dca40bf5f2e69c3
+Homepage: https://github.com/thelaui/M.A.R.S.
+Description: A ridiculous 2D space shooter governed by the laws of gravity
+
 Package: mdds
 Version: 3.2.0
 Architecture: x86_64
@@ -7918,6 +7932,19 @@ SHA256: 7b45abeaeb32afd66e76a67f8d0fad85934e973731858b27d793fc72304161f9
 Homepage: https://www.scummvm.org/
 Description: Classic 2D point and click fantasy adventure game
 
+Package: marsshooter-data
+Version: 0.7.6-2021.10.17-0
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 74520
+Filename: pool/tur/marsshooter-data_0.7.6-2021.10.17-0_all.deb
+Size: 70280576
+MD5sum: 396b795a66884b8ac695581ae7c92372
+SHA1: eac6f86738e304f611a6108f6f5d1108974da4a5
+SHA256: 904987315e9c9864ad3346a9ed47b6a05b71b468ba66a64982d8e2c06e9fe0a1
+Homepage: https://github.com/thelaui/M.A.R.S.
+Description: Data files for M.A.R.S. - a ridiculous Shooter
+
 Package: megaglest-data
 Version: 3.13.0-1
 Architecture: all
@@ -7947,6 +7974,20 @@ SHA1: 19aa814b0c3e87d4cdcf7d7cf3b0513819f0673e
 SHA256: ea4ae8a9a15cb03de1901e3fc525e159a83e94d723eda7922bd4e665eff44601
 Homepage: https://www.mesa3d.org
 Description: Mesa's OpenGL headers
+
+Package: mrrescue
+Version: 1.02e
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 11732
+Depends: love
+Filename: pool/tur/mrrescue_1.02e_all.deb
+Size: 11909448
+MD5sum: 5276988b3fcec777c2b3056828c2587a
+SHA1: 68d3c98d34b9df658131d64609f7a21af02111d4
+SHA256: 1be099091c4b2d39e15f583a0e9c74b778b21b3af96b50e8142755cd12d29965
+Homepage: https://tangramgames.dk/games/mrrescue/
+Description: Arcade 2D firefighting action game
 
 Package: nasm-segelf-cross
 Version: 2.16.01-4-1
