@@ -1411,6 +1411,20 @@ SHA256: 91f10cfbd38740a90ec3ef4599bc1ac05f881796ab13afac31ab3d0b66d74e0b
 Homepage: https://llvm.org/
 Description: Fortran language frontend for LLVM
 
+Package: flare
+Version: 1.15
+Architecture: aarch64
+Maintainer: @IntinteDAO
+Installed-Size: 1660
+Depends: flare-data, libc++, sdl2, sdl2-image, sdl2-mixer, sdl2-ttf
+Filename: pool/tur/flare_1.15_aarch64.deb
+Size: 536176
+MD5sum: 98abd860ab2b2d70c3d0dd4597b62616
+SHA1: 07188403aa3a5d15ac07cdf8eb2f5b56eeea95b2
+SHA256: 62458eb026320c27923ab732b06f45a0c9de8eb618d23aa343d63ffb8b1578c1
+Homepage: https://flarerpg.org/
+Description: Free Libre Action Roleplaying Engine and the Empyrean Campaign
+
 Package: flow
 Version: 2.2.2
 Architecture: aarch64
@@ -7232,6 +7246,20 @@ SHA256: b07b93a8ecf06895927e09e1b5076c9dd5474cff0344052c39624fb4c7753b5b
 Homepage: https://www.atnf.csiro.au/people/Mark.Calabretta/WCS/
 Description: Static libraries for wcslib
 
+Package: wesnoth
+Version: 1.18.8
+Architecture: aarch64
+Maintainer: @IntinteDAO
+Installed-Size: 23480
+Depends: boost, dbus, fontconfig, libc++, libcairo, libcurl, libicu, libvorbis, openssl, pango, readline, sdl2, sdl2-image, sdl2-mixer, wesnoth-data
+Filename: pool/tur/wesnoth_1.18.8_aarch64.deb
+Size: 4991176
+MD5sum: e38be0e11c0edd74cd1c52d33d0deafb
+SHA1: 60b8bffc772f97c1ee4a490e9e6a24017064aa76
+SHA256: 3eec841d679b8ec36dcc48ae757c8063da623a1539cff66edc30758e7dd8dba9
+Homepage: https://www.wesnoth.org/
+Description: Turn-based tactical strategy game with a high fantasy theme
+
 Package: widelands
 Version: 1.3.1
 Architecture: aarch64
@@ -7749,6 +7777,19 @@ SHA1: 26fb9918cc6792ece58210ed191c877f6966d5b5
 SHA256: d48899d854f74fa3ea50d016874e878f2789e728d8e59645d544c9addbc5faf6
 Homepage: https://github.com/Edenhofer/fakepkg
 Description: Reassemble installed package from filesystem tree per libalpm database (bacman analogue)
+
+Package: flare-data
+Version: 1.15
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 639008
+Filename: pool/tur/flare-data_1.15_all.deb
+Size: 594835348
+MD5sum: 30ebee4c4b37dc594d9369281428f7e5
+SHA1: 893ec9a52e8f4509a3115bab89a96a3bfc011f50
+SHA256: 3f406b576eefdc12da0d8eef8923a0380d6da8f35b64651a7f91c204de32bdaf
+Homepage: https://flarerpg.org/
+Description: Data files for Flare (Empyrean Campaign)
 
 Package: flight-of-the-amazon-queen
 Version: 1.1
@@ -8738,6 +8779,19 @@ SHA1: 9ccbb1c5f26874cc3387a283e56d209ab649819a
 SHA256: 71398cf4ffbca64cfab2b9e97b0606ff350ae05d9bd078b8bf00969f1765e212
 Homepage: https://github.com/KhronosGroup/Vulkan-Headers
 Description: Vulkan Header files and API registry
+
+Package: wesnoth-data
+Version: 1.18.8
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 613588
+Filename: pool/tur/wesnoth-data_1.18.8_all.deb
+Size: 415608356
+MD5sum: e4378d418948f2cca46b640e43126c7d
+SHA1: 9d4dc03b66219046b544342271923484beb11c81
+SHA256: 982d73392758affb06c514d821bfee6b3e1e85cc56028db3463b4e96783e06ba
+Homepage: https://www.wesnoth.org/
+Description: Data files for Battle for Wesnoth
 
 Package: widelands-data
 Version: 1.3.1
