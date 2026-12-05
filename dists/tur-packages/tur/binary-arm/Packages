@@ -3645,30 +3645,30 @@ Homepage: https://www.mesa3d.org
 Description: An open-source implementation of the OpenGL specification
 
 Package: mfac-mesa-global
-Version: 27.0.0-devel-20261129-1
+Version: 27.0.0-devel-20261129-r1-0
 Architecture: arm
 Maintainer: @lfdevs
 Installed-Size: 36
-Depends: mfac-mesa (= 27.0.0-devel-20261129-1)
-Filename: pool/tur/mfac-mesa-global_27.0.0-devel-20261129-1_arm.deb
+Depends: mfac-mesa (= 27.0.0-devel-20261129-r1-0)
+Filename: pool/tur/mfac-mesa-global_27.0.0-devel-20261129-r1-0_arm.deb
 Size: 1236
-MD5sum: eb9d3a3da790a5781aad03587ef0c8f2
-SHA1: c97a130192f1cb28fc7ff7233f36d1254d3410bc
-SHA256: 3387800b6db690e33eb98ce18aa3a7660c7975ce2f64d811a9e630304442c3be
+MD5sum: 9d9854880d04441e2a9d66860ccef45a
+SHA1: 6eb9dd33b095b6aed96788c51c4c550ee3fe7536
+SHA256: 537bba09c3b92f263bc81970e749851b111d4a61a8f84059b818ca754ef811cb
 Homepage: https://github.com/lfdevs/mesa-for-android-container
 Description: Enable mfac-mesa globally
 
 Package: mfac-mesa
-Version: 27.0.0-devel-20261129-1
+Version: 27.0.0-devel-20261129-r1-0
 Architecture: arm
 Maintainer: @lfdevs
 Installed-Size: 17584
 Depends: libandroid-shmem, libc++, libdrm, libglvnd, libllvm (<< 22), libwayland, libx11, libxext, libxfixes, libxshmfence, libxxf86vm, ncurses, vulkan-loader, zlib, zstd
-Filename: pool/tur/mfac-mesa_27.0.0-devel-20261129-1_arm.deb
-Size: 4775344
-MD5sum: 76ea4aaa943d51d18796b1e2e7ff3002
-SHA1: c234dc61af789be0bd362d48e1613f8048745d21
-SHA256: 7a77d89da4c57ec4751c841c88ffd28fc01a365ec30fa51c0d595faf6dd3824d
+Filename: pool/tur/mfac-mesa_27.0.0-devel-20261129-r1-0_arm.deb
+Size: 4774868
+MD5sum: e724450fb28cb5d3d12e8469490bc7dd
+SHA1: a63ac2d4a0905ea211dd233a5109212d3b9ff924
+SHA256: 1977f808ae5f9149d99f27cd145432363271569c386ce54d041d92bde114572f
 Homepage: https://github.com/lfdevs/mesa-for-android-container
 Description: A Mesa fork that adds the Freedreno KGSL backend and Anland support
 
