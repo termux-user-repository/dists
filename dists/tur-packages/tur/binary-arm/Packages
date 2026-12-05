@@ -6338,6 +6338,21 @@ SHA256: c7dab9edb940eb53a852d890ef4813696a232e1e938abb02418d4cde9d1d0ac9
 Homepage: https://github.com/maaslalani/sheets
 Description: Terminal based spreadsheet tool
 
+Package: simutrans
+Version: 125.0.1
+Architecture: arm
+Maintainer: @IntinteDAO
+Installed-Size: 15576
+Depends: bzip2, fluidsynth, fontconfig, freetype, libc++, libpng, sdl2, zlib, zstd
+Recommends: timgm6mb-soundfont
+Filename: pool/tur/simutrans_125.0.1_arm.deb
+Size: 3259088
+MD5sum: 9c0c85aa73448ac331e756a825111890
+SHA1: 2ebb917f1eb6afa059052b9d277f96ce2a877714
+SHA256: 79ea309168c8f98f5f2a48bc19804918d5494249c7a9fa3c9b37b4cc1a5ec25c
+Homepage: https://www.simutrans.com/
+Description: Cross-platform transport simulation game
+
 Package: skyseg-ncnn
 Version: 0.1.0
 Architecture: arm
@@ -6784,6 +6799,20 @@ SHA1: 89ca510a1965cb7596c3ac5d76201073c4dfb175
 SHA256: eaef95754658d872d4b5b127e3dbfe5b47d70a68270b11cc1676d0c0dcb38e4f
 Homepage: https://github.com/bloznelis/typioca
 Description: Cozy typing speed tester
+
+Package: ufoai
+Version: 2.5
+Architecture: arm
+Maintainer: @IntinteDAO
+Installed-Size: 1868
+Depends: libc++, libcurl, libglvnd, libjpeg-turbo, libogg, libpng, libtheora, libvorbis, sdl2, sdl2-mixer, sdl2-ttf, ufoai-data, xvidcore, zlib
+Filename: pool/tur/ufoai_2.5_arm.deb
+Size: 716268
+MD5sum: fd0fb8df1ae2a0379eb1d394c2bc2c66
+SHA1: 53b630e593b77185627544593f77d4e532ebd611
+SHA256: 6c729b36eaad5814cbe86129c73b8bf23af8a0935873f92b64cab13c7b4b6091
+Homepage: https://ufoai.org/
+Description: Squad-based tactical strategy game
 
 Package: upbrr
 Version: 0.4.2
@@ -8266,6 +8295,19 @@ SHA256: af2c01fbd7cdb168d954c2ebcf54d34dd6c2f342c930fac621f86fee31efa4b2
 Homepage: https://github.com/KrutosVIP/TermuxInstall
 Description: Install Termux to chroot from Termux
 
+Package: timgm6mb-soundfont
+Version: 1.3
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 5880
+Filename: pool/tur/timgm6mb-soundfont_1.3_all.deb
+Size: 5414680
+MD5sum: b9eb0b9039840ff7f4789c4ae2831194
+SHA1: 30d73d54c32f8adbdbfe92253bf17073506f57c6
+SHA256: 2b9aa9da6c9ba4b72e6fa2dfda24db244b16cb44a88c0f1c15629f4828f984a3
+Homepage: https://packages.debian.org/sid/timgm6mb-soundfont
+Description: TimGM6mb General MIDI SoundFont from MuseScore
+
 Package: tizenbrew-installer
 Version: 1.1.3
 Architecture: all
@@ -8435,6 +8477,19 @@ SHA1: 183cb14825fd673ce7c170790de418ac50f9becf
 SHA256: 9c59aff817455b1b736e6824e4970db1453a33115d317e36c921a48c47c92986
 Homepage: https://www.nerdfonts.com/
 Description: Victor Mono patched with Nerd Fonts icons/glyphs (Font Awesome, Devicons, Octicons, Powerline, etc)
+
+Package: ufoai-data
+Version: 2.5
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 1247256
+Filename: pool/tur/ufoai-data_2.5_all.deb
+Size: 1244553860
+MD5sum: 602e28966adfab43b7150ebc5795fdce
+SHA1: 7e3dc593f917b84e8fc1382ea7bbb6d52dbbceae
+SHA256: dfee2097c0ace4033c07af1c0e32106859b11ae8407254659531cd4d3730bca9
+Homepage: https://ufoai.org/
+Description: Data files for UFO: Alien Invasion
 
 Package: vulkan-headers
 Version: 1.3.285
