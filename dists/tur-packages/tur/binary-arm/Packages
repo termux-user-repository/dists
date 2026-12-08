@@ -7127,6 +7127,20 @@ SHA256: 69459665d781f0719fa65e906ab8cefa46724ad14aa525605c76cc9a7c369453
 Homepage: https://gitlab.xfce.org/apps/xfdashboard
 Description: Maybe a Gnome shell like dashboard for Xfce
 
+Package: xonotic
+Version: 0.8.6
+Architecture: arm
+Maintainer: @IntinteDAO
+Installed-Size: 5696
+Depends: freetype, libcurl, libgmp, libjpeg-turbo, libogg, libpng, libtheora, libvorbis, libx11, opengl, sdl2 | sdl2-compat, xonotic-data, zlib
+Filename: pool/tur/xonotic_0.8.6_arm.deb
+Size: 1635852
+MD5sum: c9586922fe27b24fad3bc73cea98c00a
+SHA1: d827d13271c93ae7d4f8b7575e82839291726c08
+SHA256: a7e46988bae666566e3784bc50df3705730826ce3fde7c922a7f5f04f30c4756
+Homepage: https://xonotic.org/
+Description: A free, fast-paced first-person shooter
+
 Package: xpenguins
 Version: 3.2.1
 Architecture: arm
@@ -8570,6 +8584,19 @@ SHA1: 23348a7632dd1c1246ce91a08fe2be4aa3d6e7bc
 SHA256: 0f5d7ef3c8946903404cad9e05323aea015ae7ace86a1edd4b2413695f004dcc
 Homepage: https://www.widelands.org/
 Description: Platform-independent data for widelands
+
+Package: xonotic-data
+Version: 0.8.6
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 1157440
+Filename: pool/tur/xonotic-data_0.8.6_all.deb
+Size: 1173465460
+MD5sum: 233bd87c81373dbda78afe26eac82040
+SHA1: f9959f79f1ed1849596128522d90077075d3dedd
+SHA256: a19de00d12a61e76bdb367caf91bf7e85227fa1208c7888a1440d95ba0655d78
+Homepage: https://xonotic.org/
+Description: Data files for Xonotic
 
 Package: zphisher
 Version: 2.3.2
