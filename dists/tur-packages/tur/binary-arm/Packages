@@ -4686,6 +4686,20 @@ SHA256: 3bf900dbec293078bfc70a8d76c526748ff081bef878716588993e65046175be
 Homepage: https://github.com/esheldon/fitsio
 Description: A python package for FITS input/output wrapping cfitsio
 
+Package: python-h5py
+Version: 3.16.0
+Architecture: arm
+Maintainer: @termux-user-repository
+Installed-Size: 3324
+Depends: libc++, libhdf5, python, python-numpy, python-pip
+Filename: pool/tur/python-h5py_3.16.0_arm.deb
+Size: 728488
+MD5sum: 1ca2bb083ac35d6789561853acc58cee
+SHA1: 1cdd70b28d5871b48906b00f8196431de1cb37bc
+SHA256: 6765773ab6c4ac8561783a257816700e3be72342e062ed93f33be411db2f13ab
+Homepage: https://github.com/h5py/h5py
+Description: A Pythonic interface to the HDF5 binary data format
+
 Package: python-hf-xet
 Version: 1.8.2
 Architecture: arm
