@@ -5,7 +5,7 @@ Origin: Termux-user-repository tur-packages
 Label: Termux-user-repository tur-packages
 Suite: tur-packages
 Codename: tur-packages
-Date: Mon, 14 Dec 2026 20:49:34 +0000
+Date: Mon, 14 Dec 2026 21:21:35 +0000
 Architectures: aarch64 arm i686 x86_64
 Components: tur tur-on-device tur-hacking tur-continuous tur-multilib tur-nightly 
 Description: Created with love for Termux community
@@ -18,14 +18,14 @@ MD5:
  d1018da519ff72766aefba4f8f552256 304177 tur/binary-i686/Packages
  7302500fb9051815b2cf27f4f1e78cc5 103001 tur/binary-arm/Packages.gz
  79afe978adb9af2b619d7bce8f69acae 314451 tur/binary-arm/Packages
- 2824f95b808720d851db5c8df2ad5e9d 9054 tur-on-device/binary-x86_64/Packages.gz
- 3307358345319514a6a75e7eb1f4b078 25867 tur-on-device/binary-x86_64/Packages
- dac0eb7ab987f8569b91bd6e8d237e5b 9055 tur-on-device/binary-aarch64/Packages.gz
- abf7baf2e70b34f19265d8780fab66d7 25963 tur-on-device/binary-aarch64/Packages
- fbaeca669b6ece360dda7d576eedca7f 6683 tur-on-device/binary-i686/Packages.gz
- 691f8ed004ed1c05cdb19770d1ff8cb0 18315 tur-on-device/binary-i686/Packages
- 403cf7a6810981e735ec089b0ca22115 6651 tur-on-device/binary-arm/Packages.gz
- 9f6091c90ff42b6b876757ac8301ec00 18239 tur-on-device/binary-arm/Packages
+ f6acaf62058febaa2a66927badd925b9 9057 tur-on-device/binary-x86_64/Packages.gz
+ d95d52228ee8f0a17b67b1ed92a56182 25871 tur-on-device/binary-x86_64/Packages
+ 227dee117933158e5a078525ca4eb309 9057 tur-on-device/binary-aarch64/Packages.gz
+ bad9a2aeb9691800ea888799fa4e4de5 25967 tur-on-device/binary-aarch64/Packages
+ 212a070834afe46954639b30e94e3f59 6685 tur-on-device/binary-i686/Packages.gz
+ fdea3b09006114953c4e1de831e24f35 18319 tur-on-device/binary-i686/Packages
+ 8db0d78e7c30b1bfbdc9ac4668d44980 6652 tur-on-device/binary-arm/Packages.gz
+ 2c515fbc5749b60dd8528aa98a25b47d 18243 tur-on-device/binary-arm/Packages
  66d5bf3150206a3fa5a101c2ec6e3029 3646 tur-hacking/binary-x86_64/Packages.gz
  eaac07ea18b2960adf18bfee533f1f35 9126 tur-hacking/binary-x86_64/Packages
  9ccba5d8056df1bb7819d66b40ba1f61 3630 tur-hacking/binary-aarch64/Packages.gz
@@ -67,14 +67,14 @@ SHA1:
  9623166d4944171e89fb4bb093c6d16d482b70fa 304177 tur/binary-i686/Packages
  156dbdef9874bab463df9582b4829de1c57d6765 103001 tur/binary-arm/Packages.gz
  627a3c5de6a2a8341a73023f920fc95d5ac9adf5 314451 tur/binary-arm/Packages
- 6549d3a900e0832a1367809ff92813979fcb5002 9054 tur-on-device/binary-x86_64/Packages.gz
- 5f9376c3b455d6bdcd1c3ff40b024a3da1d8764b 25867 tur-on-device/binary-x86_64/Packages
- d9a5b86fdf8a08245f5110f5c62c7bb3c5cda75f 9055 tur-on-device/binary-aarch64/Packages.gz
- 1357cc71e15542bbeb6f417aa1e17e0757184bbf 25963 tur-on-device/binary-aarch64/Packages
- 6bb7ea2fc3bb3a14fda4ad330f6e8f155dccc8a2 6683 tur-on-device/binary-i686/Packages.gz
- 0c742e3b272094d5f8aaa196d1cc99bbdb711785 18315 tur-on-device/binary-i686/Packages
- b209a75fafdbfef75f8f17a81ef30055fcd9fc9d 6651 tur-on-device/binary-arm/Packages.gz
- fd46b8e237255f9bd587ffce2cde21275f21fef6 18239 tur-on-device/binary-arm/Packages
+ 3728b0039f6c39fd0b95100e0ef17bf4ced47d50 9057 tur-on-device/binary-x86_64/Packages.gz
+ 1620e85942f4d51bcb993935bd479c18f7723b45 25871 tur-on-device/binary-x86_64/Packages
+ e92040b8deeedc331ba612af5fc57132003e7c4f 9057 tur-on-device/binary-aarch64/Packages.gz
+ ce4cf3868c6c81fc9eecd239c02e7d85e19f30e0 25967 tur-on-device/binary-aarch64/Packages
+ 73537c015e8948851a08d3de57f45baafbe7945b 6685 tur-on-device/binary-i686/Packages.gz
+ 5525be9dc0e507eb7a2debaab4539835264e265c 18319 tur-on-device/binary-i686/Packages
+ 217e8c9b373862b364c5c95d88328fbc478506af 6652 tur-on-device/binary-arm/Packages.gz
+ 1d09792b1edf56fff6c24f211fa1bbd89cc4764b 18243 tur-on-device/binary-arm/Packages
  7e0018a4f951d08fd3cce7ceef3eef77ac29acda 3646 tur-hacking/binary-x86_64/Packages.gz
  7deb8416bf4709b81a0a914bc9377b2ca363ff6d 9126 tur-hacking/binary-x86_64/Packages
  f38097bcab19df7c6ca1d9e2e9c1b80d179b08b8 3630 tur-hacking/binary-aarch64/Packages.gz
@@ -116,14 +116,14 @@ SHA256:
  017f778b7db4750b144c68c3f1b4e2002d52c19bbd7cd5b4c0bdb664d7131cdb 304177 tur/binary-i686/Packages
  594d4efe4bd8397aed0dc18ca8a57d0286f63ccb4256d70a6ff459edc42c8a1a 103001 tur/binary-arm/Packages.gz
  b603d7c99125970725b81c6a4d165a35823e55b933a2936f1c3ba5fa72c59ecc 314451 tur/binary-arm/Packages
- 2e12484dc8a6ddbd102c5255a3568847ebf87dd07306f945128e454ae78c87e0 9054 tur-on-device/binary-x86_64/Packages.gz
- bc36119b323539d94455ecd785ba5fbd2add2728bb0e33ce9631b030c36e53ee 25867 tur-on-device/binary-x86_64/Packages
- e4d3ff185a6078bcb750585bcf962ed225e7182fa22a7b0bda7f90cb05bc7475 9055 tur-on-device/binary-aarch64/Packages.gz
- 099c863efeb13a754db01feef27fbfc2de2b550a26e6f90a75fd51628383fb93 25963 tur-on-device/binary-aarch64/Packages
- 743a268d34736f68026e078cc2de72dd590770b95d7752d12d76c327078ea676 6683 tur-on-device/binary-i686/Packages.gz
- 2716fda620ac6c6b12c2f92f2188e2390eaaffe2efee022be45f71de43588902 18315 tur-on-device/binary-i686/Packages
- 7115ca65a65ec74b800f66a59e3df3bc4df67ff8346fec46ee4d1284f021bebe 6651 tur-on-device/binary-arm/Packages.gz
- a75f7c7154f1396f7cc493070d807fa5717a1eace18d016ca93c7c72ad7fa35c 18239 tur-on-device/binary-arm/Packages
+ f38f1d3c75647bdcb47ea828f5cf49f4441923759f242ec3945be2e2d992bb4e 9057 tur-on-device/binary-x86_64/Packages.gz
+ deb50900bdb03fad1cc6462a393b5a84c3160aad6d56a3ee7241e4abe5e43b41 25871 tur-on-device/binary-x86_64/Packages
+ d5e2520e36a2764d7d025dc6d22abd5682ca3362a23d5c38fb89d48f9226b46e 9057 tur-on-device/binary-aarch64/Packages.gz
+ 07c76e84f07f971198e5b101778c6e7730ee56d83f3d818a2e6a0bf4c04f6766 25967 tur-on-device/binary-aarch64/Packages
+ 55f3d0596a90ced18463111a8b590e4b935e415a2919cb63700b7e844ad74eaf 6685 tur-on-device/binary-i686/Packages.gz
+ 881d64ac177a821cffff08658612f08f3276c84be58cc1a80ae913c38f0905b1 18319 tur-on-device/binary-i686/Packages
+ 55df51461a1baeeb587439608240782b231b2a5f5a84360acd3ef4dfe8350860 6652 tur-on-device/binary-arm/Packages.gz
+ ed9bd8c65b597b356f83fa6be5b76af485c7a3232021f1867a97764d8507b493 18243 tur-on-device/binary-arm/Packages
  76f4c6726dca83ea1a6f9789f7a6c889a9a8bd8e3202c6ff24a48af828fc795a 3646 tur-hacking/binary-x86_64/Packages.gz
  5778e17123bf3a516b9ce69b51c92f4527c3fe3330f3799c159bb2f0e31a181e 9126 tur-hacking/binary-x86_64/Packages
  39253fa503b534b06edef1433519bcb43b17a72f1aef741070b5284b0bc464dd 3630 tur-hacking/binary-aarch64/Packages.gz
@@ -165,14 +165,14 @@ SHA512:
  9bac6e99855864da46426b7471127d275177a52195ff2b7136cb2e6c843ef8a643990ff8fea5bf4a82819f0c7067b04c441b995cd06a5ac8d8ad8f6a155d7442 304177 tur/binary-i686/Packages
  5fdf143809490bfc6fa6afd59f6852196048dd330f79757e101bf8bb6cd4d85a5312e96b4c2f4a4d23395a1c51024baaba7ae9162ad54a2aebb3c9e080db6819 103001 tur/binary-arm/Packages.gz
  1398c24cd2c58dcb91207cad51a6682c1219633547905dae4803fecef8097d66d279838df37f5524daec76d8384c070a9a230186dcebeb34d095cebdc228f3ca 314451 tur/binary-arm/Packages
- 8ff0a6fb054bae08642a7b08f564d3cf4bb7bc46aeaf680103f4df453cae5ae49a29563dc98bb38433d27de0bde20b54a76f397d88d9e96a81bd92f087491a88 9054 tur-on-device/binary-x86_64/Packages.gz
- 5cd0e29e0dbb5a0446057aab738e4300be55b92839b90aff38b4d29072209aba6bca0c1322f1e689f11b33290a541e3703e4e44d0b2b3acef14f7f15a89b440f 25867 tur-on-device/binary-x86_64/Packages
- 631b59fab159b1e752d285fd27700ce76ee98be376a791b7e627463aa990580746c6b389339b0fc765dc252ae229e6b85649edd2f73b357e9eff96f4f135c4fd 9055 tur-on-device/binary-aarch64/Packages.gz
- 263c49eac9382b72e5e2f00d620795283fc29e26d9202e8eb2ecb6a5675ff8a239bb2d221eae658232d8cc916bd51c1111106c518a3f13f040b1a2713374f32a 25963 tur-on-device/binary-aarch64/Packages
- 6cdfc4b0c2137754ffdb6b2cd32f6f1c90e3486878fbe314f31167a2dcf6dfe9524211717d6840c416638eaf8c0fa9cccef959908cbe2c131cc5bb8ddde3c53a 6683 tur-on-device/binary-i686/Packages.gz
- 9a2d3e1c701619c0507df6dc248942570fcef244af16bcdd44aab77253d8a2bd57cc9887fd8f64724e5852fa4f45d21aa9b84b3d8fb5ea4f529b7cc6c4681a66 18315 tur-on-device/binary-i686/Packages
- 6089acf8ecfca5856e0ad97850c83c396ddeeed07324cf610b0f30a61a6e0993227a383355a89166446d361d08801e8d62c00714b6a60629237262df89c2b5a3 6651 tur-on-device/binary-arm/Packages.gz
- 6d9655c5fcc6eb755f4715a1875c8a8957febc5affeb8024dd1a73c18e02118407e14cb3fbc4563bf0c1c9959375761bdb61c7a7436e3d5a1c39ef77e22fc7ac 18239 tur-on-device/binary-arm/Packages
+ 322946a5f36410964c3e9654adf5b87c21d3038b4964790d2b4cfebb4fcf81d5eb407ccae644f0dfd2aec63331db11d5d1aa9b85ddcc3c700e1b213affba6a6d 9057 tur-on-device/binary-x86_64/Packages.gz
+ 318148f4d7908176734190f1711716871e7cabf3fcbba6cdf5be8a1be9346cf325709f42e0ea18d3f038141cce5fbf03f253ac6ae5414641e1e4a3dd66ff4e05 25871 tur-on-device/binary-x86_64/Packages
+ 2acd590462250eec5a84b5053b0cc74243cd5184f8e9784cfbcf80d38a2e2a05a3ba8b2ebd15af22885077b41d78cf6e18d3cee43bf3a93d03572d7920a65df8 9057 tur-on-device/binary-aarch64/Packages.gz
+ b697ff73f6d6d003f79964e2334855c420bcad1e5b3051c5f816f9b66d0d471624f148e520d86cd3c42e084050d5d025de552030dc10002330c6aaf87a390d11 25967 tur-on-device/binary-aarch64/Packages
+ 0c95d18421044bff7899a0399ef822ca445ae12382934db2e78647093f285f5a0c30cdc0626036e264fe915f53be5582809f1464759a26d6533d711fa5aeffec 6685 tur-on-device/binary-i686/Packages.gz
+ a251a5d0b871a221853dbe6ace3ca23cbd29efa40f9402efaaa9db68edd80dc251f19a3ebc07b1b17fafbf18010ab2732b6bbae9d31e7b5f2f2d3d6d564ad444 18319 tur-on-device/binary-i686/Packages
+ a1db39a88de7e0eed976906748143f5ef4251c08f31f5d44a21c97875bb1d31341c125f653bee732f66cd916b175de298fa37613c4e5eb38b7181caad2946033 6652 tur-on-device/binary-arm/Packages.gz
+ 14aabdbe0e68974f070ef98d261e509fa041363c0ae74bca018b3984e09bb584490f2c29887aa059a22f6e5d57e9afaeaf944136ad636777d88001d170d36987 18243 tur-on-device/binary-arm/Packages
  f059e744c4906239a179b1544868cbaee1988326061be2aa2fcb210d5d088e71697fb6b182dbabd126d303032f651370a3621fe16c0841f876b2a83a5e803200 3646 tur-hacking/binary-x86_64/Packages.gz
  446da6263adad7e33f4dafb0dc2c538a38d34b38a09ffd119ec4fae4d862f890fab7f10b1a364bac955fbb92ecddc9de2a248d046109a66e98eb503d0c093492 9126 tur-hacking/binary-x86_64/Packages
  caee304b7515e31eb1e72af00ed1f7c508ec1d265041ce5e5c64e435c6e60f25d44354908026cb1baa114250448225b63925c031ed9791f0cf73ed706dacbe11 3630 tur-hacking/binary-aarch64/Packages.gz
@@ -207,15 +207,15 @@ SHA512:
  ff400bdd66322b7cc8618ed0e4b8b50ef0613eee545460f8fbf481a7b48d4f49ba95d3f87ad7c79b6d69097cd6316376c98caf0b4f4241ff3da47c667c3b422d 7892 tur-nightly/binary-arm/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEQ+7DopNDQzFXF/9valxVDCYGZ9EFAmsgVl8ACgkQalxVDCYG
-Z9F//gwAgeE3iekF7WHArW9xhkcC8Yf5/SCMWxGsAEWpEzD8Vvp/K2fbioZ3iPE7
-jEq2HILHEPHciiiSdNKZpIyqm3ZF5fxiL9RI319b4wwK5DIxf9Pt9ap3hVG1pL0c
-kLti384eVal/sVpw/z06BmkxaV9/8YjObiPtBg7JCDs6fj2qPABVH/XPfPmuQE8L
-5wAEhcDp3tr9vZRLoGXvJSO9Hf4s9fN7NS+IGMHXAQAE+MGPiZy+Sxfp2DDuJYgd
-WVLlHPFrcJzdryXTn86tNq0W4YSf+OogPJe+GdIfj/2JDTvLq0j+Z2ZkBpfZ5Bad
-Scq3nefKrTocR75K9Fl4e7jDJKzjxNh0JiMlMqIz1PtWW4rzcobpc0ednbNwxMs3
-+MWRZOi2ATIvg+psNk5AuBW72061CbhXom1huTT8dM6nlpObuxqVUtBVMeYbnyyf
-xLuEyt0P1ox9Hz7iw8Ne9balJeqzOs3kWDAHie98KH0kizH1PHBmzdZ+oakEt34W
-kJWW4icH
-=BshR
+iQGzBAEBCgAdFiEEQ+7DopNDQzFXF/9valxVDCYGZ9EFAmsgXeEACgkQalxVDCYG
+Z9FQxQwAhPehZnud2yqknJPpWrJW+ewlh0t97SmwyQ8jWr22Zs/vMLcyudJkyQTe
+1qisrYNquYXvUuoGKKE62BVuGCZ194vahYnvT1AXoTKRCp7Rd3jgkDAXnE/Qqj6r
+gPqPr4YzymTJ6EB3p16dLg3Et4mA/t/bdGte+dl8NY4gYmmg6ojwL0EcrOYh3apc
+RRZjdtTGgITiT9+C3LlLfMym54P8q86aITRLpnlC6M9Yb3PujKrKXyFxrgDMehVG
+9ZTyF8xjWES5nDcb38ePqdaBrP6m0a+u07c9V4+33/JKDARyOJqq26aCQPMtyGD4
+YEbdNscOQPLKNbzZtYeLx6DF/hkE3lJ7HhNJTO4c7Ntjp69oHh/kC2NRHmSRAHL/
+QhbchTrAKs8zr6N0W9AUInwzrYuHWZ7gkhImVskMwovvBB5O3A2TOyaTe5H3vnn3
+w+7cJO4Dz52HPYmL+qa5u6EwX5m9h/wzqQro9Z/ya4GnJGtRk0WG4id+9COpRvmc
+5mBKR+W+
+=FH7F
 -----END PGP SIGNATURE-----
