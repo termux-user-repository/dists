@@ -4144,16 +4144,16 @@ Homepage: https://www.mongodb.com/products/tools/compass
 Description: The GUI for MongoDB
 
 Package: mongodb
-Version: 6.1.0-2
+Version: 6.1.0-3
 Architecture: x86_64
 Maintainer: @termux-user-repository
-Installed-Size: 227068
+Installed-Size: 226744
 Depends: libcurl, libstemmer, liblzma, libyaml-cpp, openssl, zlib, zstd
-Filename: pool/tur/mongodb_6.1.0-2_x86_64.deb
-Size: 51834480
-MD5sum: 52f0e50913d8d74062d074e5505e79dc
-SHA1: 2da8da1863e00ea6a13dfca7095b1ce6d23cfc7a
-SHA256: 3a77b5c835dbd37c600722c84e523bab84fa26cd75b471c8929fb1c93bba539b
+Filename: pool/tur/mongodb_6.1.0-3_x86_64.deb
+Size: 52176508
+MD5sum: 859f4ce16cbc40aa0525fab3e1492cc2
+SHA1: e8a7ffa83c8247d06c7132c82aaf466853ff38fa
+SHA256: d98968179c69f462b34a318016f3d4dd098ff49002312bb03e9fcd09262fda6f
 Homepage: https://github.com/mongodb/mongo
 Description: A high-performance, open source, schema-free document-oriented database
 
@@ -4424,36 +4424,6 @@ SHA1: 26634c1d601b4d59ce819371d1ef0a9258c3a0e7
 SHA256: 01701a5e43f4f2d79f169e7c87a52e7c5f82d10483ad143441e8ad2ba585472f
 Homepage: https://octave.org
 Description: Static libraries for octave
-
-Package: octave-x-static
-Version: 1:9.2.0
-Architecture: x86_64
-Maintainer: @termux-user-repository
-Installed-Size: 153688
-Depends: octave-x (= 1:9.2.0)
-Filename: pool/tur/octave-x-static_1:9.2.0_x86_64.deb
-Size: 15226424
-MD5sum: d1b793a89a8be337dd0b4bae1c646228
-SHA1: e6fdb7e14a44e901c35eda2cb7cc49ff61b107e0
-SHA256: 0de907b2c293bc9b571bb2ba5da77ab492a50a7a2ccc19857192e67f78b217e6
-Homepage: https://octave.org
-Description: Static libraries for octave-x
-
-Package: octave-x
-Version: 1:9.2.0
-Architecture: x86_64
-Maintainer: @termux-user-repository
-Installed-Size: 96832
-Depends: arpack-ng, bzip2, fftw, fltk, fontconfig, freetype, glpk, glu, graphicsmagick, libcurl, libhdf5, libiconv, libopenblas, libsndfile, opengl, openssl, pcre2, portaudio, qhull, qrupdate-ng, qt6-qtbase, qt6-qttools, qt6-qt5compat, rapidjson, readline, suitesparse, sundials, zlib
-Recommends: gnuplot, less
-Conflicts: octave
-Filename: pool/tur/octave-x_1:9.2.0_x86_64.deb
-Size: 21370060
-MD5sum: 95323d22de0f18177593003da697e3ad
-SHA1: f553a0ae48e33ac23194b3a4d3b3840db85517ca
-SHA256: c125aa1c8d857558b8f7d403fe0901fa23e8ea1493ca5652324a9ea1e5ff9784
-Homepage: https://octave.org
-Description: GNU Octave is a high-level language, primarily intended for numerical computations. (with X11 support)
 
 Package: octave
 Version: 1:9.2.0-1
