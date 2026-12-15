@@ -4100,30 +4100,30 @@ Homepage: https://www.mesa3d.org
 Description: An open-source implementation of the OpenGL specification
 
 Package: mfac-mesa-global
-Version: 27.0.0-devel-20261129-r1-0
+Version: 27.0.0-devel-20261129-r1-1
 Architecture: aarch64
 Maintainer: @lfdevs
 Installed-Size: 36
-Depends: mfac-mesa (= 27.0.0-devel-20261129-r1-0)
-Filename: pool/tur/mfac-mesa-global_27.0.0-devel-20261129-r1-0_aarch64.deb
+Depends: mfac-mesa (= 27.0.0-devel-20261129-r1-1)
+Filename: pool/tur/mfac-mesa-global_27.0.0-devel-20261129-r1-1_aarch64.deb
 Size: 1240
-MD5sum: dccf0499b591858cb289ffcad9e247ff
-SHA1: 6bafb496d75f489edc0206ff02cbc67d64f37847
-SHA256: 2860348b5d9667df3720db4e6522008d06a6941ab5eedd17f2fe3870ceca0b9e
+MD5sum: b1d665bc443e52816058ab20ca8881e8
+SHA1: f6e732e04e9c62be91e26ad26ea10acec19c43f6
+SHA256: 82ad63ce30f3d9d2a260978f688527ddbe27f428c63d54d8906b89d9f295d1dc
 Homepage: https://github.com/lfdevs/mesa-for-android-container
 Description: Enable mfac-mesa globally
 
 Package: mfac-mesa
-Version: 27.0.0-devel-20261129-r1-0
+Version: 27.0.0-devel-20261129-r1-1
 Architecture: aarch64
 Maintainer: @lfdevs
 Installed-Size: 23144
-Depends: libandroid-shmem, libc++, libdrm, libglvnd, libllvm (<< 22), libwayland, libx11, libxext, libxfixes, libxshmfence, libxxf86vm, ncurses, vulkan-loader, zlib, zstd
-Filename: pool/tur/mfac-mesa_27.0.0-devel-20261129-r1-0_aarch64.deb
-Size: 5395688
-MD5sum: f968dac7caf0f61976cd2e4a0138f0e2
-SHA1: cdef2061129f46abaab831bebe8144b5234b3a54
-SHA256: cf2d720797d269ed89008dd2c81af79bd2c5359057937184d84e38350c331d56
+Depends: libandroid-shmem, libc++ (>= 30), libdrm, libglvnd, libllvm (<< 22), libwayland, libx11, libxext, libxfixes, libxshmfence, libxxf86vm, ncurses, vulkan-loader, zlib, zstd
+Filename: pool/tur/mfac-mesa_27.0.0-devel-20261129-r1-1_aarch64.deb
+Size: 5396080
+MD5sum: da2cda874308e482766e9a136a71cfe1
+SHA1: 05c0f9d9386d227ef7dd13fc96514a18914a5547
+SHA256: e20bcc20060ba5ce103bce3f9bdc7bfd3dec72b3b1335d25fe076f140f7b4cd1
 Homepage: https://github.com/lfdevs/mesa-for-android-container
 Description: A Mesa fork that adds the Freedreno KGSL backend and Anland support
 
