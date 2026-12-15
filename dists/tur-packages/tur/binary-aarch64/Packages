@@ -3132,60 +3132,60 @@ Homepage: https://github.com/flang-compiler/classic-flang-llvm-project/
 Description: Modular compiler and toolchain technologies library (Version 15, Classic Flang Fork)
 
 Package: libmongoc-static
-Version: 1.30.3-1
+Version: 1.30.3-2
 Architecture: aarch64
 Maintainer: @termux-user-repository
-Installed-Size: 2748
-Depends: libmongoc (= 1.30.3-1)
-Filename: pool/tur/libmongoc-static_1.30.3-1_aarch64.deb
-Size: 460468
-MD5sum: 494c79b8c701d4772d87b8c817fdd7ba
-SHA1: 9f630f38898c5f935feca81fe85f971ab8db60b4
-SHA256: b482aa37bca7f5c3859d443a28e6fcd39c07931afcb999d2af7fd0f3563f6afa
+Installed-Size: 2820
+Depends: libmongoc (= 1.30.3-2)
+Filename: pool/tur/libmongoc-static_1.30.3-2_aarch64.deb
+Size: 463228
+MD5sum: 4a4c97125e85144f6bdbd305274e7062
+SHA1: 2c96c1dd84a180db1d82857641923a006e4f1421
+SHA256: 42ef24cf1b489a055e6936769e217a55d2562da3d336b7101c9a8c32c8eea46c
 Homepage: https://github.com/mongodb/mongo-c-driver
 Description: Static libraries for libmongoc
 
 Package: libmongoc
-Version: 1.30.3-1
+Version: 1.30.3-2
 Architecture: aarch64
 Maintainer: @termux-user-repository
 Installed-Size: 2096
 Depends: libbson, libicu, libmongocrypt, libsasl, libsnappy, openssl, zlib, zstd
-Filename: pool/tur/libmongoc_1.30.3-1_aarch64.deb
-Size: 448720
-MD5sum: 6562badfe7ebce8aff74c18c262a8a04
-SHA1: aef418f316a1dd8bcb856c9cd3491d29627e26c7
-SHA256: 93e4e6f611e0f0dd44803c404937fb267250611ca866715a0727f29e1d823cd3
+Filename: pool/tur/libmongoc_1.30.3-2_aarch64.deb
+Size: 450764
+MD5sum: 69a81bb60bbf56a58bcdea6c771cf148
+SHA1: 6d86a1a90c5323d7b3fc622e36f4d86ad38eb096
+SHA256: 8a3b83ac36ef793edeb64ed6a6e03532c97da440df654ed5e8a0060b68f8a2db
 Homepage: https://github.com/mongodb/mongo-c-driver
 Description: A high-performance MongoDB driver for C
 
 Package: libmongocrypt-static
-Version: 1:1.13.2-1
+Version: 1:1.13.2-2
 Architecture: aarch64
 Maintainer: @termux-user-repository
-Installed-Size: 1804
-Depends: libmongocrypt (= 1:1.13.2-1)
-Filename: pool/tur/libmongocrypt-static_1:1.13.2-1_aarch64.deb
-Size: 284332
-MD5sum: 7f72a0eb194d34bb47495d73e769a268
-SHA1: 72fc4cde941ea3f3000be0cf460070bc8a193502
-SHA256: 2efb582f230ba31721d7e69bce5384cec335e03786e4b340b10d6ff8f54141b7
+Installed-Size: 1848
+Depends: libmongocrypt (= 1:1.13.2-2)
+Filename: pool/tur/libmongocrypt-static_1:1.13.2-2_aarch64.deb
+Size: 283596
+MD5sum: 4427a7d28446941744284c612b33a572
+SHA1: 5f9db3fe7e7abbdc7e4ef6beadb73620138b846f
+SHA256: 7cbcfeada41cba48d822ede3dbd593b1800d1ad94a998f2d1939a2d482f18b24
 Homepage: https://github.com/mongodb/libmongocrypt
 Description: Static libraries for libmongocrypt
 
 Package: libmongocrypt
-Version: 1:1.13.2-1
+Version: 1:1.13.2-2
 Architecture: aarch64
 Maintainer: @termux-user-repository
-Installed-Size: 948
+Installed-Size: 940
 Depends: libbson, libicu, libsasl, libsnappy, openssl
 Conflicts: libmongoc (<< 1.30.3)
 Breaks: libmongoc (<< 1.30.3)
-Filename: pool/tur/libmongocrypt_1:1.13.2-1_aarch64.deb
-Size: 198724
-MD5sum: d1a84b575ed2122c20df68bea8400fc6
-SHA1: c8575fe1078593ee69c6c9554d4da8ebe048d846
-SHA256: d1fd05f88d4e6524e430b3224912226c20013d5f75068cce6b0dd0144f8d845b
+Filename: pool/tur/libmongocrypt_1:1.13.2-2_aarch64.deb
+Size: 191848
+MD5sum: b4fc2539ce1c6d214a9a3df68cb808b0
+SHA1: c188546af1b9a4afb22fadb2001a5b1f84a00999
+SHA256: ab4b98749139ad27afa723934306da219f69a586ddeb672e8913a30f3279e07c
 Homepage: https://github.com/mongodb/libmongocrypt
 Description: The companion C library for MongoDB client side encryption in drivers
 
@@ -4452,16 +4452,16 @@ Homepage: https://nubjs.com
 Description: The fast all-in-one Node.js toolkit: TypeScript runner, script runner and package manager on top of stock node
 
 Package: octave-static
-Version: 1:9.2.0
+Version: 1:9.2.0-1
 Architecture: aarch64
 Maintainer: @termux-user-repository
-Installed-Size: 143652
-Depends: octave (= 1:9.2.0)
-Filename: pool/tur/octave-static_1:9.2.0_aarch64.deb
-Size: 11695324
-MD5sum: 9710532e3e02908741df2f55a337f9af
-SHA1: 0c9988b1a252fb89310cb4f305cccf32eaf7596b
-SHA256: 5fc9607590a6e6350a1c63aee339e7e03fab31b674c2c4f0b9f9471ca7c06364
+Installed-Size: 152420
+Depends: octave (= 1:9.2.0-1)
+Filename: pool/tur/octave-static_1:9.2.0-1_aarch64.deb
+Size: 12878104
+MD5sum: f30419115c21d721a428cb10414419a4
+SHA1: ef816c5f6d5b18e20ea3a9fef8f4a43f34118930
+SHA256: 5f086e8a7c0032620da117b135ba88ffad68b192dcbd14203336751285bcf756
 Homepage: https://octave.org
 Description: Static libraries for octave
 
@@ -4496,18 +4496,18 @@ Homepage: https://octave.org
 Description: GNU Octave is a high-level language, primarily intended for numerical computations. (with X11 support)
 
 Package: octave
-Version: 1:9.2.0
+Version: 1:9.2.0-1
 Architecture: aarch64
 Maintainer: @termux-user-repository
-Installed-Size: 85180
+Installed-Size: 88984
 Depends: arpack-ng, bzip2, fftw, fontconfig, freetype, glpk, graphicsmagick, libcurl, libhdf5, libiconv, libopenblas, libsndfile, openssl, pcre2, portaudio, qhull, qrupdate-ng, rapidjson, readline, suitesparse, sundials, zlib
 Recommends: gnuplot, less
 Conflicts: octave-x
-Filename: pool/tur/octave_1:9.2.0_aarch64.deb
-Size: 17251964
-MD5sum: d296d1c20e43975f754bd348a41aec1b
-SHA1: 1c7595f07ebf712564322e62744bf823b4fde3a6
-SHA256: 414f1ba8baacb00b0f4fdcf0733d208ce55536a8fd92961b90bea60efc4f4957
+Filename: pool/tur/octave_1:9.2.0-1_aarch64.deb
+Size: 18063280
+MD5sum: 0ffb8dcdbcc7a82c19337054425fc1b3
+SHA1: d522e43289f995692e2da1053ebda49c1962aea2
+SHA256: 39b1b610d2d983de6b06fa82a7130d3a15a79db6adf654714908a622ba44f8af
 Homepage: https://octave.org
 Description: GNU Octave is a high-level language, primarily intended for numerical computations. (only CLI)
 

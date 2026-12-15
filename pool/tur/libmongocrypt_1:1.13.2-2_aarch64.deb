@@ -1,16 +1,16 @@
 Package: libmongocrypt
-Version: 1:1.13.2-1
-Architecture: arm
+Version: 1:1.13.2-2
+Architecture: aarch64
 Maintainer: @termux-user-repository
-Installed-Size: 772
+Installed-Size: 940
 Depends: libbson, libicu, libsasl, libsnappy, openssl
 Conflicts: libmongoc (<< 1.30.3)
 Breaks: libmongoc (<< 1.30.3)
-Filename: pool/tur/libmongocrypt_1:1.13.2-1_arm.deb
-Size: 193888
-MD5sum: e88e613ed6c244ffe840ce2baa510955
-SHA1: d12d01ddcdd0fc03d2873845ff018f4c7b597ea3
-SHA256: 1d82b49d2169889562c3a82d2609f854e83c5c22278a389bfe0c316328c654ab
+Filename: pool/tur/libmongocrypt_1:1.13.2-2_aarch64.deb
+Size: 191848
+MD5sum: b4fc2539ce1c6d214a9a3df68cb808b0
+SHA1: c188546af1b9a4afb22fadb2001a5b1f84a00999
+SHA256: ab4b98749139ad27afa723934306da219f69a586ddeb672e8913a30f3279e07c
 Homepage: https://github.com/mongodb/libmongocrypt
 Description: The companion C library for MongoDB client side encryption in drivers
 

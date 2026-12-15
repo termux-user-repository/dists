@@ -2790,60 +2790,60 @@ Homepage: https://github.com/flang-compiler/classic-flang-llvm-project/
 Description: Modular compiler and toolchain technologies library (Version 15, Classic Flang Fork)
 
 Package: libmongoc-static
-Version: 1.30.3-1
+Version: 1.30.3-2
 Architecture: arm
 Maintainer: @termux-user-repository
-Installed-Size: 1928
-Depends: libmongoc (= 1.30.3-1)
-Filename: pool/tur/libmongoc-static_1.30.3-1_arm.deb
-Size: 476796
-MD5sum: 93e36fe4b0ba72c42e6300f3e578d4d8
-SHA1: d5ab00135791c9662d426a119e283fe2c2072b00
-SHA256: 997c5baf189099d695abb0979de4aa3925dfd95f7fbb8f5244e34c304cf24a1d
+Installed-Size: 1952
+Depends: libmongoc (= 1.30.3-2)
+Filename: pool/tur/libmongoc-static_1.30.3-2_arm.deb
+Size: 473348
+MD5sum: 2e3c0daf13c5de51c5bf54c715009fa8
+SHA1: f85d4e25cb394cc4b9a789acff54ca342d4ab64e
+SHA256: c31240a9ad991acefccef37a30a0002a2964e1175b471dbc70ea199e3105574a
 Homepage: https://github.com/mongodb/mongo-c-driver
 Description: Static libraries for libmongoc
 
 Package: libmongoc
-Version: 1.30.3-1
+Version: 1.30.3-2
 Architecture: arm
 Maintainer: @termux-user-repository
-Installed-Size: 1768
+Installed-Size: 1776
 Depends: libbson, libicu, libmongocrypt, libsasl, libsnappy, openssl, zlib, zstd
-Filename: pool/tur/libmongoc_1.30.3-1_arm.deb
-Size: 439312
-MD5sum: 35d9b730080aa8346ef9aef838a4c080
-SHA1: f90ed87b56c6fdca5349eacb551b03c18618ce39
-SHA256: b00036032c26b74a02cdd4a6014e9324037a150483a19e221008c8371dbdf99c
+Filename: pool/tur/libmongoc_1.30.3-2_arm.deb
+Size: 442908
+MD5sum: 75e7c243256e58a7e59a1182218acc3f
+SHA1: e75a76875d895148eccc70c5926a5e3b5e3cc5c6
+SHA256: 01876eb9e893c4c680bb95567d97d12f4ab935286d9ee51b3e07b1a90f88177a
 Homepage: https://github.com/mongodb/mongo-c-driver
 Description: A high-performance MongoDB driver for C
 
 Package: libmongocrypt-static
-Version: 1:1.13.2-1
+Version: 1:1.13.2-2
 Architecture: arm
 Maintainer: @termux-user-repository
-Installed-Size: 1192
-Depends: libmongocrypt (= 1:1.13.2-1)
-Filename: pool/tur/libmongocrypt-static_1:1.13.2-1_arm.deb
-Size: 293876
-MD5sum: 098c91b972fb4e9e3d8fbe109a05cd0e
-SHA1: c851fa38f09898c9fcd05da179702e86a0ce32a0
-SHA256: 7ebef30b02d9e650a0cfcc7785366afc670fda4f3c718099d3e1b9e120a5de84
+Installed-Size: 1200
+Depends: libmongocrypt (= 1:1.13.2-2)
+Filename: pool/tur/libmongocrypt-static_1:1.13.2-2_arm.deb
+Size: 286696
+MD5sum: 16db742cfd25d39f41c392c0a52532c9
+SHA1: 537889208b762b44614636007434f1a3791f4430
+SHA256: ad10b6df27759ac948a6dee225e5d8c51c7caea7f2d383c0111083287923d3f5
 Homepage: https://github.com/mongodb/libmongocrypt
 Description: Static libraries for libmongocrypt
 
 Package: libmongocrypt
-Version: 1:1.13.2-1
+Version: 1:1.13.2-2
 Architecture: arm
 Maintainer: @termux-user-repository
-Installed-Size: 772
+Installed-Size: 764
 Depends: libbson, libicu, libsasl, libsnappy, openssl
 Conflicts: libmongoc (<< 1.30.3)
 Breaks: libmongoc (<< 1.30.3)
-Filename: pool/tur/libmongocrypt_1:1.13.2-1_arm.deb
-Size: 193888
-MD5sum: e88e613ed6c244ffe840ce2baa510955
-SHA1: d12d01ddcdd0fc03d2873845ff018f4c7b597ea3
-SHA256: 1d82b49d2169889562c3a82d2609f854e83c5c22278a389bfe0c316328c654ab
+Filename: pool/tur/libmongocrypt_1:1.13.2-2_arm.deb
+Size: 186420
+MD5sum: 1a7c559ce03cda05ae6c35b6e17fd2f1
+SHA1: 3f96739d495953d0d0acaf7f3f5c4355b9af6ee1
+SHA256: 5a9f11996304821d8ae556c1d3c98ea44e62ff55ca867489fc0beb255a3d80a1
 Homepage: https://github.com/mongodb/libmongocrypt
 Description: The companion C library for MongoDB client side encryption in drivers
 
