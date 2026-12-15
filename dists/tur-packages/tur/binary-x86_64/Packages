@@ -4425,6 +4425,36 @@ SHA256: 01701a5e43f4f2d79f169e7c87a52e7c5f82d10483ad143441e8ad2ba585472f
 Homepage: https://octave.org
 Description: Static libraries for octave
 
+Package: octave-x-static
+Version: 1:9.2.0-1
+Architecture: x86_64
+Maintainer: @termux-user-repository
+Installed-Size: 162352
+Depends: octave-x (= 1:9.2.0-1)
+Filename: pool/tur/octave-x-static_1:9.2.0-1_x86_64.deb
+Size: 16669732
+MD5sum: 5b8c8907ae83e437c8f26cfe92cdf100
+SHA1: 878e7539255eba13ba5478c171f6462837b958fe
+SHA256: c764a8188a074ed325a33d6d474d36c1b7b20ee24583137c4f67c765f6b7bbbf
+Homepage: https://octave.org
+Description: Static libraries for octave-x
+
+Package: octave-x
+Version: 1:9.2.0-1
+Architecture: x86_64
+Maintainer: @termux-user-repository
+Installed-Size: 102248
+Depends: arpack-ng, bzip2, fftw, fltk, fontconfig, freetype, glpk, glu, graphicsmagick, libcurl, libhdf5, libiconv, libopenblas, libsndfile, opengl, openssl, pcre2, portaudio, qhull, qrupdate-ng, qt6-qtbase, qt6-qttools, qt6-qt5compat, rapidjson, readline, suitesparse, sundials, zlib
+Recommends: gnuplot, less
+Conflicts: octave
+Filename: pool/tur/octave-x_1:9.2.0-1_x86_64.deb
+Size: 22848572
+MD5sum: 99cd843de99f2c929200c67d937d6bba
+SHA1: 64070578e7a752f92fabfdc77eedd3618886865a
+SHA256: 1e9cb39b3f945b214797a7920105987946c28444841122a7f00f426ecdb877e7
+Homepage: https://octave.org
+Description: GNU Octave is a high-level language, primarily intended for numerical computations. (with X11 support)
+
 Package: octave
 Version: 1:9.2.0-1
 Architecture: x86_64
