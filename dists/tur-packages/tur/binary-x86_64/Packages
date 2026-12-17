@@ -5172,6 +5172,35 @@ SHA256: ae7076b1f29bfd90539e6dd039ff322f0c2cad77f4629f5f8db47c9c69e8283c
 Homepage: https://www.ppsspp.org/
 Description: PlayStation Portable emulator
 
+Package: pulsar-static
+Version: 1.133.1
+Architecture: x86_64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 4772
+Depends: pulsar (= 1.133.1)
+Filename: pool/tur/pulsar-static_1.133.1_x86_64.deb
+Size: 539196
+MD5sum: df93a89b6d955fe28659b6c8c71d3cd5
+SHA1: 85d7aaedc9c77244a6fbfa14ca1f1c2ce7ca67b1
+SHA256: 5517b5c862a5686a741e4456bb0e8f3c69a8924d2166d944196621b5534a8317
+Homepage: https://pulsar-edit.dev/
+Description: Static libraries for pulsar
+
+Package: pulsar
+Version: 1.133.1
+Architecture: x86_64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 345948
+Depends: electron43, git, libiconv, libsecret, libwayland, libx11, libxkbcommon, libxkbfile, nodejs | nodejs-lts, ripgrep
+Suggests: clang, make, python
+Filename: pool/tur/pulsar_1.133.1_x86_64.deb
+Size: 54608792
+MD5sum: 6fb4e6d703a2e5c72aaae4d5b1ce424c
+SHA1: 51abfcfbc62231568a06eca5851b0158daf977b1
+SHA256: 9d787f1dd5607ccb96b1145b5f92cf70f7e4f9a44c9ea3f432219576a98611d5
+Homepage: https://pulsar-edit.dev/
+Description: A community-led hyper-hackable text editor
+
 Package: pybind11
 Version: 2.13.6-2
 Architecture: x86_64
