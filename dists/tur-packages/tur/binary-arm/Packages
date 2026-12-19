@@ -132,6 +132,20 @@ SHA256: 9ab7009f4f63deccfd62926a13467d6f7de40df5a189d6108c32c29c26da22eb
 Homepage: https://github.com/lev73748/akg
 Description: Fast package manager for Termux written in Rust
 
+Package: altair-graphql-client
+Version: 8.5.15
+Architecture: arm
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 219948
+Depends: electron43, libx11, xdg-utils
+Filename: pool/tur/altair-graphql-client_8.5.15_arm.deb
+Size: 38999740
+MD5sum: 1928a54ba6ed522e2effaae9416c200a
+SHA1: 9accef33f52852e4820d4629dea45823b9033d7f
+SHA256: 69c95ee98cd19396e3521d1903847417d6f3997d99f4cad8a69ad38ec520fde6
+Homepage: https://altairgraphql.dev
+Description: Feature-rich GraphQL client for all platforms
+
 Package: another-redis-desktop-manager
 Version: 1.7.6
 Architecture: arm
@@ -705,6 +719,20 @@ SHA1: d8c840d3373431355657507c5c019c5d87c14cce
 SHA256: 407f8710a34799c1b9bde6701f62333c750751391ecd3678700be8bc46324899
 Homepage: https://djoffe.com/gnukem
 Description: Dave Gnukem is an open source retro-style 2D scrolling platform shooter, inspired by and similar to Duke Nukem 1 (a famous original 1991 game that launched the Duke Nukem series)
+
+Package: dbgate
+Version: 7.4.0
+Architecture: arm
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 106684
+Depends: electron43, libx11
+Filename: pool/tur/dbgate_7.4.0_arm.deb
+Size: 14865452
+MD5sum: 8e6d1db1eb59207de475faceea6e2689
+SHA1: 6a3320ba1adc5e71bc9a9e8f2011a384233ac90a
+SHA256: 4322ced64e6c4305175bb98ff8fb7ed8da9363c025a7613bdc8040a2d6e0b50d
+Homepage: https://www.dbgate.io
+Description: Cross-platform database manager for SQL and NoSQL databases
 
 Package: dcfldd
 Version: 1.9.3
@@ -6758,6 +6786,21 @@ SHA1: 76b699463a0507fbd3dee268f7aec05a7ae60e37
 SHA256: 9ec61680dc520c23e503c83f2e990e7452abd9d079c77b35ef6f28e720d03d07
 Homepage: https://github.com/stern/stern
 Description: Multi pod and container log tailing for Kubernetes - Fork of https://github.com/wercker/stern
+
+Package: streamtube
+Version: 1.0.7
+Architecture: arm
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 34772
+Depends: fontconfig, freetype, libwayland, libx11, libxcb, libxkbcommon, mpv | mpv-x, vulkan-loader-generic
+Recommends: ffmpeg, vulkan-icd, yt-dlp
+Filename: pool/tur/streamtube_1.0.7_arm.deb
+Size: 12625632
+MD5sum: 63680cba128021f0674349f36a8c461d
+SHA1: 775c796f50974c88c37e711cd6213f95e7050f70
+SHA256: 3945ff6931c9c9b6230bea042bbfe69593647b16d1f9362fa75803f3dae3e0bb
+Homepage: https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop
+Description: A native YouTube client with SponsorBlock, DeArrow and Return YouTube Dislike
 
 Package: sttr
 Version: 0.2.30

@@ -132,6 +132,20 @@ SHA256: f7f3cc41e41c08808e2743c36d271fdaa70acb2596f7d31573b3754c73b6fc5d
 Homepage: https://github.com/lev73748/akg
 Description: Fast package manager for Termux written in Rust
 
+Package: altair-graphql-client
+Version: 8.5.15
+Architecture: aarch64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 219948
+Depends: electron43, libx11, xdg-utils
+Filename: pool/tur/altair-graphql-client_8.5.15_aarch64.deb
+Size: 39000500
+MD5sum: 4f0ba87916461bd35872f635d10ddfca
+SHA1: 2b3d3d93173b2c4701124156e53b53683159e8ef
+SHA256: 16e04fc2a27b1673590581e10823e4c9ccfeb0ae0ff2b89d6569311102f68f78
+Homepage: https://altairgraphql.dev
+Description: Feature-rich GraphQL client for all platforms
+
 Package: another-redis-desktop-manager
 Version: 1.7.6
 Architecture: aarch64
@@ -331,17 +345,17 @@ Homepage: https://bazel.build/
 Description: Correct, reproducible, and fast builds for everyone (Version 8)
 
 Package: bazel9
-Version: 9.3.3
+Version: 9.4.0
 Architecture: aarch64
 Maintainer: @termux-user-repository
-Installed-Size: 85516
-Depends: libarchive, openjdk-21, patch, unzip, zip
+Installed-Size: 87360
+Depends: ca-certificates, libarchive, openjdk-21, patch, unzip, zip
 Breaks: openjdk-11, openjdk-17
-Filename: pool/tur/bazel9_9.3.3_aarch64.deb
-Size: 36903316
-MD5sum: 428a7630adf91623c1b6d5d823c3c87a
-SHA1: 7f7b441a57e71a9628f964a63add871daef34d28
-SHA256: 590bc60fc19d7cfda66bec56bd1ad627f659289ec4023b170a8e4a67b86a69ee
+Filename: pool/tur/bazel9_9.4.0_aarch64.deb
+Size: 37336552
+MD5sum: de7e5728ffeed82eb57a235a405d881e
+SHA1: 890652a09f066dfe04334a94256ceaeaf1d61a8a
+SHA256: def6d6690974a1c6d1adfcbc18df630bd50ce40004d019ba4ea78f5d60f27376
 Homepage: https://bazel.build/
 Description: Correct, reproducible, and fast builds for everyone (Version 9)
 
@@ -879,6 +893,20 @@ SHA1: 3c79f575ef2459757ae1930473baf9eab025c3f7
 SHA256: 3441a904ce4889c65e512ce14fccd590d68b9a401f0abdda2eb55f11c08fc13c
 Homepage: https://djoffe.com/gnukem
 Description: Dave Gnukem is an open source retro-style 2D scrolling platform shooter, inspired by and similar to Duke Nukem 1 (a famous original 1991 game that launched the Duke Nukem series)
+
+Package: dbgate
+Version: 7.4.0
+Architecture: aarch64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 107136
+Depends: electron43, libx11
+Filename: pool/tur/dbgate_7.4.0_aarch64.deb
+Size: 14909776
+MD5sum: 94943d48ba68e4676301cbfd0e16fcd9
+SHA1: df9fee166992caec504258b80821bfb096cebda5
+SHA256: 6971556a2d5ddcf54252ebb23767412b372f236c84d436c1d349061337693ce4
+Homepage: https://www.dbgate.io
+Description: Cross-platform database manager for SQL and NoSQL databases
 
 Package: dcfldd
 Version: 1.9.3
@@ -7107,6 +7135,21 @@ SHA1: 7fe47170cb2ac51dd91809f2b851b6256837bc61
 SHA256: 31b7f9cbd15731d7b83e34156d092d720b0015657bd96f90edf10486d60c3058
 Homepage: https://github.com/stern/stern
 Description: Multi pod and container log tailing for Kubernetes - Fork of https://github.com/wercker/stern
+
+Package: streamtube
+Version: 1.0.7
+Architecture: aarch64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 53424
+Depends: fontconfig, freetype, libwayland, libx11, libxcb, libxkbcommon, mpv | mpv-x, vulkan-loader-generic
+Recommends: ffmpeg, vulkan-icd, yt-dlp
+Filename: pool/tur/streamtube_1.0.7_aarch64.deb
+Size: 13302100
+MD5sum: 320438100df729e01aedd9186a32e451
+SHA1: 3555ba649e4ab897545d71340021285ecef1b6c4
+SHA256: ca0beb2b967eea3dcb8df4a6ff1ef97491a8dade84eb0800d780d5d48c61dc1f
+Homepage: https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop
+Description: A native YouTube client with SponsorBlock, DeArrow and Return YouTube Dislike
 
 Package: sttr
 Version: 0.2.30
