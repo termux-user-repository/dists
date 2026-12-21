@@ -1143,16 +1143,16 @@ Homepage: https://github.com/GitSquared/edex-ui
 Description: A cross-platform, customizable science fiction terminal emulator with advanced monitoring & touchscreen support
 
 Package: effectcraft
-Version: 0.26.0
+Version: 0.27.0
 Architecture: x86_64
 Maintainer: @termux
-Installed-Size: 122328
+Installed-Size: 138312
 Depends: libx11, libxcb, libxcursor, libxi, libxrandr, libxkbcommon, vulkan-loader-android, hicolor-icon-theme, alsa-lib, alsa-plugins
-Filename: pool/tur/effectcraft_0.26.0_x86_64.deb
-Size: 35168212
-MD5sum: 32973adcd961dc975335aa7461fe4266
-SHA1: b11749b9e2cb7fcbff0ff46de05a1529929e7065
-SHA256: 9501f64f9bd44c478e31b664dbd158e218612d8a0498541699218a6cc2be3117
+Filename: pool/tur/effectcraft_0.27.0_x86_64.deb
+Size: 40560244
+MD5sum: 2b0e7563a9fb8259363113a9d9b33ecc
+SHA1: e05c9cdccb37a9f76e664a7e58911aa5055d3182
+SHA256: d3f7190ee2ecf53e22ab7a167a9eaca8f39da72f7051edcee1eaa8dc87a0fa9f
 Homepage: https://github.com/storytold/effectcraft
 Description: Native open-source motion-graphics and effects editor in pure Rust (eframe/wgpu)
 
@@ -6898,6 +6898,21 @@ SHA1: 5b253159c0d50c42a48225abc9ba14f7cfcb21f9
 SHA256: 52d3de4527ddbdfd4433b15fd10ccfe4969d10e4809bdc994a0bd585572dbf6a
 Homepage: https://github.com/sentinel-cli/sentinel
 Description: Statically compiled, zero-dependency Git pre-commit secret detector
+
+Package: serein
+Version: 1.0.0~nightly.20261219.137
+Architecture: x86_64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 127268
+Depends: alsa-lib, fontconfig, gdk-pixbuf, glib, gst-plugins-base, gstreamer, gtk4, libc++, libcairo, libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, pango, pulseaudio, vulkan-loader-generic, webkitgtk-6.0
+Recommends: ffmpeg, gst-libav, gst-plugins-good, vulkan-icd
+Filename: pool/tur/serein_1.0.0.nightly.20261219.137_x86_64.deb
+Size: 56322736
+MD5sum: 45751684266507c655bfce537ddbb842
+SHA1: 4ac9da14bbfe5fef5f3708b45a943a64d407eb17
+SHA256: 80824f4fff1e42a192f95b90c90acce20054755c8f3550e84043be7ff646307d
+Homepage: https://github.com/ViceVerse-cz/Serein
+Description: Lightweight native Discord client written in Rust
 
 Package: shadowenv
 Version: 4.0.0
