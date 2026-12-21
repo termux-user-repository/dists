@@ -394,16 +394,16 @@ Homepage: http://www.boxedwine.org/
 Description: Boxedwine is an Linux and x86 CPU emulator that is specialized for running Wine.
 
 Package: brave
-Version: 1.101.66
+Version: 1.101.67
 Architecture: arm
 Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
-Installed-Size: 432816
+Installed-Size: 433088
 Depends: atk, cups, dbus, fontconfig, gtk3, krb5, libc++, libevdev, libxkbcommon, libminizip, libnss, libx11, mesa, openssl, pango, pipewire, pulseaudio, zlib
-Filename: pool/tur/brave_1.101.66_arm.deb
-Size: 115247808
-MD5sum: ceaf2c60601500945e50fa9dcb18351b
-SHA1: f038af232101c3023869521b3ec79f11ddeaa1ef
-SHA256: 4b84d93e78dea29601bd32026a4cb862a3385286ef27e1550600694452d0b976
+Filename: pool/tur/brave_1.101.67_arm.deb
+Size: 115136004
+MD5sum: f04edb581a2b5fddeb3b78e3aa11f0b5
+SHA1: b5affee635cca2fd8bbf2bbfa851a9cb85d7386e
+SHA256: aaaa742e839d3d70d7c8f2d5ca11edc552750835e8439dcd971e914be303efef
 Homepage: https://brave.com/
 Description: Privacy-focused web browser based on Chromium
 
@@ -6524,6 +6524,21 @@ SHA1: 28565eff1a1a8bba9cd73c26e90b160d4a54a345
 SHA256: fb186a70fa9dd23aeb643bb308619fc2d4626d0a4996bdc255cd34b24f9a6301
 Homepage: https://www.rust-lang.org/
 Description: Rust compiler and utilities (nightly version)
+
+Package: rustcord
+Version: 0.4.52
+Architecture: arm
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 49880
+Depends: alsa-lib, dbus, gdk-pixbuf, glib, gst-plugins-base, gstreamer, gtk3, libc++, libcairo, libglvnd, libsoup3, libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, pango, pulseaudio, webkit2gtk-4.1
+Recommends: gst-libav, gst-plugins-bad, gst-plugins-good
+Filename: pool/tur/rustcord_0.4.52_arm.deb
+Size: 21029840
+MD5sum: ceb34170ce228d87fd0eb4815891eb19
+SHA1: 7b09e44a8234ccbde4a91397c3531885fe11abd5
+SHA256: 5e840b1fbc0ddddfb0a62ab6f9f5e595faf7fc016145908a0b5b55e1f7b7e8f9
+Homepage: https://github.com/VRonGitHub/RustCord
+Description: Lightweight native Discord client written in Rust
 
 Package: scorched3d
 Version: 44
