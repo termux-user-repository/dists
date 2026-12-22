@@ -155,8 +155,10 @@ upload_debs() {
     pushd $DEB_DIR
     for deb in *.deb; do
         modified_name="$(echo "$deb" | sed 's/[^\a-zA-Z0-9._+-]/./g')"
-        mv -n "$deb" "$modified_name"
-        echo "$modified_name" >> $non_uploaded_list
+        if [[ "$deb" != "$modified_name" ]]; then
+            mv -f -- "$deb" "$modified_name"
+        fi
+        echo "$modified_name" >> "$non_uploaded_list"
     done
     shopt -u nullglob
     for deb_name in $(cat $non_uploaded_list); do
