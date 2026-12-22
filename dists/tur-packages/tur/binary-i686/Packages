@@ -132,6 +132,19 @@ SHA256: e126192433e1e4aa673b8fb1cf75c4ecef9251f8f38aa83c2d6a53c644caccb5
 Homepage: https://github.com/lev73748/akg
 Description: Fast package manager for Termux written in Rust
 
+Package: anland
+Version: 5.13.5
+Architecture: i686
+Maintainer: @lfdevs
+Installed-Size: 72
+Filename: pool/tur/anland_5.13.5_i686.deb
+Size: 13500
+MD5sum: 8ef33ecd17201e6c3831fea58c56624d
+SHA1: ae4988d7af4fbf2aa16f5f728314e382f792becb
+SHA256: 752e3543b3e69a3abe5bed548ef75064b0ad8eb62c4c803acd8a13dfb07b5354
+Homepage: https://github.com/lfdevs/anland-termux
+Description: Anland display daemon
+
 Package: aptitude
 Version: 0.8.13-5
 Architecture: i686
@@ -1369,6 +1382,21 @@ SHA1: 096a4bbb4ed5f9e4037011f3abbd69ba3443c5b4
 SHA256: 9d1130a485c42b739d975705b000ee2e81142384e5daa0f4bfbf78d4497be689
 Homepage: https://github.com/bestouff/genext2fs
 Description: Build ext2 filesystem image without mounting for copying files (like mkfs.fat + mcopy in one go)
+
+Package: geolibre
+Version: 3.15.0
+Architecture: i686
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 61116
+Depends: dbus, gdk-pixbuf, glib, gtk3, libcairo, libsoup3, openssl, webkit2gtk-4.1
+Recommends: python, uv
+Filename: pool/tur/geolibre_3.15.0_i686.deb
+Size: 51108604
+MD5sum: 276d27009b60a58d85ac13e3ba06bf4e
+SHA1: 1a79315c4838332b5c34d8731bbd3eaf4c545280
+SHA256: fcdbfebe1fc002ba64e8c2cbb5e0f4ff2524f80945602965ecdb8960229a9a69
+Homepage: https://geolibre.app/
+Description: A lightweight, cloud-native desktop GIS for geospatial data
 
 Package: gh-dash
 Version: 4.28.0

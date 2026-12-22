@@ -146,6 +146,19 @@ SHA256: 16e04fc2a27b1673590581e10823e4c9ccfeb0ae0ff2b89d6569311102f68f78
 Homepage: https://altairgraphql.dev
 Description: Feature-rich GraphQL client for all platforms
 
+Package: anland
+Version: 5.13.5
+Architecture: aarch64
+Maintainer: @lfdevs
+Installed-Size: 76
+Filename: pool/tur/anland_5.13.5_aarch64.deb
+Size: 13496
+MD5sum: 057910ad64468e2f87f001b3e9c8b5d6
+SHA1: 56e900cdcdba6cb90ae88043ec10d3599a2bcf4d
+SHA256: 3cd58d2399cf70ecb1c7c22aebc8c3242f6e51ab80c112634cabe2b160ac111c
+Homepage: https://github.com/lfdevs/anland-termux
+Description: Anland display daemon
+
 Package: another-redis-desktop-manager
 Version: 1.7.6
 Architecture: aarch64
@@ -1824,6 +1837,21 @@ SHA1: 87fa1e90557d2ff42a2bb62725cc1050974ea995
 SHA256: 5cfd7878d161e3375634869fd33147a9fe6b43fd39bfcccd65522ee5139257a6
 Homepage: https://github.com/bestouff/genext2fs
 Description: Build ext2 filesystem image without mounting for copying files (like mkfs.fat + mcopy in one go)
+
+Package: geolibre
+Version: 3.15.0
+Architecture: aarch64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 60304
+Depends: dbus, gdk-pixbuf, glib, gtk3, libcairo, libsoup3, openssl, webkit2gtk-4.1
+Recommends: python, uv
+Filename: pool/tur/geolibre_3.15.0_aarch64.deb
+Size: 50554772
+MD5sum: fcf97d9037066d17166ed93d8d365298
+SHA1: e6f8d13706336bf47a50e74d34c69e1a7497c3bb
+SHA256: 8447918a818546aed9958797e0bf51bc129d57c5b23278cbe4155eabbb09562e
+Homepage: https://geolibre.app/
+Description: A lightweight, cloud-native desktop GIS for geospatial data
 
 Package: gh-dash
 Version: 4.28.0
