@@ -359,6 +359,20 @@ SHA256: ec6c0ad591a1ca0cb32164a172c737ebe609769562d5b6d57225c8583c96bf2e
 Homepage: https://bazel.build/
 Description: Correct, reproducible, and fast builds for everyone (Version 9)
 
+Package: beekeeper-studio
+Version: 6.3.6
+Architecture: x86_64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 780560
+Depends: electron43, libx11
+Filename: pool/tur/beekeeper-studio_6.3.6_x86_64.deb
+Size: 127350020
+MD5sum: f1857a7a57d761f7da0ababa12148384
+SHA1: 03c0c36396cdf5b7b2c90dc16a40939033b6c5b4
+SHA256: 3336956ee87c9e0026baa4882ceed34896ad1baf3e4060b8e9e51c8b166ea644
+Homepage: https://www.beekeeperstudio.io
+Description: Modern and easy to use SQL client and database manager
+
 Package: beets
 Version: 2.15.0
 Architecture: x86_64
@@ -4199,16 +4213,16 @@ Homepage: https://moarvm.org/
 Description: Virtual machine for Rakudo Perl 6 and NQP
 
 Package: mockoon
-Version: 9.11.0
+Version: 9.12.0
 Architecture: x86_64
 Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
-Installed-Size: 51524
-Depends: electron43, libx11, xdg-utils
-Filename: pool/tur/mockoon_9.11.0_x86_64.deb
-Size: 5582184
-MD5sum: 2d71a69621dad96086b78a52590d3b5a
-SHA1: 8fec8cff550c0398afbc77147fdbafe7f92c6a87
-SHA256: 7e5b885d38fad1b15332d4d23e85dd5054340b366ac338849baa25028ee950f3
+Installed-Size: 51476
+Depends: electron43, libx11
+Filename: pool/tur/mockoon_9.12.0_x86_64.deb
+Size: 5575620
+MD5sum: 46b72f4f260c0cdc2cb243c98804e85a
+SHA1: ba973f4a8de5c6da687858af36e5f352978e4a75
+SHA256: b1744b5ace5580fb93a0701e52519543f17d65f3f1a5b3f4cf8a6a627e9effcc
 Homepage: https://mockoon.com
 Description: Easiest and quickest way to run mock APIs locally
 
@@ -6565,21 +6579,6 @@ SHA1: 0b93dfaca8ac1258d2f54b24988f0e7bf84707d4
 SHA256: 902519167a5bc214e66fee107d140e2a0e385a8543cb7f33bdb908f4f7a746c9
 Homepage: https://github.com/TNTwise/rife-ncnn-vulkan
 Description: TNTwise's fork of rife-ncnn-vulkan: RIFE, Real-Time Intermediate Flow Estimation for Video Frame Interpolation implemented with ncnn library
-
-Package: rscode
-Version: 1.151.0.4
-Architecture: x86_64
-Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
-Installed-Size: 329056
-Depends: bun, curl, fontconfig, gdk-pixbuf, glib, gtk3, krb5, libc++, libcairo, libsoup3, libsqlite, libwayland, libx11, libxcb, libxkbcommon, openssl, pango, procps, ripgrep, vulkan-loader-generic, webkit2gtk-4.1, zlib
-Recommends: git, vulkan-icd
-Filename: pool/tur/rscode_1.151.0.4_x86_64.deb
-Size: 66449440
-MD5sum: 06c9be9c96b6637d75cefd60e43e432f
-SHA1: 60e102e48070e82beafc0ab91b1c314d8db05197
-SHA256: f96a64232a4cc3741c27da2e88e4b5d6ea44d08dc024dbfaa0b4574ab2d92a92
-Homepage: https://github.com/rokartur/rscode
-Description: VS Code rebuilt as a native app in Rust
 
 Package: rsudo
 Version: 0.1.0
