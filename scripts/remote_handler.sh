@@ -11,14 +11,13 @@ dists_template_repo="tur-dists/package-template"
 
 repo_ready() {
     local full_repo="$1"
-    local repo_readme_url="https://api.github.com/repos/$full_repo/contents/README.md"
+    local readme_name=""
 
-    if gh repo view "$full_repo" >/dev/null 2>&1 && \
-        [[ "$(curl -s "$repo_readme_url" | jq -r '.name')" == "README.md" ]]; then
-        return 0
-    else
-        return 1
+    if gh repo view "$full_repo" >/dev/null 2>&1; then
+        readme_name=$(gh api "repos/$full_repo/contents/README.md" --jq '.name' 2>/dev/null || true)
+        [[ "$readme_name" == "README.md" ]] && return 0
     fi
+    return 1
 }
 
 wait_for_repo_ready() {
@@ -254,7 +253,7 @@ drop_date_only_changes() {
 }
 
 build_version_changes() {
-    declare -A old_ver new_ver
+    declare -A old_ver new_ver rebuilt_ver seen
     local status file base pkg ver
     while IFS=$'\t' read -r status file; do
         [[ "$file" == pool/*/*.deb ]] || continue
@@ -265,15 +264,24 @@ build_version_changes() {
         case "$status" in
             D) [[ -z "${old_ver[$pkg]:-}" ]] && old_ver["$pkg"]="$ver" ;;
             A) [[ -z "${new_ver[$pkg]:-}" ]] && new_ver["$pkg"]="$ver" ;;
+            M) [[ -z "${rebuilt_ver[$pkg]:-}" ]] && rebuilt_ver["$pkg"]="$ver" ;;
         esac
     done < <(git diff --cached --no-renames --name-status -- pool/)
 
     local p
-    for p in $(printf '%s\n' "${!new_ver[@]}" | sort); do
-        if [[ -n "${old_ver[$p]:-}" ]]; then
-            printf -- '- %s: %s -> %s\n' "$p" "${old_ver[$p]}" "${new_ver[$p]}"
+    for p in "${!new_ver[@]}" "${!rebuilt_ver[@]}"; do
+        seen["$p"]=1
+    done
+
+    for p in $(printf '%s\n' "${!seen[@]}" | sort); do
+        if [[ -n "${new_ver[$p]:-}" ]]; then
+            if [[ -n "${old_ver[$p]:-}" ]]; then
+                printf -- '- %s: %s -> %s\n' "$p" "${old_ver[$p]}" "${new_ver[$p]}"
+            else
+                printf -- '- %s: %s\n' "$p" "${new_ver[$p]}"
+            fi
         else
-            printf -- '- %s: %s\n' "$p" "${new_ver[$p]}"
+            printf -- '- %s: %s (rebuilt)\n' "$p" "${rebuilt_ver[$p]}"
         fi
     done
 }
@@ -282,8 +290,8 @@ commit() {
     drop_date_only_changes
     pushd $(dirname $BASE_DIR)
     echo "pushing changes"
-    if [[ $(git status --porcelain) ]]; then
-        git add .
+    if [[ -n "$(git status --porcelain -- pool dists)" ]]; then
+        git add -- pool dists
         local commit_message="Update dists files"
         if [[ -n "${updated_packages:-}" ]]; then
             commit_message="Updated: ${updated_packages% }"

@@ -19,16 +19,29 @@ Components=$(for i in "${components_array[@]}";do echo -n "$i ";done)
 Description="Created with love for Termux community"
 
 download_unprocessed_debs() {
-    pushd $BASE_DIR
+    pushd "$BASE_DIR"
     rm -rf ./*.tar
-    # Having no pending tarball is not an error: dists still needs to be
-    # rebuilt and re-signed from the current pool state, e.g. after manual
-    # edits to the repository.
-    if ! gh release download -R termux-user-repository/tur 0.1 -p "*.tar"; then
+    # Query assets first so API/network failures abort the build instead of
+    # being silently treated as "no pending tarballs". Having no pending
+    # tarball is not an error: dists still needs to be rebuilt and re-signed
+    # from the current pool state, e.g. after manual edits to the repository.
+    local pending_tars
+    if ! pending_tars=$(gh release view -R termux-user-repository/tur 0.1 --json assets -q '.assets[].name | select(endswith(".tar"))'); then
+        echo "failed to query pending tarballs" >&2
+        popd
+        return 1
+    fi
+    if [[ -z "$pending_tars" ]]; then
         echo "no pending tarballs to download"
+        popd
+        return 0
+    fi
+    if ! gh release download -R termux-user-repository/tur 0.1 -p "*.tar"; then
+        echo "failed to download pending tarballs" >&2
+        popd
+        return 1
     fi
     popd
-    
 }
 create_dist_structure() {
     echo "Creating dist structure"
@@ -245,7 +258,7 @@ generate_release_file() {
         esac
         echo "processing $sum"
         echo "${sum}:" >> $r_file
-        for file in $(find $Components -type f);do
+        for file in $(find $Components -type f | LC_ALL=C sort);do
             generated_sum=$($checksum $file | cut -d' ' -f1 )
             filename_and_size=$(wc -c $file)
             echo " $generated_sum $filename_and_size" >> $r_file
