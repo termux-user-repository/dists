@@ -268,20 +268,27 @@ generate_release_file() {
 
 }
 sign_release_file() {
-    cd $Dists_DIR/$Suite
-    if [[ -n "$SEC_KEY" ]]; then
+    cd "$Dists_DIR/$Suite"
+    local gpg_key="${GPG_KEY_ID:-43EEC3A2934343315717FF6F6A5C550C260667D1}"
+    if [[ -n "${SEC_KEY:-}" ]]; then
+        local tmp_gnupghome
+        tmp_gnupghome=$(mktemp -d)
+        chmod 700 "$tmp_gnupghome"
+        trap "GNUPGHOME='$tmp_gnupghome' gpgconf --kill gpg-agent 2>/dev/null || true; rm -rf '$tmp_gnupghome'" EXIT RETURN
+        export GNUPGHOME="$tmp_gnupghome"
         echo "Importing key"
-        if echo -n "$SEC_KEY" | base32 --decode | gpg --import --batch --yes;then
-              echo "*********key imported successfully********"
+        if printf '%s' "$SEC_KEY" | base32 --decode | gpg --import --batch --yes; then
+            echo "*********key imported successfully********"
         else
-            echo "Issues while importing private key"
-            exit 1
+            echo "Issues while importing private key" >&2
+            return 1
         fi
-
     fi
     echo "Signing Release file"
-    gpg --passphrase "$(echo -n $SEC_PASS | base32 --decode)" --batch --yes --pinentry-mode loopback -u 43EEC3A2934343315717FF6F6A5C550C260667D1 -bao ./Release.gpg Release
-    gpg --passphrase "$(echo -n $SEC_PASS | base32 --decode)" --batch --yes --pinentry-mode loopback -u 43EEC3A2934343315717FF6F6A5C550C260667D1 --clear-sign --output InRelease Release
+    printf '%s' "${SEC_PASS:-}" | tr -d '[:space:]' | base32 --decode | \
+        gpg --passphrase-fd 0 --batch --yes --pinentry-mode loopback -u "$gpg_key" -bao ./Release.gpg Release
+    printf '%s' "${SEC_PASS:-}" | tr -d '[:space:]' | base32 --decode | \
+        gpg --passphrase-fd 0 --batch --yes --pinentry-mode loopback -u "$gpg_key" --clear-sign --output InRelease Release
 }
 download_unprocessed_debs
 create_dist_structure
