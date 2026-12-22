@@ -6,17 +6,19 @@ on:
   workflow_dispatch:
   repository_dispatch:
     types: ["from_tur"]
-  
+
+concurrency:
+  group: build_dists
+  cancel-in-progress: false
+
 jobs:
   Updating_dist:
     runs-on: ubuntu-22.04
-    concurrency: build_dists
     steps:
-      - name: Set up mutex
-        uses: ben-z/gh-action-mutex@v1.0.0-alpha.10
-
       - name: Check out repository code
         uses: actions/checkout@v2
+        with:
+          ref: master
       - name: Set git cred
         uses: oleksiyrudenko/gha-git-credentials@v2.1
         with:
