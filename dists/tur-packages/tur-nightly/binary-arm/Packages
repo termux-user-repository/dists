@@ -11,6 +11,19 @@ SHA256: 5e55af65e10b8a84c899381db6caa0b33fe905e14941c0d6d96d5785d63a5514
 Homepage: https://github.com/termux-user-repository/tur
 Description: Dummy test for TUR Nightly
 
+Package: rust-nightly-docs
+Version: 1.100.0-2026.08.24-nightly-2
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 940520
+Filename: pool/tur-nightly/rust-nightly-docs_1.100.0-2026.08.24-nightly-2_all.deb
+Size: 36190428
+MD5sum: 1da238f549d6b5c021ee68ff51f60c36
+SHA1: eb1199f4698ff36241a580409c52744731cf496b
+SHA256: 8826f1897bf2dbf6e62d26bca6092bf622651d90fd79b9f928a74b1d3637f9b0
+Homepage: https://www.rust-lang.org/
+Description: Rust documentation (nightly version)
+
 Package: rust-nightly-std-aarch64-linux-android
 Version: 1.100.0-2026.08.24-nightly-2
 Architecture: arm
@@ -49,59 +62,6 @@ SHA1: 2b97b6fe6dc355fd3eb446471e73a88c7a0b3b54
 SHA256: cc069b37db4351361da991fac33651911f484f43e62aa389ea95b6ef22cf38a8
 Homepage: https://www.rust-lang.org/
 Description: Rust std for target i686-linux-android (nightly version)
-
-Package: rust-nightly-std-x86-64-linux-android
-Version: 1.100.0-2026.08.24-nightly-2
-Architecture: arm
-Maintainer: @termux-user-repository
-Installed-Size: 16420
-Filename: pool/tur-nightly/rust-nightly-std-x86-64-linux-android_1.100.0-2026.08.24-nightly-2_arm.deb
-Size: 3243376
-MD5sum: 05ed6a85afa0cf27236ab937c6def6c4
-SHA1: 975183b3c69afe2ad9f588ab6646991ea4053ec2
-SHA256: c8ca402f997750b36d8d10fdfff127a4d0a1447261975d98e188075497ec1ac9
-Homepage: https://www.rust-lang.org/
-Description: Rust std for target x86_64-linux-android (nightly version)
-
-Package: rustc-dev-nightly
-Version: 1.100.0-2026.08.24-nightly-2
-Architecture: arm
-Maintainer: @termux-user-repository
-Installed-Size: 312344
-Filename: pool/tur-nightly/rustc-dev-nightly_1.100.0-2026.08.24-nightly-2_arm.deb
-Size: 74605228
-MD5sum: 8ec4ad5d6ba1fd1c34e71f5830a77435
-SHA1: bd3ac8d84134d5781628ead4a6e8f4ce19f42c76
-SHA256: 8f882996997415795923adb9dd46a6c4bb8f9ece5f4cbe1c433631797f5caaac
-Homepage: https://www.rust-lang.org/
-Description: Rust compiler development libs (nightly version)
-
-Package: rustc-nightly
-Version: 1.100.0-2026.08.24-nightly-2
-Architecture: arm
-Maintainer: @termux-user-repository
-Installed-Size: 611700
-Depends: clang, libandroid-execinfo, libc++, libllvm (<< 22), lld, openssl, zlib, rust-nightly-std-armv7-linux-androideabi
-Filename: pool/tur-nightly/rustc-nightly_1.100.0-2026.08.24-nightly-2_arm.deb
-Size: 135458336
-MD5sum: f489a4e064bc46f9449ef9ccb2a5392e
-SHA1: 0d093a051becdaf311d4b241b06f88c451e72e84
-SHA256: 116b721b93f2e175521920eb9e9cc9f9e673160220e0f2b3ccbfd7395153e160
-Homepage: https://www.rust-lang.org/
-Description: Rust compiler and utilities (nightly version)
-
-Package: rust-nightly-docs
-Version: 1.100.0-2026.08.24-nightly-2
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 940520
-Filename: pool/tur-nightly/rust-nightly-docs_1.100.0-2026.08.24-nightly-2_all.deb
-Size: 36190428
-MD5sum: 1da238f549d6b5c021ee68ff51f60c36
-SHA1: eb1199f4698ff36241a580409c52744731cf496b
-SHA256: 8826f1897bf2dbf6e62d26bca6092bf622651d90fd79b9f928a74b1d3637f9b0
-Homepage: https://www.rust-lang.org/
-Description: Rust documentation (nightly version)
 
 Package: rust-nightly-std-wasm32-unknown-unknown
 Version: 1.100.0-2026.08.24-nightly-2
@@ -168,6 +128,19 @@ SHA256: 372a069b1110b939c10b9e24154783a8253cdefd762c620fdcc6527aa2cb7da6
 Homepage: https://www.rust-lang.org/
 Description: Rust std for target wasm32v1-none (nightly version)
 
+Package: rust-nightly-std-x86-64-linux-android
+Version: 1.100.0-2026.08.24-nightly-2
+Architecture: arm
+Maintainer: @termux-user-repository
+Installed-Size: 16420
+Filename: pool/tur-nightly/rust-nightly-std-x86-64-linux-android_1.100.0-2026.08.24-nightly-2_arm.deb
+Size: 3243376
+MD5sum: 05ed6a85afa0cf27236ab937c6def6c4
+SHA1: 975183b3c69afe2ad9f588ab6646991ea4053ec2
+SHA256: c8ca402f997750b36d8d10fdfff127a4d0a1447261975d98e188075497ec1ac9
+Homepage: https://www.rust-lang.org/
+Description: Rust std for target x86_64-linux-android (nightly version)
+
 Package: rust-src-nightly
 Version: 1.100.0-2026.08.24-nightly-2
 Architecture: all
@@ -180,6 +153,33 @@ SHA1: 83aaa2d7d6158171787f7168d059bb1ea90ae58e
 SHA256: 8013682d84c2db5b4e539f21997844ca2779ed188ba2cf9e3a526e184fc6b547
 Homepage: https://www.rust-lang.org/
 Description: Rust source code files (nightly version)
+
+Package: rustc-dev-nightly
+Version: 1.100.0-2026.08.24-nightly-2
+Architecture: arm
+Maintainer: @termux-user-repository
+Installed-Size: 312344
+Filename: pool/tur-nightly/rustc-dev-nightly_1.100.0-2026.08.24-nightly-2_arm.deb
+Size: 74605228
+MD5sum: 8ec4ad5d6ba1fd1c34e71f5830a77435
+SHA1: bd3ac8d84134d5781628ead4a6e8f4ce19f42c76
+SHA256: 8f882996997415795923adb9dd46a6c4bb8f9ece5f4cbe1c433631797f5caaac
+Homepage: https://www.rust-lang.org/
+Description: Rust compiler development libs (nightly version)
+
+Package: rustc-nightly
+Version: 1.100.0-2026.08.24-nightly-2
+Architecture: arm
+Maintainer: @termux-user-repository
+Installed-Size: 611700
+Depends: clang, libandroid-execinfo, libc++, libllvm (<< 22), lld, openssl, zlib, rust-nightly-std-armv7-linux-androideabi
+Filename: pool/tur-nightly/rustc-nightly_1.100.0-2026.08.24-nightly-2_arm.deb
+Size: 135458336
+MD5sum: f489a4e064bc46f9449ef9ccb2a5392e
+SHA1: 0d093a051becdaf311d4b241b06f88c451e72e84
+SHA256: 116b721b93f2e175521920eb9e9cc9f9e673160220e0f2b3ccbfd7395153e160
+Homepage: https://www.rust-lang.org/
+Description: Rust compiler and utilities (nightly version)
 
 Package: rustc-src-nightly
 Version: 1.100.0-2026.08.24-nightly-2

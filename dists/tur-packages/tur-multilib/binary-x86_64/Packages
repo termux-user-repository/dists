@@ -54,6 +54,20 @@ SHA256: 137d43d9270f1a8c3874fc63ae89709df621eff737894f6dc938434283d9606b
 Homepage: https://libcxx.llvm.org/
 Description: C++ Standard Library
 
+Package: lib32-libc++
+Version: 25c
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 4
+Depends: lib32-libc++-shared | ndk-multilib
+Filename: pool/tur-multilib/lib32-libc++_25c_all.deb
+Size: 744
+MD5sum: 9ddba3d9670998c8c511ac7e5deac194
+SHA1: 1fe3a2dfe80cfe3dc793edfa90a5bac270d9dc27
+SHA256: 223a2ab865fdbea9551738c7d840848a0696013ac4b057007bcbdf0430cac302
+Homepage: https://github.com/termux-user-repository/tur
+Description: A metapackage that provides libc++ multilib library
+
 Package: lib32-libgmp
 Version: 6.2.1-1
 Architecture: x86_64
@@ -138,18 +152,4 @@ SHA1: bba8c7bbd4e37653d9008e7d83281ca500ce627c
 SHA256: 83052d72caf109f69fb68d1c5ccb4fc8b36d3b49c7f879063de126b97571d5c1
 Homepage: https://www.gnu.org/software/libunistring/
 Description: Library providing functions for manipulating Unicode strings
-
-Package: lib32-libc++
-Version: 25c
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 4
-Depends: lib32-libc++-shared | ndk-multilib
-Filename: pool/tur-multilib/lib32-libc++_25c_all.deb
-Size: 744
-MD5sum: 9ddba3d9670998c8c511ac7e5deac194
-SHA1: 1fe3a2dfe80cfe3dc793edfa90a5bac270d9dc27
-SHA256: 223a2ab865fdbea9551738c7d840848a0696013ac4b057007bcbdf0430cac302
-Homepage: https://github.com/termux-user-repository/tur
-Description: A metapackage that provides libc++ multilib library
 

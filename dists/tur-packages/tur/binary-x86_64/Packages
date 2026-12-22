@@ -1,3 +1,16 @@
+Package: 0ad-data
+Version: 0.28.0-1
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 3521528
+Filename: pool/tur/0ad-data_0.28.0-1_all.deb
+Size: 1449012272
+MD5sum: 6897358f042cb0472d186238c2818cc2
+SHA1: 5c5bfab434418f62835fc6ceb8d0b1d0f0c14d38
+SHA256: e0d43b2e0c92b251b18860e01964760ef4d271e4a51b11b3f5a66b95bda643aa
+Homepage: https://play0ad.com/
+Description: Data files for 0AD
+
 Package: 0ad
 Version: 0.28.0-1
 Architecture: x86_64
@@ -52,6 +65,20 @@ SHA256: ee2737c4b28fa3ba8e01aab1bfd9320e4bb4939d385bca08e48f8540d11964e8
 Homepage: https://a4term.com/
 Description: Dynamic terminal window manager and multiplexer
 
+Package: abuse-frabs
+Version: 20210827
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 14668
+Depends: abuse
+Filename: pool/tur/abuse-frabs_20210827_all.deb
+Size: 2823380
+MD5sum: a09b7ec2f5a119cd9caaa4b7ff2c4479
+SHA1: 3f019552192eaacab7a9759cdede44a808028df1
+SHA256: 203b1131b8b728f0def4e69db7acee4c19e561228035d325b996e51634a426d7
+Homepage: https://github.com/IntinteDAO/Frabs
+Description: An open source Abuse game asset augmented by community scripts and map
+
 Package: abuse
 Version: 0.9.1-1
 Architecture: x86_64
@@ -78,6 +105,20 @@ SHA1: cfb9328ca10e9b1a3f4de7f0a2c0305b0c243415
 SHA256: 68a6efc005a4a5d96d525ccebd54f91c8e9248691fc5a357b5b74e2f570c69ae
 Homepage: https://github.com/kena0ki/aconv
 Description: Like iconv(1), but automatically detect input text encoding
+
+Package: adwaita-icon-theme
+Version: 44.0
+Architecture: all
+Maintainer: @termux
+Installed-Size: 15492
+Depends: hicolor-icon-theme, librsvg
+Filename: pool/tur/adwaita-icon-theme_44.0_all.deb
+Size: 668124
+MD5sum: b0364f18d97f9692df9b25ac94d8cd97
+SHA1: 9923dff91e1eba583580e1d1cf9425485d9051dc
+SHA256: 0f52e5a391128fe5159e1a44097db919c52f566ef7de88767519b9d08d0acade
+Homepage: https://gitlab.gnome.org/GNOME/adwaita-icon-theme
+Description: GNOME standard icons
 
 Package: afio
 Version: 2.5.2
@@ -173,6 +214,34 @@ SHA256: bf4e785160e33837670b9f35d2e1e5747e9e41c4b2f5220014bb49365bdaedbf
 Homepage: https://github.com/qishibo/AnotherRedisDesktopManager
 Description: Faster, better and more stable Redis desktop manager
 
+Package: ansiweather
+Version: 1.19.0
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 68
+Depends: bc, curl, jq
+Filename: pool/tur/ansiweather_1.19.0_all.deb
+Size: 6080
+MD5sum: 802c2e970351e49b992f319422d4657e
+SHA1: aa02b70be01c17e5f3bb9ef83b932bf7dc040de1
+SHA256: b202d0fbaca59910a99afdca0f5960e47c4757d3750a95fdbd51a55f5a251213
+Homepage: https://github.com/fcambus/ansiweather
+Description: Weather in terminal, with ANSI colors and Unicode symbols
+
+Package: apkeditor
+Version: 1.4.9
+Architecture: all
+Maintainer: @Veha0001
+Installed-Size: 7604
+Depends: openjdk-21
+Filename: pool/tur/apkeditor_1.4.9_all.deb
+Size: 7250628
+MD5sum: 56b1e6213cf38e47aacf7795ae15be00
+SHA1: 894d1d2edb5e9f0c2bffba59fb4d6e09757b383f
+SHA256: 4d2e9e5bbeb6d8bd8f199b0c1abce77c311ac6ae669924d1910b9c9fbcd9bbc4
+Homepage: https://github.com/REAndroid/APKEditor
+Description: Android binary resource files editor
+
 Package: aptitude
 Version: 0.8.13-5
 Architecture: x86_64
@@ -200,6 +269,20 @@ SHA1: 3b3c778e793624f7d689573fc159843944adf616
 SHA256: 0a0904cd81dc2c1f27d953267b4537ba5f0982525b36e90791687d8491063441
 Homepage: https://github.com/JustArchiNET/ArchiSteamFarm
 Description: C# application that allows you to farm steam cards using multiple steam accounts simultaneously
+
+Package: ardentryst
+Version: 20230615-2
+Architecture: all
+Maintainer: @fervi
+Installed-Size: 31236
+Depends: python, python-pygame, python-future
+Filename: pool/tur/ardentryst_20230615-2_all.deb
+Size: 24731372
+MD5sum: 35a685431bd22e573efa708d7f506e2c
+SHA1: dc91d7af23a46dabfe78661820d7b85405c604db
+SHA256: eeb0dddcf797e165840d76ee41a02d671ac8c5eb1c1efad0b4eab1b47812b69f
+Homepage: https://github.com/ardentryst/ardentryst
+Description: Ardentryst is an action/RPG sidescoller, focused not just on fighting, but on story, and character development.
 
 Package: arpack-ng
 Version: 1:3.9.0-1
@@ -400,6 +483,20 @@ SHA256: 5eb1303f6cccee425e0d9004376f7064a6bde685a4f5483efbaa6a594c078440
 Homepage: https://beets.io
 Description: The music geek's media organizer
 
+Package: beneath-a-steel-sky
+Version: 1.2
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 71280
+Depends: scummvm
+Filename: pool/tur/beneath-a-steel-sky_1.2_all.deb
+Size: 66014744
+MD5sum: bc3c10d5116bc7e78942400a0e8dba9b
+SHA1: f33b2bfd103c82d9562443669ccc37b84d096940
+SHA256: 41488a030254fcae3e953ace72c963c9b27b57c222032bd2c1675419c6acdfbb
+Homepage: https://www.scummvm.org/
+Description: Classic 2D point and click science fiction adventure game
+
 Package: bfm
 Version: 2023.08.02
 Architecture: x86_64
@@ -413,6 +510,22 @@ SHA1: 1d6e9c8929a5c0f7cc10edccd2034129d5e315b6
 SHA256: 82840bbcc92c6f3986f0d5c4202538eaa6192668fdc8f87dcc15ddca39a169e6
 Homepage: https://github.com/codedsprit/bfm
 Description: 🌼 ez file manager slokes in bash
+
+Package: biber-installer
+Version: 2.20-1
+Architecture: all
+Maintainer: Henrik Grimler @Grimler91
+Installed-Size: 60
+Depends: clang, libxml2 (>> 2.9.10-3), libxslt, make, openssl-tool, perl (>> 5.34.0-3), perl-net-ssleay, pkg-config
+Conflicts: biber
+Replaces: biber
+Filename: pool/tur/biber-installer_2.20-1_all.deb
+Size: 2376
+MD5sum: f3ef1c2d4ac0b4d28b10a0aa7465848f
+SHA1: 7fada3f1aa0752c11227152e7cd8581ba2c3b311
+SHA256: c8acb0945e188b889d129fa5a2dc45f1c1fa32f0b2dbffb213dd731a2bd1d76e
+Homepage: https://biblatex-biber.sourceforge.net
+Description: A Unicode-capable BibTeX replacement for biblatex users
 
 Package: bililive-go
 Version: 0.8.4
@@ -551,6 +664,33 @@ SHA1: 1eeed5960a881f5628cb774eec96473d11a054ec
 SHA256: 24fcb121fdb67dd2a68a751e50347e3e71c02a8c63625ff61c7ca15d79ef7df6
 Homepage: http://www.brow.sh/
 Description: A fully-modern text-based browser, rendering to TTY and browsers
+
+Package: ca-certificates-java
+Version: 1:2025.09.09
+Architecture: all
+Maintainer: @termux
+Installed-Size: 212
+Depends: ca-certificates (= 1:2025.09.09)
+Filename: pool/tur/ca-certificates-java_1:2025.09.09_all.deb
+Size: 115188
+MD5sum: cac5f160d66725aa3b4771da988284ac
+SHA1: 9599e5f80957a7769d1dc7fceb9fe1ed44988bbf
+SHA256: bcd7cb599d3ffe8f8ca9c88db24cc5bc5ece8b1ef1ca4c04c623b8ce410cf8a8
+Homepage: https://curl.se/docs/caextract.html
+Description: Common CA certificates (java keystore format)
+
+Package: ca-certificates
+Version: 1:2025.09.09
+Architecture: all
+Maintainer: @termux
+Installed-Size: 268
+Filename: pool/tur/ca-certificates_1:2025.09.09_all.deb
+Size: 125652
+MD5sum: f7151d3e7b5c9d355b353d3ef24a4b21
+SHA1: 39aa168680f46ba8cdf828f50c376fc79015b401
+SHA256: aae3be4ff7e7a0045ae75b718b404a3af86a0eda9002f55b9cbf58b6d964cd85
+Homepage: https://curl.se/docs/caextract.html
+Description: Common CA certificates
 
 Package: catspeak
 Version: 1.2.3
@@ -962,6 +1102,20 @@ SHA256: d354306c6cb4ce7f1f758a6787e1417a57fd560b6ba0170af6a680c827c002fd
 Homepage: http://www.garloff.de/kurt/linux/ddrescue/
 Description: A dd(1) alternative without POSIX-correctness burden to ease daily shell scripting and data recovery
 
+Package: ddclient
+Version: 4.0.0
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 376
+Depends: curl, perl
+Filename: pool/tur/ddclient_4.0.0_all.deb
+Size: 60640
+MD5sum: ed1041946ef612c7771bdd162c0b2844
+SHA1: 17226912faf8f7d02b9a8d0c81544e161f77ac53
+SHA256: bd82850e47a58b351f8d476b9135547987c0f72b5e20a4f96e477d8aa6d52eb5
+Homepage: https://github.com/ddclient/ddclient
+Description: Update dynamic DNS entries for accounts on many dynamic DNS services
+
 Package: ddns-go
 Version: 6.18.3
 Architecture: x86_64
@@ -1059,6 +1213,34 @@ SHA256: 34ca2e08fac60398d154b91f9798cfdbf8404a40ac5c0a027a54331dbf1f80d3
 Homepage: https://github.com/stsp/dj64dev
 Description: development suite that allows to cross-build 64-bit programs for DOS
 
+Package: djstub-cross
+Version: 0.9-2-1
+Architecture: all
+Maintainer: @stsp
+Installed-Size: 124
+Depends: djstub (= 0.9-2-1)
+Filename: pool/tur/djstub-cross_0.9-2-1_all.deb
+Size: 17608
+MD5sum: 23aee2d7c443c514a0a6a2afdc9b70ac
+SHA1: aafe1e7f9706e4615af75bf48aaafc8cdc949f58
+SHA256: 3adba5e24b75211854c7de54b2e4a9e383ba6b31b9785737e87f500a2c114b72
+Homepage: https://github.com/stsp/djstub
+Description: djstub for host (NOT for Termux)
+
+Package: djstub
+Version: 0.9-2-1
+Architecture: all
+Maintainer: @stsp
+Installed-Size: 120
+Depends: python
+Filename: pool/tur/djstub_0.9-2-1_all.deb
+Size: 17672
+MD5sum: 62819fcc99d526b8a56f6d7cd4c125fa
+SHA1: 9941d610cc50b044445b11e1da5c07d4acb129bf
+SHA256: eaff9f35572196026ab4c5ea99a28ebe15069801975672299ad2c6746ed5a62a
+Homepage: https://github.com/stsp/djstub
+Description: go32-compatible stub that supports COFF, PE and ELF payloads
+
 Package: dlib
 Version: 20.1
 Architecture: x86_64
@@ -1142,6 +1324,20 @@ SHA256: 259dc77d9044590fde0a1bb9af24babfd4232034060127678675564dd71fdf6a
 Homepage: https://dpp.dev
 Description: D++ is a lightweight and simple library for Discord written in modern C++.
 
+Package: drascula
+Version: 1.0
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 65356
+Depends: scummvm
+Filename: pool/tur/drascula_1.0_all.deb
+Size: 62117284
+MD5sum: 3956b58114a6b04a12f5192a24174906
+SHA1: 9049ddcc80c386070795374c7c32a4abc8d97110
+SHA256: 323af0d98daab9ec8e668d6ddc167882ba08a8a0db12014b149675790e421d4e
+Homepage: https://www.scummvm.org/
+Description: Classic 2D point and click comedy adventure game
+
 Package: dumbversion
 Version: 1.2.2
 Architecture: x86_64
@@ -1197,6 +1393,20 @@ SHA1: dbd901db1280bc1b7f60a7e49595a5cf40dff456
 SHA256: e9a6e381405c77d9c5ee9a91eb4ce2b6e651d69f49f3a3ebee2bae3e37bd2910
 Homepage: http://sourceforge.net/projects/efte
 Description: Advanced lightweight configurable editor
+
+Package: electron-deps
+Version: 0.0.3-6
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 4
+Depends: atk, cups, dbus, fontconfig, freetype, gtk3, krb5, libc++, libevdev, libffi, libxkbcommon, libnss, libwayland, libx11, mesa, openssl, pango, pulseaudio
+Filename: pool/tur/electron-deps_0.0.3-6_all.deb
+Size: 804
+MD5sum: e0d72dad4134640da67ea10edaf89272
+SHA1: 9474f59b577125839afc6cd7a12c694d6863becf
+SHA256: ebdee26462f0df60bc6055f0b1c03f7786e6a69ef9cfd1b9abac531091e7de75
+Homepage: https://github.com/termux-user-repository/tur
+Description: A metapackage that contains dependencies for electron
 
 Package: electron-jumbo-host-tools
 Version: 34.5.1
@@ -1310,6 +1520,34 @@ SHA256: fa7315c875c75148600c21d1ed477cdeea838b1f1cb5057b714e9b9172bb69a7
 Homepage: https://github.com/electron/electron
 Description: Build cross-platform desktop apps with JavaScript, HTML, and CSS
 
+Package: electron
+Version: 26
+Architecture: all
+Maintainer: Chongyun Lee <uchkks@protonmail.com>
+Installed-Size: 4
+Depends: electron26
+Filename: pool/tur/electron_26_all.deb
+Size: 696
+MD5sum: 0d19af028a0a9d0273036f4121bd1749
+SHA1: 29de82a4be2757a1a8d9bffb841d0e010e8606c1
+SHA256: 88b300c0f65db324c38d3862772452f76f8e51028c67e624ceb808355a683a45
+Homepage: https://github.com/electron/electron
+Description: A metapackage that provides electron
+
+Package: emojify
+Version: 2.2.0
+Architecture: all
+Maintainer: @termux
+Installed-Size: 148
+Depends: bash
+Filename: pool/tur/emojify_2.2.0_all.deb
+Size: 19040
+MD5sum: dbb169f0ee7d1b6866aa172d18f4722d
+SHA1: ccfa0e955c62e61097899df9c553084ce3f103a3
+SHA256: 503e559b19ee5b0126252b1810451d2454a828788c7a055057bb9defa2901428
+Homepage: https://github.com/mrowa44/emojify
+Description: Emoji on the command line
+
 Package: exatorrent
 Version: 1.3.0
 Architecture: x86_64
@@ -1338,6 +1576,19 @@ SHA256: 22e05b39941fb0e9929969d5fda76349cd745c7133857d46040fe281672b52da
 Homepage: https://github.com/falconindy/expac
 Description: libalpm(3) database reporting utility
 
+Package: extremetuxracer-data
+Version: 0.8.4
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 43884
+Filename: pool/tur/extremetuxracer-data_0.8.4_all.deb
+Size: 40579852
+MD5sum: 28c9edab1ad06f0a8f68cb3d305f092e
+SHA1: 1a91b5848cb9f648552fb445a67893ea5b1af160
+SHA256: 6f36134cde1617815607bc1503f18143dabdf243c27b9dfd538cda9003cb3336
+Homepage: https://sourceforge.net/projects/extremetuxracer/
+Description: Data files for Extreme Tux Racer
+
 Package: extremetuxracer
 Version: 0.8.4
 Architecture: x86_64
@@ -1351,6 +1602,20 @@ SHA1: d4326007f0d52ed0e85fd2770f6dfc751914a240
 SHA256: e554d7d5b093dc7350bc4513ddbedb8ab4e6f0f2568ac3d75cf499041913df9c
 Homepage: https://sourceforge.net/projects/extremetuxracer/
 Description: A 3D downhill racing game starring Tux, the Linux penguin
+
+Package: fakepkg
+Version: 1.42.2
+Architecture: all
+Maintainer: @flosnvjx
+Installed-Size: 60
+Depends: file, bsdtar, pacman
+Filename: pool/tur/fakepkg_1.42.2_all.deb
+Size: 5328
+MD5sum: 1ff25a68f73be55202209bde00ba8e75
+SHA1: 26fb9918cc6792ece58210ed191c877f6966d5b5
+SHA256: d48899d854f74fa3ea50d016874e878f2789e728d8e59645d544c9addbc5faf6
+Homepage: https://github.com/Edenhofer/fakepkg
+Description: Reassemble installed package from filesystem tree per libalpm database (bacman analogue)
 
 Package: fastcompmgr
 Version: 0.6.1
@@ -1522,6 +1787,19 @@ SHA256: dfe995d54f7ef4ce2843613c11a8690a2a82f422c60bf7afac30128e44071daf
 Homepage: https://llvm.org/
 Description: Fortran language frontend for LLVM
 
+Package: flare-data
+Version: 1.15
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 639008
+Filename: pool/tur/flare-data_1.15_all.deb
+Size: 594835348
+MD5sum: 30ebee4c4b37dc594d9369281428f7e5
+SHA1: 893ec9a52e8f4509a3115bab89a96a3bfc011f50
+SHA256: 3f406b576eefdc12da0d8eef8923a0380d6da8f35b64651a7f91c204de32bdaf
+Homepage: https://flarerpg.org/
+Description: Data files for Flare (Empyrean Campaign)
+
 Package: flare
 Version: 1.15
 Architecture: x86_64
@@ -1536,6 +1814,20 @@ SHA256: 996003270d16a952609e336d1e173d27237d1488f747e7c80bdd39c7169cd1b9
 Homepage: https://flarerpg.org/
 Description: Free Libre Action Roleplaying Engine and the Empyrean Campaign
 
+Package: flight-of-the-amazon-queen
+Version: 1.1
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 50148
+Depends: scummvm
+Filename: pool/tur/flight-of-the-amazon-queen_1.1_all.deb
+Size: 31842168
+MD5sum: be51dac8175bd7977634bbdfe2354ab3
+SHA1: 612c0c7228ad6ae8bb399d94d181d82e99a9b9be
+SHA256: 479ceac5d8fdb9ad75199c69c15b392d8fbfd02a2b462add33454a0fbae6c255
+Homepage: https://www.scummvm.org/
+Description: Classic 2D point and click fantasy adventure game
+
 Package: flow
 Version: 2.2.2
 Architecture: x86_64
@@ -1548,6 +1840,32 @@ SHA1: 51f846876d97b23dbdbc819c533ade696d0f5689
 SHA256: 9bfd1c9601dce3d85a94864533f0545ecc1bcf6a8709b76e58388e2438b73ed7
 Homepage: https://github.com/flowexec/flow
 Description: Local developer automation platform that flows with you.
+
+Package: fonts-aenigma
+Version: 0.0.20080511
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 23700
+Filename: pool/tur/fonts-aenigma_0.0.20080511_all.deb
+Size: 7307784
+MD5sum: b91fc5b4be7ef149791c189d27b64870
+SHA1: 8541361527bfe66eddb20c5e4d1d4ebd05173f29
+SHA256: 3dfeb8249eca29ad0c94aa409f7691a945bd78131f52be613fa77fb612b55ecd
+Homepage: http://www.aenigmafonts.com/
+Description: 465 free display TrueType fonts by Brian Kent (Aenigma Fonts)
+
+Package: freeciv-data
+Version: 3.2.7
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 54736
+Filename: pool/tur/freeciv-data_3.2.7_all.deb
+Size: 22879608
+MD5sum: c4c1708d640191554a4df1f96c9d4789
+SHA1: d9ea0541e4db907ebb4f71cf269e09c16a655814
+SHA256: 36a15a1ffb91503184fd568615b840c78c5f2b08d50e0cb2735ef2bb892baf12
+Homepage: https://www.freeciv.org/
+Description: Data files for Freeciv game
 
 Package: freeciv-static
 Version: 3.2.7
@@ -1576,6 +1894,20 @@ SHA1: 14c055ee4bfb53609518730d55348429bab7d20c
 SHA256: 460cd16d6112fe2d6bae077f7c7bacc126b32cd52e710b20ed1777500b9a7820
 Homepage: https://www.freeciv.org/
 Description: Turn-based multiplayer strategy game inspired by the Civilization series
+
+Package: freedoom
+Version: 0.13.0
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 78112
+Recommends: chocolate-doom
+Filename: pool/tur/freedoom_0.13.0_all.deb
+Size: 21128572
+MD5sum: c5192d281506aced3fadf12abae2e964
+SHA1: e66cdd068db3b25151a1852ac889e5bbb4d611dc
+SHA256: 4e17354913ea2636c227d4f772c822ae5c9436a7fd30686dad6f52916a7f27a7
+Homepage: https://freedoom.github.io/
+Description: Free content game data for Doom-compatible engines
 
 Package: freedroidrpg
 Version: 1.0
@@ -1810,6 +2142,132 @@ SHA256: b1a6a6676afdc6dfb1d4e22d1d0982cb60b368bf6ddd626af3d37da3ad0a5325
 Homepage: http://gcc.gnu.org/
 Description: GNU C compiler
 
+Package: gcc-default-10
+Version: 0.3-3
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 32
+Depends: gcc-10
+Conflicts: gcc-default-9, gcc-default-11, gcc-default-12, gcc-default-13, gcc-default-14
+Breaks: gcc-default-9, gcc-default-11, gcc-default-12, gcc-default-13, gcc-default-14
+Filename: pool/tur/gcc-default-10_0.3-3_all.deb
+Size: 1392
+MD5sum: 51c4f119a268733a0f39bfaec61c0476
+SHA1: 8d88bd558c3cd651e02580170b60fe1287411571
+SHA256: 0644efed1ff023437826a670ddba57cfd9c8d5cc01e94669cb32d163c08ac135
+Homepage: https://github.com/termux-user-repository/tur
+Description: Use GNU Compiler Collections as default compiler suit (Version 10)
+
+Package: gcc-default-11
+Version: 15
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 32
+Depends: gcc-11
+Conflicts: gcc-default-9, gcc-default-10, gcc-default-12, gcc-default-13, gcc-default-14, gcc-default-15
+Breaks: gcc-default-9, gcc-default-10, gcc-default-12, gcc-default-13, gcc-default-14, gcc-default-15
+Filename: pool/tur/gcc-default-11_15_all.deb
+Size: 1384
+MD5sum: 351fa6029357242907b6b00ec65fadbd
+SHA1: dd1ac50c51fdea13bce9ef1f5e6f816e749fd0cc
+SHA256: 896ec3cbcce224257cd13e3981b6614c3b8e72851d4512978b39b9b225912994
+Homepage: https://github.com/termux-user-repository/tur
+Description: Use GNU Compiler Collections as default compiler suit (Version 11)
+
+Package: gcc-default-12
+Version: 15-1
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 32
+Depends: gcc-12
+Conflicts: gcc-default-9, gcc-default-10, gcc-default-11, gcc-default-13, gcc-default-14, gcc-default-15
+Breaks: gcc-default-9, gcc-default-10, gcc-default-11, gcc-default-13, gcc-default-14, gcc-default-15
+Filename: pool/tur/gcc-default-12_15-1_all.deb
+Size: 1388
+MD5sum: e64d39e9f7744c970c261cf2de2f47be
+SHA1: 6915c76dca0c4e56fad5fff85f2f334ed963dfa8
+SHA256: 80715aab6472e047445efd42a42579cd83876fb288db8433cb52f0c3383db721
+Homepage: https://github.com/termux-user-repository/tur
+Description: Use GNU Compiler Collections as default compiler suit (Version 12)
+
+Package: gcc-default-13
+Version: 15-2
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 32
+Depends: gcc-13
+Conflicts: gcc-default-9, gcc-default-10, gcc-default-11, gcc-default-12, gcc-default-14, gcc-default-15
+Breaks: gcc-default-9, gcc-default-10, gcc-default-11, gcc-default-12, gcc-default-14, gcc-default-15
+Filename: pool/tur/gcc-default-13_15-2_all.deb
+Size: 1400
+MD5sum: e0d6bce158d99e6e2e2b3ab37038673d
+SHA1: 03fe1cc0da03b6a373a11c30aff2c4d03aac2382
+SHA256: a3f0e22eabb826d4449e31e8469287cdec5522a997f9dd2b7269be8236823f63
+Homepage: https://github.com/termux-user-repository/tur
+Description: Use GNU Compiler Collections as default compiler suit (Version 13)
+
+Package: gcc-default-14
+Version: 15-2
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 32
+Depends: gcc-14
+Conflicts: gcc-default-9, gcc-default-10, gcc-default-11, gcc-default-12, gcc-default-13, gcc-default-15
+Breaks: gcc-default-9, gcc-default-10, gcc-default-11, gcc-default-12, gcc-default-13, gcc-default-15
+Filename: pool/tur/gcc-default-14_15-2_all.deb
+Size: 1400
+MD5sum: f4a952f03e2e749dc8d9760a71946f18
+SHA1: f4ee1fa26b71add8bbe6cd740112cfaebdb5e44a
+SHA256: 84b2cb23b897966b70e74a2ca9f20f1db0b1764751d46d99e5852ae10582a091
+Homepage: https://github.com/termux-user-repository/tur
+Description: Use GNU Compiler Collections as default compiler suit (Version 14)
+
+Package: gcc-default-15
+Version: 15-2
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 32
+Depends: gcc-15
+Conflicts: gcc-default-9, gcc-default-10, gcc-default-11, gcc-default-12, gcc-default-13, gcc-default-14
+Breaks: gcc-default-9, gcc-default-10, gcc-default-11, gcc-default-12, gcc-default-13, gcc-default-14
+Filename: pool/tur/gcc-default-15_15-2_all.deb
+Size: 1400
+MD5sum: 7e71f7f8ddec66c1418f6481e4a9b3e6
+SHA1: 4cadb21ca91fb0b449b70decedb7fe802fc9c9ef
+SHA256: 12a7ca9ed2cfcb5a6b02dde2f8db55b3c51fb739506e00df41feec15d2185b05
+Homepage: https://github.com/termux-user-repository/tur
+Description: Use GNU Compiler Collections as default compiler suit (Version 15)
+
+Package: gcc-default-9
+Version: 0.3-3
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 32
+Depends: gcc-9
+Conflicts: gcc-default-10, gcc-default-11, gcc-default-12, gcc-default-13, gcc-default-14
+Breaks: gcc-default-10, gcc-default-11, gcc-default-12, gcc-default-13, gcc-default-14
+Filename: pool/tur/gcc-default-9_0.3-3_all.deb
+Size: 1392
+MD5sum: 7a7dc6d2783e2769328eb2db4a73184c
+SHA1: 33c5a942c49ab502b400a15210eb13667ebc9dfb
+SHA256: eecb9c1b7e47a87df51c1a1fe50d775d01f018c6fec49c4fac3c9b4127fdf4f2
+Homepage: https://github.com/termux-user-repository/tur
+Description: Use GNU Compiler Collections as default compiler suit (Version 9)
+
+Package: gcc-default
+Version: 15-2
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 44
+Depends: gcc-default-15
+Filename: pool/tur/gcc-default_15-2_all.deb
+Size: 1564
+MD5sum: 7bb3b7f733b7caf1035f5e4ab92c88cc
+SHA1: eb302439d8e707bf62ce57b514f377ddb7d2434f
+SHA256: 71044d3ce9a8b8532087e4a5bbc55e74f4258da6b6587cf953fc90f1567b9e28
+Homepage: https://github.com/termux-user-repository/tur
+Description: Use GNU Compiler Collections as default compiler suit
+
 Package: gdevelop
 Version: 5.7.290
 Architecture: x86_64
@@ -1823,6 +2281,20 @@ SHA1: 53a7ffb674e77b00c3e6659f87b99b03330d75f2
 SHA256: 25777a7776b9669a603597b0248d5c6c4c5ccc1a503f3c5d5cd028543e3d7076
 Homepage: https://gdevelop.io
 Description: Open-source, cross-platform game engine designed for everyone
+
+Package: gdrive-downloader
+Version: 1:2.0
+Architecture: all
+Maintainer: @termux
+Installed-Size: 132
+Depends: bash, curl
+Filename: pool/tur/gdrive-downloader_1:2.0_all.deb
+Size: 18576
+MD5sum: 90ffd56b9d79b0edeecbcb1bf3ff989e
+SHA1: 692540396cf25a6f69bee60fe5901b37e143cd64
+SHA256: 8a58a921902179704acd4e9bd7f0248c1bf7fa693770f087f6ff735868bb0161
+Homepage: https://github.com/Akianonymus/gdrive-downloader
+Description: Download a gdrive folder or file easily, shell ftw
 
 Package: genext2fs
 Version: 1.6.3
@@ -1926,6 +2398,20 @@ SHA256: f7b231622e0593baa551e627b91494a67444e34ae1da034d46f4b7f0642ec594
 Homepage: https://developer.gnome.org/glib/
 Description: Programs for the GLib library
 
+Package: glib-cross
+Version: 2.80.5-1
+Architecture: all
+Maintainer: @termux
+Installed-Size: 80064
+Depends: glib (= 2.80.5-1)
+Filename: pool/tur/glib-cross_2.80.5-1_all.deb
+Size: 11838932
+MD5sum: 222a192ec2b469cc823716f5bea480f7
+SHA1: ca5e9f73ac36d57d96894dcd0c4c742ce7fe738c
+SHA256: 416e34dbc0e03e401203d95e44bf247762241fc0e6c82605abd182f3801eefa6
+Homepage: https://developer.gnome.org/glib/
+Description: glib for host (NOT for Termux)
+
 Package: glib
 Version: 2.80.5-1
 Architecture: x86_64
@@ -1983,6 +2469,20 @@ SHA1: 89301667c5b8b0a66d32cf3c1f95ea46daefd15f
 SHA256: 802652b54bb9941ce72aa08483b25d81290df14a5858e42bfb3c1ec07bc58727
 Homepage: https://camaya.net/gloox/
 Description: A rock-solid, full-featured XMPP client library
+
+Package: gnat
+Version: 11
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 44
+Depends: gcc-11, gcc-default-11
+Filename: pool/tur/gnat_11_all.deb
+Size: 1692
+MD5sum: 6b62889053dc47f9166419f0bb96b42d
+SHA1: 576300aab26cdfdfe105950932e187d685bad599
+SHA256: e63e46bbf00437037d190387fa6bf53908a8ba7ec73973a472249f510bc61dd5
+Homepage: https://github.com/termux-user-repository/tur
+Description: GNU Ada Compiler
 
 Package: gnome-chess
 Version: 50.1
@@ -2189,6 +2689,20 @@ SHA256: 4dd119b72c79397da993d3b124832331c1663e352fe959743e34a7146d39e4cd
 Homepage: https://gwc.sourceforge.net/
 Description: GTK2 application for cleaning noise in digital music recordings (e.g. digitized vinyl recordings)
 
+Package: hangover
+Version: 10.0-1
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 64
+Depends: hangover-libwow64fex, hangover-libarm64ecfex, hangover-wine (= 10.0-1)
+Filename: pool/tur/hangover_10.0-1_all.deb
+Size: 9676
+MD5sum: feae9a17d1f0398afb5cb8fb825795db
+SHA1: 7d599c2b2962180776b015ae649d630e26fb7978
+SHA256: 49e05ccfa40d471044f644e1ac5046e8918d3f20528e8accbe698d1cee78b87e
+Homepage: https://github.com/AndreRH/hangover
+Description: Hangover runs simple Win64 and Win32 applications on arm64 Linux
+
 Package: hare-cross
 Version: 20230423
 Architecture: x86_64
@@ -2242,6 +2756,19 @@ SHA1: b4fbed3fdf594198aeb23e6add0fad87ae95ae54
 SHA256: 8b623fd7253930554303dfd4710a8362af89fd0016bbdcbc91f8981ee134c149
 Homepage: https://harelang.org/
 Description: The Hare programming language - bootstrap compiler
+
+Package: hedgewars-data
+Version: 1.0.3
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 183444
+Filename: pool/tur/hedgewars-data_1.0.3_all.deb
+Size: 153158100
+MD5sum: 7cc3f8d4af9aa558cba91abb52f742fd
+SHA1: 9344d835dd0619b26ab17eff12a134246937a683
+SHA256: bec33b2ca57533aac85e184e32d7c70efebf23811699d2b420faebb5e339e1a8
+Homepage: https://hedgewars.org/
+Description: Data files for Hedgewars
 
 Package: hedgewars
 Version: 1.0.3
@@ -2365,6 +2892,20 @@ SHA256: 02a57bdcbaee8d9c414c56fd15e7b06e874ba119ee6fbf73aca20bbd3d968c72
 Homepage: https://github.com/versenilvis/IRIS
 Description: A shell auto-completion tool for your terminal
 
+Package: itstool
+Version: 2.0.7-4
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 172
+Depends: libxml2-python
+Filename: pool/tur/itstool_2.0.7-4_all.deb
+Size: 17556
+MD5sum: b7f0c5ce0befa41891d5babe6e0385a4
+SHA1: 2278f23b0150a90b8efcd4a686a99734ba40d230
+SHA256: 34cc4591ddcd04852b97394c6f3c47f0f444784bf0d5dbc1c2b3a6ddc0331f83
+Homepage: https://itstool.org/
+Description: Translate XML with PO files using W3C Internationalization Tag Set rules
+
 Package: joplin-desktop
 Version: 3.7.27
 Architecture: x86_64
@@ -2392,6 +2933,19 @@ SHA1: 8e902d834375bbdef41b59000c40f20b92bfa54b
 SHA256: 54d6aef5fa9f5dcda29a33ef8e8d38f68777048e48ab9ba7d391ac8242fd0055
 Homepage: https://owasp.org/www-project-juice-shop/
 Description: A modern and sophisticated insecure web application
+
+Package: katifetch
+Version: 13.1
+Architecture: all
+Maintainer: ximimoments <valentinomartinezferreira456@gmail.com>
+Installed-Size: 488
+Filename: pool/tur/katifetch_13.1_all.deb
+Size: 92692
+MD5sum: ab0f9f1a787659db46c7aa699bcfc166
+SHA1: c0dde379b471d69e79a06ece96803d86d93518ca
+SHA256: 9c36170064ae4e589f8749a66842d13e05a4a7e973fe9ffb92c840c81a8e47b5
+Homepage: https://github.com/ximimoments/katifetch
+Description: A cross-platform system information tool written in Bash
 
 Package: keyfinder-cli
 Version: 1.1.5
@@ -2445,6 +2999,21 @@ SHA1: 3ae6fdc4bca0e09844a61ee898931ae15e66bde8
 SHA256: e5ffbbadbfdae454373aaba648d84ad1ff20b4791ce9a28e58b276ea49a710eb
 Homepage: https://github.com/yannjor/krabby
 Description: Print pokemon sprites in your terminal
+
+Package: lapce
+Version: 0.4.6
+Architecture: x86_64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 80256
+Depends: libwayland, libx11, libxcb, libxcursor, libxext, libxi, libxkbcommon, libxrandr, libxrender, openssl, termux-tools, vulkan-loader-generic, zlib
+Recommends: git, vulkan-icd
+Filename: pool/tur/lapce_0.4.6_x86_64.deb
+Size: 20485472
+MD5sum: 3ac28708670af4910097f4debc6795f9
+SHA1: 57fda380492bc25dff4cf3a80e0c5cf0dadfb40f
+SHA256: b63d482502bb10314c90fe5f267dee44ffcec2530c0ab9959b1be11031129d35
+Homepage: https://lapce.dev/
+Description: Lightning-fast and powerful code editor written in Rust
 
 Package: lazyjj
 Version: 0.6.1
@@ -3613,6 +4182,20 @@ SHA256: fd0830de5176958c6f3cc030b29ccce9365cc508808c0801c4d34a713663b209
 Homepage: https://www.libraw.org
 Description: A library for reading RAW files obtained from digital photo cameras (CRW/CR2, NEF, RAF, DNG, and others
 
+Package: librequake
+Version: 0.09~beta
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 243800
+Depends: quakespasm | vkquake
+Filename: pool/tur/librequake_0.09.beta_all.deb
+Size: 94228644
+MD5sum: 4c9e5b27dfcaac730d6dec66a73c9265
+SHA1: c86e1b22f2e76d671cf3343a420285213907a97f
+SHA256: 766fdedbe8a5f2ec67096467c1f6d93329c94c51c8c7438d2f2d983e579a200f
+Homepage: https://librequake.queer.sh/
+Description: Complete, free content replacement for Quake 1
+
 Package: librevenge-static
 Version: 0.0.5-2
 Architecture: x86_64
@@ -4086,6 +4669,20 @@ SHA256: b586a5538c0f81a57d0647489731334f24af363020352eb2bab3d91b4dc35a8b
 Homepage: https://logseq.com
 Description: Privacy-first platform for knowledge management and collaboration
 
+Package: lure-of-the-temptress
+Version: 1.1
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 2184
+Depends: scummvm
+Filename: pool/tur/lure-of-the-temptress_1.1_all.deb
+Size: 1456008
+MD5sum: 70e821556dfc3296ecd9e9d250eb947f
+SHA1: 6fe21a312c30a8eb16b8a56da8f82e49a0b45f25
+SHA256: 7b45abeaeb32afd66e76a67f8d0fad85934e973731858b27d793fc72304161f9
+Homepage: https://www.scummvm.org/
+Description: Classic 2D point and click fantasy adventure game
+
 Package: manaplus
 Version: 2.1.3.17
 Architecture: x86_64
@@ -4099,6 +4696,19 @@ SHA1: 3b1315bd7a3ce38525b7ba8532c0920e0a5b3610
 SHA256: 33f19a2e6ea7cd7cc654ae4387d1c79ce4a9fef0d922ae31921166660e405515
 Homepage: https://manaplus.org/
 Description: Extended client for The Mana World, Evol Online and similar 2D MMORPGs
+
+Package: marsshooter-data
+Version: 0.7.6-2021.10.17-0
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 74520
+Filename: pool/tur/marsshooter-data_0.7.6-2021.10.17-0_all.deb
+Size: 70280576
+MD5sum: 396b795a66884b8ac695581ae7c92372
+SHA1: eac6f86738e304f611a6108f6f5d1108974da4a5
+SHA256: 904987315e9c9864ad3346a9ed47b6a05b71b468ba66a64982d8e2c06e9fe0a1
+Homepage: https://github.com/thelaui/M.A.R.S.
+Description: Data files for M.A.R.S. - a ridiculous Shooter
 
 Package: marsshooter
 Version: 0.7.6-2021.10.17-0
@@ -4126,6 +4736,19 @@ SHA1: 86cb2f6418af33e79eee63cec385e4f541a53e7b
 SHA256: 6cc54221de4600ae1331114481a92ee3e18a7dd51f98df90331c047e4c3c8295
 Homepage: https://gitlab.com/mdds/mdds
 Description: A collection of multi-dimensional data structures and indexing algorithms
+
+Package: megaglest-data
+Version: 3.13.0-1
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 515912
+Filename: pool/tur/megaglest-data_3.13.0-1_all.deb
+Size: 296986580
+MD5sum: 239ca77dd9ae41bd4ac54bf17a2c6bcb
+SHA1: 9ef52319463c542e35c4020b5d6a4fc260afed63
+SHA256: 04da66a1ef3a88cfc92fc41cfc406897b3418848fd6320bff3212da9d5e7a4eb
+Homepage: https://megaglest.org/
+Description: MegaGlest game data files (maps, tilesets, scenarios, sounds, textures)
 
 Package: megaglest
 Version: 3.13.0-1
@@ -4168,6 +4791,23 @@ SHA1: cef459086ce3def31ce7cc2720fc2a635b572b25
 SHA256: 28cc6299f35fd675f521d603c99fec349b32c15acf9596e63b8dd64576eccfd1
 Homepage: https://github.com/GpuZelenograd/memtest_vulkan
 Description: Vulkan compute tool for testing video memory stability
+
+Package: mesa-zink-dev
+Version: 22.0.5-5
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 148
+Depends: libglvnd-dev
+Breaks: mesa (<< 22.3.3-2), ndk-sysroot (<< 25b-3), mesa-dev
+Replaces: mesa (<< 22.3.3-2), ndk-sysroot (<< 25b-3), mesa-dev
+Provides: mesa-dev
+Filename: pool/tur/mesa-zink-dev_22.0.5-5_all.deb
+Size: 22420
+MD5sum: a90e1e8831e0a72fd7649392014dce69
+SHA1: 19aa814b0c3e87d4cdcf7d7cf3b0513819f0673e
+SHA256: ea4ae8a9a15cb03de1901e3fc525e159a83e94d723eda7922bd4e665eff44601
+Homepage: https://www.mesa3d.org
+Description: Mesa's OpenGL headers
 
 Package: mesa-zink-vulkan-icd-freedreno
 Version: 22.0.5-5
@@ -4353,6 +4993,20 @@ SHA256: 5b47f0fd99c99352ca2dea1aff26c8b6ed73fd93bfd53c7450634c5105a7bdc4
 Homepage: https://github.com/M-Igashi/mp3rgain
 Description: Lossless MP3 and AAC volume normalizer using ReplayGain, compatible with mp3gain
 
+Package: mrrescue
+Version: 1.02e
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 11732
+Depends: love
+Filename: pool/tur/mrrescue_1.02e_all.deb
+Size: 11909448
+MD5sum: 5276988b3fcec777c2b3056828c2587a
+SHA1: 68d3c98d34b9df658131d64609f7a21af02111d4
+SHA256: 1be099091c4b2d39e15f583a0e9c74b778b21b3af96b50e8142755cd12d29965
+Homepage: https://tangramgames.dk/games/mrrescue/
+Description: Arcade 2D firefighting action game
+
 Package: murex
 Version: 7.4.2002
 Architecture: x86_64
@@ -4365,6 +5019,19 @@ SHA1: fc486e4c441377fc606e3ee1b81c96a0f723414a
 SHA256: 80d82b33bff224ebbd85e3a1ceb1c67789a384dcb2cad7813141453950fb5896
 Homepage: https://github.com/lmorg/murex
 Description: Murex: A Smarter Shell
+
+Package: naev-data
+Version: 0.13.5
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 285416
+Filename: pool/tur/naev-data_0.13.5_all.deb
+Size: 196015324
+MD5sum: f98458ee7ce7f7c9bdc637d10f2aa2fd
+SHA1: 7782728b8519f2198c7d579d2659845492ea4191
+SHA256: 5a463af9375a6873cbb15606ec798db681f14877bf25987dc7806ddc3d9caee1
+Homepage: https://naev.org/
+Description: Data files for Naev
 
 Package: naev
 Version: 0.13.5
@@ -4379,6 +5046,20 @@ SHA1: 2d6bd3857cc9b57a058561c697894c6fb8b8c218
 SHA256: a05fa6be0f1a27fd01718a698df2a3619be49ee56c9908a87d2212d56a0533bd
 Homepage: https://naev.org/
 Description: 2D space trading and combat game
+
+Package: nasm-segelf-cross
+Version: 2.16.01-4-1
+Architecture: all
+Maintainer: @stsp
+Installed-Size: 3556
+Depends: nasm-segelf (= 2.16.01-4-1)
+Filename: pool/tur/nasm-segelf-cross_2.16.01-4-1_all.deb
+Size: 798192
+MD5sum: fb3ff95b19403ed9a4270b6e017392c1
+SHA1: 63ec068195d60d8ed32bb67d6665f0c8027c9cc3
+SHA256: 2ff7b6501ac810da2988bd443096ad605ba18ccba9539a62d86bd6ac210ca4d0
+Homepage: https://github.com/stsp/nasm-segelf
+Description: nasm-segelf for host (NOT for Termux)
 
 Package: nasm-segelf
 Version: 2.16.01-4-1
@@ -4409,6 +5090,20 @@ SHA256: a2a97b558166231adc769151293648bcb892d9a6f65bc3ed1dcdc767e9272a2d
 Homepage: https://developer.android.com/tools/sdk/ndk/index.html
 Description: System header and library files from the Android NDK needed for compiling C programs, compact with GNU Compiler Collection
 
+Package: nerd-fonts
+Version: 3.5.1-2
+Architecture: all
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 44
+Depends: ttf-cascadia-code-nerd, ttf-fantasque-sans-mono-nerd, ttf-fira-code-nerd, ttf-hack-nerd, ttf-inconsolata-nerd, ttf-iosevka-nerd, ttf-jetbrains-mono-nerd, ttf-meslo-nerd, ttf-roboto-mono-nerd, ttf-sourcecodepro-nerd, ttf-victor-mono-nerd, ttf-nerd-fonts-symbols
+Filename: pool/tur/nerd-fonts_3.5.1-2_all.deb
+Size: 3436
+MD5sum: 95d9b26be359301878a607a4086e9e3b
+SHA1: de32344b7dcaad9693578700229bf90ce88383f8
+SHA256: 8a7b33f0cbfa97765722c13eb21bee459b1b207f2268e67993883ab6c7724ecd
+Homepage: https://www.nerdfonts.com/
+Description: Meta package that installs all Nerd Fonts patched font packages provided by TUR
+
 Package: netron
 Version: 9.4.1
 Architecture: x86_64
@@ -4422,6 +5117,19 @@ SHA1: 9e33b38e5ad6a9867cb4b49504e20fb05bbf2102
 SHA256: 6ecfdc4242bc2400c2b1689e539e8d18bd79187981fec6bd79535a74046472fc
 Homepage: https://netron.app
 Description: Visualizer for neural network, deep learning and machine learning models
+
+Package: neverball-data
+Version: 1.6.0
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 146356
+Filename: pool/tur/neverball-data_1.6.0_all.deb
+Size: 41977668
+MD5sum: 675d0050401bfd887cda3cc8af29c18f
+SHA1: bdf3e24de3e00207840fdf118204718dd0bb4a2b
+SHA256: 2df2331dba77227619e480569ce229e2689dc0c628282f31f05ab928a835ca28
+Homepage: https://neverball.org/
+Description: Data files for Neverball and Neverputt
 
 Package: neverball
 Version: 1.6.0
@@ -4724,6 +5432,19 @@ SHA256: ee18adfa30c347fa5631567713501577c0f7b382a671c73ebd734dfc7f09134e
 Homepage: https://github.com/vancegroup/freealut
 Description: A free implementation of OpenAL's ALUT standard
 
+Package: openarena-data
+Version: 0.8.8.20260412
+Architecture: all
+Maintainer: @termux
+Installed-Size: 400660
+Filename: pool/tur/openarena-data_0.8.8.20260412_all.deb
+Size: 397620068
+MD5sum: abcb36ad5e810d43123b037f8c683ef7
+SHA1: f17da7c843b81021d571a66e02fcf7fa4de8f8e2
+SHA256: d0089ffc4e4fbd3b5041baebc3d801ab734d6a9a7fdafedbe97cdb09db535c74
+Homepage: https://openarena.ws
+Description: Game data files for OpenArena
+
 Package: openarena
 Version: 0.8.8.20260412
 Architecture: x86_64
@@ -4754,6 +5475,19 @@ SHA256: 94fed8e11c0b6e0f5b5c05a84141a23581102d116a67e57476a100507ccd8e8e
 Homepage: http://www.openblas.net/
 Description: An optimized BLAS library
 
+Package: openclonk-data
+Version: 8.1
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 112080
+Filename: pool/tur/openclonk-data_8.1_all.deb
+Size: 112057896
+MD5sum: c5d391edb49f946e189facb10597c2b7
+SHA1: 257ab16abaa3a547f13eed402e3a29462d61f08b
+SHA256: 4ba7fdd232ca6aefee93fc9c2e745bb84784503bd398b2e34ccea484c7a9eba8
+Homepage: https://www.openclonk.org/
+Description: Data files for OpenClonk game
+
 Package: openclonk
 Version: 8.1
 Architecture: x86_64
@@ -4781,6 +5515,19 @@ SHA1: 34f542977bde63b6d32ee416d8c93f4fb8a8f193
 SHA256: 990ea766a0630197a8c6db531fbe332b1119a15496857af7555c90a28bc50fa5
 Homepage: http://www.openimageio.org/
 Description: A library for reading and writing images, including classes, utilities, and applications
+
+Package: openjdk-11-source
+Version: 11.0.33
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 57112
+Filename: pool/tur/openjdk-11-source_11.0.33_all.deb
+Size: 52322372
+MD5sum: 2a408dd2d77b3bed2a89ebfad25252fa
+SHA1: c65a8d44bfaa0159c0685018715c93009ad9c86e
+SHA256: d94e3742c0ed20922ba2d1658aed1487544e12096f5e4e5daf0eda5093fc38df
+Homepage: https://openjdk.java.net
+Description: Source files for openjdk-11
 
 Package: openjdk-11-x
 Version: 11.0.33
@@ -4811,6 +5558,19 @@ SHA1: 53823e61a1d28a61022247b4ce0409113d42bd15
 SHA256: e87b4d721e56b85a1f298f9acd84cdb992d193f4ebf73c18265f6f0bf94ebc78
 Homepage: https://openjdk.java.net
 Description: Java development kit and runtime
+
+Package: openjdk-26-source
+Version: 26.0.2
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 52992
+Filename: pool/tur/openjdk-26-source_26.0.2_all.deb
+Size: 49731824
+MD5sum: eba1b9afa9a28ca0f75e9590d6c803a4
+SHA1: 7b4e0a647be984d1350a8667aa1c30a632e65f8c
+SHA256: 3bcb5e947d95128f0c3002401e67da7e12b69ca8ce98383743d31b0e254a9e6b
+Homepage: https://openjdk.java.net
+Description: Source files for openjdk-26
 
 Package: openjdk-26-x
 Version: 26.0.2
@@ -5259,6 +6019,19 @@ SHA256: 6e506eafef87d2f7f722737d7d6cad58c6100c2069f658d676c6a64c8db28d5f
 Homepage: https://php.net
 Description: Server-side, HTML-embedded scripting language
 
+Package: pingus-data
+Version: 0.8.0-2026.10.29-0
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 38148
+Filename: pool/tur/pingus-data_0.8.0-2026.10.29-0_all.deb
+Size: 14380096
+MD5sum: 691e7c07d2324e3be3d5c056a8437728
+SHA1: 8aa49a32c1772d9eae7fdb6b807fe771986a4a0f
+SHA256: 80d98f94ffb0fab10a878ddccbc54fea666d947837a13dfcb07f51507a303625
+Homepage: https://pingus.seul.org/
+Description: Data files for Pingus
+
 Package: pingus
 Version: 0.8.0-2026.10.29-0
 Architecture: x86_64
@@ -5372,6 +6145,22 @@ SHA256: df20e4289adba234e60e04eff936534c19af7fd9be2adfd5ee39f378f58b9e10
 Homepage: https://cryptography.io/
 Description: cryptography is a package designed to expose cryptographic primitives and recipes to Python developers.
 
+Package: python-ensurepip-wheels
+Version: 3.13.12-3
+Architecture: all
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Installed-Size: 1780
+Depends: python (= 3.13.12-3)
+Breaks: python (<< 3.11.1-3)
+Replaces: python (<< 3.11.1-3)
+Filename: pool/tur/python-ensurepip-wheels_3.13.12-3_all.deb
+Size: 1704184
+MD5sum: d61b92a6995707b3664fc52620852c3f
+SHA1: cb17a8789681a0465d6c28421fce8e6e82ef3135
+SHA256: 1fce7c17595f8842fcf4bb2df17e78bfa5ecf4d749c33f3427fbcbe01e7eba0e
+Homepage: https://python.org/
+Description: Wheels for Python ensurepip
+
 Package: python-fitsio
 Version: 1.4.2
 Architecture: x86_64
@@ -5385,6 +6174,20 @@ SHA1: 3865d0702a39279801d3a1e072049490ec7b68b6
 SHA256: 14a93de6f4c29f0d888f828639cda9587bb21cca57e6cb59bfa59dfb69bce13f
 Homepage: https://github.com/esheldon/fitsio
 Description: A python package for FITS input/output wrapping cfitsio
+
+Package: python-future
+Version: 0.18.2-5
+Architecture: all
+Maintainer: @fervi
+Installed-Size: 2280
+Depends: python
+Filename: pool/tur/python-future_0.18.2-5_all.deb
+Size: 336196
+MD5sum: 1b2a9ff5b3336dea22f8c9da6ad6c58e
+SHA1: 4901e118cc71392a8bd102e77228edb959ad215f
+SHA256: b46b83252633235fb4a0c6921a55f218c572ec548c022914513b89602d9bae9e
+Homepage: https://python-future.org
+Description: Clean single-source support for Python 3 and 2
 
 Package: python-h5py
 Version: 3.16.0
@@ -5597,6 +6400,20 @@ SHA256: 693324479c27cd521418841a7fe26c3f74aa78bf9d63f3ad106ff7d0bb37a556
 Homepage: https://numpy.org/
 Description: The fundamental package for scientific computing with Python
 
+Package: python-opengl
+Version: 3.1.6-5
+Architecture: all
+Maintainer: @fervi
+Installed-Size: 14960
+Depends: python, mesa
+Filename: pool/tur/python-opengl_3.1.6-5_all.deb
+Size: 668648
+MD5sum: b2e77bd43a5a7e476c77a440faaabcd1
+SHA1: e5a462c32991012c21d5811d5017706a675760e7
+SHA256: 2463a5aca303ad72c02580f083bc3e8e7e51bb05dfd60fce2f2d69e0956df83b
+Homepage: http://pyopengl.sourceforge.net
+Description: A cross-platform open source Python binding to the standard OpenGL API providing 2D and 3D graphic drawing
+
 Package: python-optree
 Version: 0.20.0
 Architecture: x86_64
@@ -5638,6 +6455,20 @@ SHA1: 901afee27e2b6609bda34e4463cb8eeee188691d
 SHA256: 97d6c203b5dd49ce0abc86adcfe11a487695a658f33abd008e583d15135c3be4
 Homepage: https://github.com/python-pillow/Pillow
 Description: The friendly PIL fork (Python Imaging Library)
+
+Package: python-ply
+Version: 3.11-1
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 320
+Depends: python
+Filename: pool/tur/python-ply_3.11-1_all.deb
+Size: 40448
+MD5sum: 3a5669d990cc803fdb6d43d76f0f6a72
+SHA1: ee8dd55ec47d74925d3f57ad1f7354a341ef808c
+SHA256: d7bad0e4ea825288e36ee1989cb4527951091eebdf4f1b3f68c4d781208d3cf3
+Homepage: https://www.dabeaz.com/ply/
+Description: Implementation of lex and yacc in Python
 
 Package: python-polars-runtime-32
 Version: 1.41.2-1
@@ -6523,6 +7354,19 @@ SHA256: 55b27dc91853b73586ca1162a95a6150df1c589112029fd93d613f5003566c85
 Homepage: https://recoilengine.org/
 Description: Open-source RTS game engine (Spring fork) powering Zero-K and Beyond All Reason
 
+Package: redeclipse-data
+Version: 2.0.0
+Architecture: all
+Maintainer: @termux
+Installed-Size: 1077544
+Filename: pool/tur/redeclipse-data_2.0.0_all.deb
+Size: 907597884
+MD5sum: f0a5f0e0149deaf22e0cff9fde8f0f37
+SHA1: 1671be56321e5b135b7d45aa0dad31d02fda855e
+SHA256: 457a2e2922516c2a1c4e0056617d968ae9563e25361424cb3b8037c6cd240fce
+Homepage: https://www.redeclipse.net/
+Description: Game data files for Red Eclipse
+
 Package: redeclipse
 Version: 2.0.0
 Architecture: x86_64
@@ -6653,6 +7497,33 @@ SHA256: 902519167a5bc214e66fee107d140e2a0e385a8543cb7f33bdb908f4f7a746c9
 Homepage: https://github.com/TNTwise/rife-ncnn-vulkan
 Description: TNTwise's fork of rife-ncnn-vulkan: RIFE, Real-Time Intermediate Flow Estimation for Video Frame Interpolation implemented with ncnn library
 
+Package: rife-ncnn-vulkan
+Version: 0.1
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 4
+Depends: rife-ncnn-vulkan-is-nihui | rife-ncnn-vulkan-is-tntwise
+Filename: pool/tur/rife-ncnn-vulkan_0.1_all.deb
+Size: 740
+MD5sum: 6fc871d9247ec09f7f24dbee6429e1f0
+SHA1: c0b8f35b63173b26180215fff306433308628a8d
+SHA256: e2682c8a26513d740334cb2234fd981853f2e5f0bd0adf22be4cbe15b85b7cb2
+Homepage: https://github.com/nihui/rife-ncnn-vulkan
+Description: A metapackage that provides rife-ncnn-vulkan
+
+Package: rish-shizuku
+Version: 13.6.0
+Architecture: all
+Maintainer: @termux
+Installed-Size: 116
+Filename: pool/tur/rish-shizuku_13.6.0_all.deb
+Size: 28724
+MD5sum: ef5216110a8c48677ae5aa911c0d20c5
+SHA1: 8701859257dcbea07aee26f10251317069ff9fde
+SHA256: 993b802137c887b9393c44ef9df8fa274972287f5cb2b084175b83769e50a96f
+Homepage: https://shizuku.rikka.app
+Description: Run commands with elevated privileges using Shizuku
+
 Package: rscode
 Version: 1.151.0.5
 Architecture: x86_64
@@ -6714,6 +7585,20 @@ SHA256: 34f303a72d394785e04d90c74bd4742709d53a4f42c4cbe321328fdacec6ba20
 Homepage: https://www.ruby-lang.org/
 Description: Symlinks ruby to ruby2
 
+Package: ruby-ri-2
+Version: 2.7.6-1
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 40
+Depends: ruby-2 (= 2.7.6-1)
+Filename: pool/tur/ruby-ri-2_2.7.6-1_all.deb
+Size: 1164
+MD5sum: ddb2fc1b17c1f6fec55f79e708dd80ed
+SHA1: 01314199d47d2e9afa019a0765be8ea137719cd4
+SHA256: 1942a6902c257728c21789abc18bd20ebd08babdb25f258b24eac5fd3d44b94f
+Homepage: https://www.ruby-lang.org/
+Description: Ruby documentation index
+
 Package: rucola
 Version: 0.10.0-1
 Architecture: x86_64
@@ -6740,6 +7625,19 @@ SHA1: 7f52f6bebe4f9c626e99765d9fa72476776010e6
 SHA256: 314cdba34417c857f924499dd8c3fba1de05efcd97173e1794f4af27072fe771
 Homepage: https://github.com/rvben/rumdl
 Description: Markdown Linter and Formatter written in Rust
+
+Package: rust-nightly-docs
+Version: 1.100.0-2026.08.24-nightly-0
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 940516
+Filename: pool/tur/rust-nightly-docs_1.100.0-2026.08.24-nightly-0_all.deb
+Size: 36191196
+MD5sum: 0c8dcb03cc771d16578fd907f7c6fb11
+SHA1: d708579b4e111ed73db77ddd58d23f07b6fc893a
+SHA256: 951b3d4aad55f857c89d9893cd8a0291cd0f9b5cbdb612ef5c577187c0238486
+Homepage: https://www.rust-lang.org/
+Description: Rust documentation (nightly version)
 
 Package: rust-nightly-std-aarch64-linux-android
 Version: 1.100.0-2026.08.24-nightly-0
@@ -6780,6 +7678,84 @@ SHA256: 07e77e028fec1558f7566e212df12dbbcef09701aaf43679ecb763c8ca76caa8
 Homepage: https://www.rust-lang.org/
 Description: Rust std for target i686-linux-android (nightly version)
 
+Package: rust-nightly-std-wasm32-unknown-unknown
+Version: 1.100.0-2026.08.24-nightly-0
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 90180
+Filename: pool/tur/rust-nightly-std-wasm32-unknown-unknown_1.100.0-2026.08.24-nightly-0_all.deb
+Size: 21105064
+MD5sum: 86fcf17d3ec679c9a7df245d914dbde6
+SHA1: a06270bf85caa1929c46d137ceceb338b6d93cc4
+SHA256: 364aa88e5ff4244b4eba07a948900c2af0627943f561830864de8d727c7b5a69
+Homepage: https://www.rust-lang.org/
+Description: Rust std for target wasm32-unknown-unknown (nightly version)
+
+Package: rust-nightly-std-wasm32-wasi
+Version: 1.84.0-2024.10.16-nightly-0
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 74136
+Filename: pool/tur/rust-nightly-std-wasm32-wasi_1.84.0-2024.10.16-nightly-0_all.deb
+Size: 19054228
+MD5sum: cdf59ed10797e23340f979b7c2db253d
+SHA1: 8889a68deecbae0f0747b61af464746172ec4a05
+SHA256: 9853bd1c2c1fe48d5ff4345ca09e903c8a94ee40abaa308580146fb29ca22811
+Homepage: https://www.rust-lang.org
+Description: Rust std for target wasm32-wasi (nightly version)
+
+Package: rust-nightly-std-wasm32-wasip1
+Version: 1.100.0-2026.08.24-nightly-0
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 94708
+Filename: pool/tur/rust-nightly-std-wasm32-wasip1_1.100.0-2026.08.24-nightly-0_all.deb
+Size: 22265968
+MD5sum: 7b0916893b8af70e3fb45856e47b2008
+SHA1: 6943635112e0faee23917371b34b88ab78ed0b36
+SHA256: 3eea476c9c253f38da79a84d9ec4563cbed2fdfd951d941419dd57f59e0d3c8d
+Homepage: https://www.rust-lang.org/
+Description: Rust std for target wasm32-wasip1 (nightly version)
+
+Package: rust-nightly-std-wasm32-wasip2
+Version: 1.100.0-2026.08.24-nightly-0
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 97376
+Filename: pool/tur/rust-nightly-std-wasm32-wasip2_1.100.0-2026.08.24-nightly-0_all.deb
+Size: 22823300
+MD5sum: 97de2f1638e24d90556fde449a2617ef
+SHA1: 17f148a5d924a115578f091ebab774b754cb3b29
+SHA256: 638e6c15d5c2c735f0ff6e4d58f2ca27b54e0df9f91ab1ae83ca9a2a1078f9b4
+Homepage: https://www.rust-lang.org/
+Description: Rust std for target wasm32-wasip2 (nightly version)
+
+Package: rust-nightly-std-wasm32-wasip3
+Version: 1.100.0-2026.08.24-nightly-0
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 97824
+Filename: pool/tur/rust-nightly-std-wasm32-wasip3_1.100.0-2026.08.24-nightly-0_all.deb
+Size: 22910032
+MD5sum: d947c49e5f5f1a297c51db9696633dac
+SHA1: 9921d1699cf0e845c11fa62d977ea3c00cb3412c
+SHA256: 47bbb9847d2517bc4d6b852b785a11aee5c755dfa3d7dfe45dcb52012f736cdd
+Homepage: https://www.rust-lang.org/
+Description: Rust std for target wasm32-wasip3 (nightly version)
+
+Package: rust-nightly-std-wasm32v1-none
+Version: 1.100.0-2026.08.24-nightly-0
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 57348
+Filename: pool/tur/rust-nightly-std-wasm32v1-none_1.100.0-2026.08.24-nightly-0_all.deb
+Size: 12409320
+MD5sum: 84b8de1453b2d63923f13c75779ffbef
+SHA1: 735c92b4bedf77cd427385f03711c384c2dd0da2
+SHA256: 9f68953a03e4f422306304d274efb3936d031533ea8530cccac3fcad91aea962
+Homepage: https://www.rust-lang.org/
+Description: Rust std for target wasm32v1-none (nightly version)
+
 Package: rust-nightly-std-x86-64-linux-android
 Version: 1.100.0-2026.08.24-nightly-0
 Architecture: x86_64
@@ -6792,6 +7768,20 @@ SHA1: 1744649df0588f58fa08d89ce457d163355a03d5
 SHA256: 0cb05887c0549a2b68257143c23024b59f21888087d281f9ad6c555f13e5988d
 Homepage: https://www.rust-lang.org/
 Description: Rust std for target x86_64-linux-android (nightly version)
+
+Package: rust-nightly-wasm32-unknown-unknown
+Version: 1.67.1-2023.02.27-nightly-0
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 85472
+Depends: rustc-nightly (= 1.67.1-2023.02.27-nightly-0)
+Filename: pool/tur/rust-nightly-wasm32-unknown-unknown_1.67.1-2023.02.27-nightly-0_all.deb
+Size: 17715148
+MD5sum: 849705041666e7c36023ff02a220cbcd
+SHA1: fb3970540089924621e5ff22df246d732e47d27e
+SHA256: bb304fb5858e1fe217e0887b2055ad5cf7f6ae1a8747a135b6be70ef01f79498
+Homepage: https://www.rust-lang.org
+Description: rust std for wasm32-unknown-unknown target
 
 Package: rust-script
 Version: 0.36.0
@@ -6806,6 +7796,19 @@ SHA1: 4f0e9ce29ce4e8a9aa4e178f75754ea0c0b5b009
 SHA256: 245291f9e9e86651f0c2e76ac883a8800d0765e7c7e713b289e29256ea92c10d
 Homepage: https://rust-script.org/
 Description: Run Rust files and expressions as scripts without any setup or compilation step
+
+Package: rust-src-nightly
+Version: 1.100.0-2026.08.24-nightly-0
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 84288
+Filename: pool/tur/rust-src-nightly_1.100.0-2026.08.24-nightly-0_all.deb
+Size: 6247988
+MD5sum: 882a4099312f230e3d2f2816c37fa650
+SHA1: fa216c4cb0f8b5e01f9d720f7b3de2e1fd49bd17
+SHA256: b858d1ca1e9354ab238221688117f1f4a9d22522d6eebefdcd18e98a3338db1f
+Homepage: https://www.rust-lang.org/
+Description: Rust source code files (nightly version)
 
 Package: rustc-cranelift-codegen-x86-64-linux-android
 Version: 1.100.0-2026.08.24-nightly-0
@@ -6848,6 +7851,19 @@ SHA256: 1418f1f1e3706ebcfd7034b4e969074f170823ff9134d8e888992215818a8fac
 Homepage: https://www.rust-lang.org/
 Description: Rust compiler and utilities (nightly version)
 
+Package: rustc-src-nightly
+Version: 1.100.0-2026.08.24-nightly-0
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 43728
+Filename: pool/tur/rustc-src-nightly_1.100.0-2026.08.24-nightly-0_all.deb
+Size: 5649492
+MD5sum: 17821a9218802c979a06f540190b38d0
+SHA1: 8c52d431ddcab5706197574c91bc685b4c456c56
+SHA256: 9f159afb516b80822221adfdf36c19ba6a2fdf8f73e5c5dfcb77dce695e11b5e
+Homepage: https://www.rust-lang.org/
+Description: Rust compiler source code files (nightly version)
+
 Package: rustcord
 Version: 0.4.53
 Architecture: x86_64
@@ -6862,6 +7878,20 @@ SHA1: ee1fa7fdb04c2a7e43fbb635877f7e7108579448
 SHA256: 514ac56a9eae78b0e6b1498e63956944037ea2f5da60e52656eb0faec7a5e1fa
 Homepage: https://github.com/VRonGitHub/RustCord
 Description: Lightweight native Discord client written in Rust
+
+Package: scorched3d-data
+Version: 44
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 88996
+Depends: ttf-dejavu
+Filename: pool/tur/scorched3d-data_44_all.deb
+Size: 31890976
+MD5sum: d19e3bb8277a6a86b36c7e3d8707fedf
+SHA1: fec1daa486719a6342162f7a988ee8b3c1eac83d
+SHA256: 0b0cafaa5961cbed8673f33784a8fe5976aa675b19e2b021577edf3f3555b846
+Homepage: http://www.scorched3d.co.uk/
+Description: Data files for Scorched3D
 
 Package: scorched3d
 Version: 44
@@ -6947,6 +7977,33 @@ SHA256: 53ac9f23210d39bbce61250c27018ae8b4de4b7b4dec74e5eb04369505107892
 Homepage: https://sdlpal.github.io/sdlpal/
 Description: SDL-based reimplementation of the classic Chinese-language RPG known as PAL
 
+Package: seahorse-adventures
+Version: 1.4
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 4872
+Depends: python, python-pygame, fonts-aenigma, ttf-dejavu
+Filename: pool/tur/seahorse-adventures_1.4_all.deb
+Size: 1523188
+MD5sum: 15d3dc81de250f6fe23dfc9da848b8e5
+SHA1: 13d4e2b6bc1ba8ad47d50a219d1a8a8aa20669a7
+SHA256: bbe26b74e6e5e012a8a198ee3ddeb2672af7ea4c1010c599899a181d14bb46d6
+Homepage: https://github.com/dulsi/seahorse-adventures
+Description: 2D platform game in which Barbie the seahorse floats on bubbles to the moon
+
+Package: searchandrescue-data
+Version: 1.7.0
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 70992
+Filename: pool/tur/searchandrescue-data_1.7.0_all.deb
+Size: 46486792
+MD5sum: b57ece9f06d92587528382323b54c729
+SHA1: bc02f413b7ff6ada0479226fa85b690e97366948
+SHA256: ec43349ce896767b70afdd5c08d4db11f9d0ca11a1e5b845076f65c96e48953f
+Homepage: https://sourceforge.net/projects/searchandrescue/
+Description: Data files for Search and Rescue
+
 Package: searchandrescue
 Version: 1.7.0
 Architecture: x86_64
@@ -7029,6 +8086,20 @@ SHA256: eb6626aa5102103c8b7397d34edca3fa74a4b41ca578c45c0d11547a433eaeb6
 Homepage: https://freedesktop.org/Software/shared-mime-info
 Description: Freedesktop.org Shared MIME Info
 
+Package: shark
+Version: 2.5.1.0-beta-0
+Architecture: all
+Maintainer: @E343IO
+Installed-Size: 18912
+Depends: curl, php, unzip, p7zip, ncurses-utils, proot, resolv-conf, sox, ffmpeg, dialog
+Filename: pool/tur/shark_2.5.1.0-beta-0_all.deb
+Size: 19242544
+MD5sum: 6e10ca9ea21ac2dc69a32883eb558d2b
+SHA1: 37bde0ca97602c15134412f5927c1429f7d8ac84
+SHA256: 9b17e7f12dada4b83b8623c0cdd8658faa2abe7a639e4c500c9f9fc7dc185e52
+Homepage: https://github.com/Bhaviktutorials/shark
+Description: 🦈Future Of Phishing With less delay!!🦈
+
 Package: sheets
 Version: 0.3.0
 Architecture: x86_64
@@ -7070,6 +8141,20 @@ SHA1: 138c6e5307d98a43d07ee77baae8eedba720cbb8
 SHA256: 77914d8a305dbe4797cc82e249521673c3a66f2660b2fc741a5920c305690f79
 Homepage: https://github.com/knyipab/skyseg-ncnn
 Description: Sky segmentation on image using ncnn machine learning model
+
+Package: smallerc-cross
+Version: 1.0.2-4
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 2260
+Depends: smallerc (= 1.0.2-4)
+Filename: pool/tur/smallerc-cross_1.0.2-4_all.deb
+Size: 279516
+MD5sum: 81fd8c0cc477114e10f32740c4f8e042
+SHA1: 040421a91f656dbc3e41c468b91915652f662315
+SHA256: 1c1ec06a4d06bf2c900569da0d8fd22896c8ad3ee4b5bf4f7dead3ebffb9a06b
+Homepage: https://github.com/alexfru/SmallerC
+Description: SmallerC for host (NOT for Termux)
 
 Package: smallerc
 Version: 1.0.2-4
@@ -7154,6 +8239,20 @@ SHA1: 3554019bb9dc16035d3296834b2f51e1b1f17d74
 SHA256: e7d052175bfe1f07a1041c1a38decfe9f38172f02e0eb6ee39ec9d47ed6ea44e
 Homepage: https://sortix.org/rw/
 Description: A lightweight dd(1) alternative that doesn't resemble IBM JCL
+
+Package: sqawk
+Version: 0.24.0
+Architecture: all
+Maintainer: @flosnvjx, @termux-user-repository
+Installed-Size: 360
+Depends: tcl, tcllib, libsqlite-tcl
+Filename: pool/tur/sqawk_0.24.0_all.deb
+Size: 101516
+MD5sum: a13fb05da876338b123b44742453148d
+SHA1: 206fb9fefee330bb940bfe5a76b3288e4ead05c3
+SHA256: 6fe9c12eb1461ecfa74ad97383b9f377225c6ced53bfc5d508e4e59265ddd71d
+Homepage: https://github.com/dbohdan/sqawk
+Description: Manipulate csv/tsv/json data using SQL in an AWK-like fashion (sqlite-tcl as backend with db dump)
 
 Package: stash
 Version: 0.32.1
@@ -7278,6 +8377,59 @@ SHA1: 15b6e3d6e386140f54723523299111bec2b8349f
 SHA256: 0e86243102b260cce0c2448aa8c5337f57a129ad611f6127ae4ad719e077734c
 Homepage: https://github.com/yorukot/superfile
 Description: Pretty fancy and modern terminal file manager
+
+Package: supertuxkart-data-others
+Version: 1.5-2
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 214608
+Filename: pool/tur/supertuxkart-data-others_1.5-2_all.deb
+Size: 163062768
+MD5sum: e950b185aa618980e08fedc41f7e8102
+SHA1: da647eeb1635a5c769d959f2aa48bd61a402bf24
+SHA256: 70eabfe51f938a0fd8e320a5366d537f7f6935862a16c6f98faade78d09b0d87
+Homepage: https://supertuxkart.net
+Description: Data files for supertuxkart (except textures and tracks)
+
+Package: supertuxkart-data-textures
+Version: 1.5-2
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 291708
+Filename: pool/tur/supertuxkart-data-textures_1.5-2_all.deb
+Size: 294865900
+MD5sum: 635c13400b084b00d9f4cd2f16689087
+SHA1: 1c6bed864fa7b496bedc9590b1b2ca6873cb77f5
+SHA256: 17ec21e0bc6146dd9c1b0a1539b2c3adb3444dbce727e750a2196754d61c9c0e
+Homepage: https://supertuxkart.net
+Description: Data files for supertuxkart (textures part)
+
+Package: supertuxkart-data-tracks
+Version: 1.5-2
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 287444
+Filename: pool/tur/supertuxkart-data-tracks_1.5-2_all.deb
+Size: 232187832
+MD5sum: 0d05e63e358d351cf9cedf9609738993
+SHA1: f765e704dacc476b46fb9e371fa01de5fc5b4759
+SHA256: c8afcca468d2d6b893337e603202ee665b9e56381a4936f21f99bbc5469461c6
+Homepage: https://supertuxkart.net
+Description: Data files for supertuxkart (tracks part)
+
+Package: supertuxkart-data
+Version: 1.5-2
+Architecture: all
+Maintainer: @termux-user-repository
+Installed-Size: 36
+Depends: supertuxkart-data-others, supertuxkart-data-textures, supertuxkart-data-tracks
+Filename: pool/tur/supertuxkart-data_1.5-2_all.deb
+Size: 860
+MD5sum: fa86764fca7ab43da3d48b1919070404
+SHA1: e804423783921a7a2e010b9a813e13028d79ce69
+SHA256: ebba4a1ad1c51d55e825fdda793f181f91bccffd54b285a1a64dba535aad9155
+Homepage: https://supertuxkart.net
+Description: Data files for supertuxkart (metapackage)
 
 Package: supertuxkart
 Version: 1.5-2
@@ -7416,6 +8568,20 @@ SHA256: b996b2c21f1d58077c27321d433d664b8cef5b25a89e421c035cca027b372727
 Homepage: https://github.com/polyzium/termbot
 Description: A fully fledged terminal emulator in a Discord chat
 
+Package: termux-install
+Version: 1.1.1-3
+Architecture: all
+Maintainer: @KrutosVIP
+Installed-Size: 112
+Depends: python, wget, proot
+Filename: pool/tur/termux-install_1.1.1-3_all.deb
+Size: 5852
+MD5sum: 1f7fe51631cec75c930fb781acb6d384
+SHA1: c377a7bb8931c6d60da05ebc5831f896a001b6cd
+SHA256: af2c01fbd7cdb168d954c2ebcf54d34dd6c2f342c930fac621f86fee31efa4b2
+Homepage: https://github.com/KrutosVIP/TermuxInstall
+Description: Install Termux to chroot from Termux
+
 Package: termux-tools
 Version: 1.46.0
 Architecture: x86_64
@@ -7475,6 +8641,33 @@ SHA256: 4c2faffd7a920f423b378a3e1ab6084ed3377c9d74c1aca38f62dfe7519857d8
 Homepage: https://github.com/stsp/thunk_gen
 Description: thunk generator for C and assembler
 
+Package: timgm6mb-soundfont
+Version: 1.3
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 5880
+Filename: pool/tur/timgm6mb-soundfont_1.3_all.deb
+Size: 5414680
+MD5sum: b9eb0b9039840ff7f4789c4ae2831194
+SHA1: 30d73d54c32f8adbdbfe92253bf17073506f57c6
+SHA256: 2b9aa9da6c9ba4b72e6fa2dfda24db244b16cb44a88c0f1c15629f4828f984a3
+Homepage: https://packages.debian.org/sid/timgm6mb-soundfont
+Description: TimGM6mb General MIDI SoundFont from MuseScore
+
+Package: tizenbrew-installer
+Version: 1.1.3
+Architecture: all
+Maintainer: @zeldrisho
+Installed-Size: 14932
+Depends: nodejs (>= 20) | nodejs-lts (>= 20)
+Filename: pool/tur/tizenbrew-installer_1.1.3_all.deb
+Size: 1927372
+MD5sum: f022d373d10d3836ab74e5954897c5ce
+SHA1: 0b8c7e45dea483aadae00925d24690c34613eb92
+SHA256: aa23f9594934d3b6972e9a4a5e29e69c1ac6e6d765f941ddacc09dae9f1b8b12
+Homepage: https://github.com/reisxd/TizenBrewInstaller
+Description: Browser-based installer for TizenBrew and other Tizen TV apps
+
 Package: tlrc
 Version: 1.13.1
 Architecture: x86_64
@@ -7520,6 +8713,19 @@ SHA256: 0795fde14d5fac7d25ef21df121e14ce171c7f0498d55cf6774edb5b8fc772e8
 Homepage: https://topiary.tweag.io/
 Description: The universal code formatter
 
+Package: trigger-rally-data
+Version: 0.6.6.1-11
+Architecture: all
+Maintainer: @fervi
+Installed-Size: 121096
+Filename: pool/tur/trigger-rally-data_0.6.6.1-11_all.deb
+Size: 118515528
+MD5sum: e0275033d831a71cccdb3c3a9f81f648
+SHA1: 7c51386a37a86e7b988777dd7bddea92898944b4
+SHA256: 4a4a0daad5d444da07023e9cc793f99c422584c21b602144024c82e24232f958
+Homepage: https://trigger-rally.sourceforge.io
+Description: Data files for Trigger Rally
+
 Package: trigger-rally
 Version: 0.6.6.1-11
 Architecture: x86_64
@@ -7533,1664 +8739,6 @@ SHA1: 9a7722a25c8d7af9bf6d9ed61fc6a8fa2c448e3a
 SHA256: d3a657d5b51037cfd622c2b6d1e4648532b506cf37f565af4d02fef43b4fc2e6
 Homepage: https://trigger-rally.sourceforge.io
 Description: A free 3D rally car racing game
-
-Package: turbo-text-editor-static
-Version: 0.0.1-git-3db219eb-0
-Architecture: x86_64
-Maintainer: @termux-user-repository
-Installed-Size: 2992
-Depends: turbo-text-editor (= 0.0.1-git-3db219eb-0)
-Filename: pool/tur/turbo-text-editor-static_0.0.1-git-3db219eb-0_x86_64.deb
-Size: 552556
-MD5sum: 7b0276b1fcda65cc9529d33d28c821e6
-SHA1: d2af70f830c35d585f4987fb017dd9dad90d43a9
-SHA256: c905a92de4bb5bfc4997b3ae7b5ad6315e08071448857f9d4ea5c9a110c5cd7a
-Homepage: https://github.com/magiblot/turbo
-Description: Static libraries for turbo-text-editor
-
-Package: turbo-text-editor
-Version: 0.0.1-git-3db219eb-0
-Architecture: x86_64
-Maintainer: @termux-user-repository
-Installed-Size: 2624
-Depends: libandroid-support, libc++, ncurses
-Filename: pool/tur/turbo-text-editor_0.0.1-git-3db219eb-0_x86_64.deb
-Size: 707028
-MD5sum: 8b31990a48ea4e3dbfb2cc7cb52ae949
-SHA1: f314893d57e823edbcaf39d89bfe1991c69b44f4
-SHA256: 220ae4c2052b2933124655c2838d045053bd1da73447fe36e0804a4b9bd8453e
-Homepage: https://github.com/magiblot/turbo
-Description: An experimental text editor based on Scintilla and Turbo Vision
-
-Package: turbowarp
-Version: 1.17.1
-Architecture: x86_64
-Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
-Installed-Size: 69708
-Depends: electron43, libx11, xdg-utils
-Filename: pool/tur/turbowarp_1.17.1_x86_64.deb
-Size: 52530372
-MD5sum: 33b1f3b960b43150090c70c7fb886f53
-SHA1: 496ee4bc5c4ff0d906c41fcd86740eacc5865cb6
-SHA256: 2df53905e4b1df4eeb4fdad887d2ac88d2df404c7fc86a3bab9c845d7f95352a
-Homepage: https://desktop.turbowarp.org
-Description: Scratch mod with a compiler, dark mode and a bunch of addons
-
-Package: typioca
-Version: 3.1.0
-Architecture: x86_64
-Maintainer: @termux-user-repository
-Installed-Size: 10628
-Filename: pool/tur/typioca_3.1.0_x86_64.deb
-Size: 3085852
-MD5sum: 9e30a5ee2b564ca18fb8f275fd22da41
-SHA1: d6d2576a14196efb21109337b90657f10a772102
-SHA256: 5dc3728936815ca092eed885bfbcd2763425cf94adc2c2037076f2fb974f4e81
-Homepage: https://github.com/bloznelis/typioca
-Description: Cozy typing speed tester
-
-Package: ufoai
-Version: 2.5
-Architecture: x86_64
-Maintainer: @IntinteDAO
-Installed-Size: 2604
-Depends: libc++, libcurl, libglvnd, libjpeg-turbo, libogg, libpng, libtheora, libvorbis, sdl2, sdl2-mixer, sdl2-ttf, ufoai-data, xvidcore, zlib
-Filename: pool/tur/ufoai_2.5_x86_64.deb
-Size: 826540
-MD5sum: 10e39ef9530792846947437e606be872
-SHA1: c970d2f360b14754b26d8a26f73d7c4e585bc509
-SHA256: a3e5a66cc0abe4e01abbd5729b27ac93bcd626d13d531f2d7e60022768b77e62
-Homepage: https://ufoai.org/
-Description: Squad-based tactical strategy game
-
-Package: upbrr
-Version: 0.4.2
-Architecture: x86_64
-Maintainer: @termux-user-repository
-Installed-Size: 54108
-Depends: ffmpeg
-Filename: pool/tur/upbrr_0.4.2_x86_64.deb
-Size: 14129152
-MD5sum: 9f6c698e7cac294c7de2a106421ae3fd
-SHA1: 44c7d884329eea2b1b58f5ad25432aa6f5ace666
-SHA256: 01273cd22f09d8ef454e8576a469ecfc4bdd3475d23b629cbe4eca05b41c3208
-Homepage: https://upbrr.com
-Description: Guided upload preparation app for private-tracker workflows
-
-Package: vectorcraft
-Version: 0.26.0
-Architecture: x86_64
-Maintainer: @termux-user-repository
-Installed-Size: 369168
-Depends: libx11, libxcb, libxcursor, libxi, libxrandr, libxkbcommon, vulkan-loader-android, hicolor-icon-theme
-Filename: pool/tur/vectorcraft_0.26.0_x86_64.deb
-Size: 96611332
-MD5sum: 1909bb8056c7645798a4995e235e1db3
-SHA1: b4217d1f855e7efc6102963a0b62315b0205efc8
-SHA256: d25e6877493e615f9f9b02c42d420e458da6f41d71c434f345c2cc38a669f8cf
-Homepage: https://github.com/storytold/vectorcraft
-Description: An open-source, clean-room reimplementation of Adobe Illustrator in pure Rust
-
-Package: vhs
-Version: 0.11.0
-Architecture: x86_64
-Maintainer: @termux-user-repository
-Installed-Size: 25004
-Depends: ttyd, ffmpeg
-Suggests: chromium
-Filename: pool/tur/vhs_0.11.0_x86_64.deb
-Size: 7491340
-MD5sum: 2e82b11e6ee77faf039c8c137211a356
-SHA1: 749fc90e6e9ad476bfa3089afa46c4af08fb777b
-SHA256: 85f552f6cb37e66b17f11c65ef7268288ba65be4a3d35ee78aeeb6903a417dd3
-Homepage: https://github.com/charmbracelet/vhs
-Description: Your CLI home video recorder
-
-Package: virglrenderer-android
-Version: 0.10.4
-Architecture: x86_64
-Maintainer: @licy183
-Installed-Size: 6156
-Depends: angle-android
-Filename: pool/tur/virglrenderer-android_0.10.4_x86_64.deb
-Size: 903564
-MD5sum: 76ac4d1d334423600662dff3492405d1
-SHA1: 306e3ae65f766e64d879129dce5aec1a4b728e5b
-SHA256: edbd39bac0fa2f1b7ef46245d3e6bc5c9da454da362f062fd45e5425abd59dbf
-Homepage: https://virgil3d.github.io/
-Description: A virtual 3D GPU for use inside qemu virtual machines over OpenGLES libraries on Android
-
-Package: virglrenderer-mesa-zink
-Version: 20220627
-Architecture: x86_64
-Maintainer: @termux-user-repository
-Installed-Size: 572
-Depends: libdrm, libepoxy, libglvnd, libx11, mesa-zink
-Conflicts: virglrenderer
-Replaces: virglrenderer
-Provides: virglrenderer
-Filename: pool/tur/virglrenderer-mesa-zink_20220627_x86_64.deb
-Size: 177788
-MD5sum: fa075fbfd44bc987ac3fc36cf20d0df3
-SHA1: aaf4b35ee7f3fa66fea34794d9e49bec8780c5a8
-SHA256: 67fc241ced5fe2c99fd7985f2aa9627913879726bffe5a03f6e3040f010c1163
-Homepage: https://virgil3d.github.io/
-Description: A virtual 3D GPU for use inside qemu virtual machines
-
-Package: vkquake
-Version: 1.38.0
-Architecture: x86_64
-Maintainer: @IntinteDAO
-Installed-Size: 2464
-Depends: libandroid-execinfo, libflac, libmpg123, libogg, libopus, libvorbis, opusfile, sdl3, vulkan-loader
-Recommends: librequake
-Filename: pool/tur/vkquake_1.38.0_x86_64.deb
-Size: 909924
-MD5sum: 27e645dab0b1eb0a68aee551584f7f57
-SHA1: 4e3e67427ca31bca2ffd8473ac338ada4c99bf73
-SHA256: 4be215501de5f697ddea791774028d9ed4037c04d41c82b4ed806d642a934597
-Homepage: https://github.com/Novum/vkQuake
-Description: Vulkan Quake port based on QuakeSpasm
-
-Package: vomit
-Version: 0.4.0-1
-Architecture: x86_64
-Maintainer: @flosnvjx
-Installed-Size: 4964
-Depends: openssl
-Filename: pool/tur/vomit_0.4.0-1_x86_64.deb
-Size: 1474000
-MD5sum: af4b3bf98dfb4037c0b6195fabcda941
-SHA1: 9892347e501ab0502b3352fa225581900fd38ca7
-SHA256: 4e70dcce5acdd4480234a4eda2d9a9a606f531a10315b0ec98312def4fb30900
-Homepage: https://git.sr.ht/~bitfehler/vomit
-Description: Utility to manage your local emails in Maildir++ format with IMAP synchronization support
-
-Package: vulkan-loader-generic
-Version: 1.3.279
-Architecture: x86_64
-Maintainer: @termux
-Installed-Size: 560
-Conflicts: vulkan-loader-android
-Provides: vulkan-loader-android
-Filename: pool/tur/vulkan-loader-generic_1.3.279_x86_64.deb
-Size: 119748
-MD5sum: ca1823935ee967ec89b5786cb79c1eba
-SHA1: b558c2fd9ad016155d6ec2012aefd8d8dee9451a
-SHA256: 915915e575ab2fd2560087f220698bcda52c79927b2602edcd1277413c7a6848
-Homepage: https://github.com/KhronosGroup/Vulkan-Loader
-Description: Vulkan Loader
-
-Package: warmux
-Version: 11.04.1
-Architecture: x86_64
-Maintainer: @IntinteDAO
-Installed-Size: 117984
-Depends: libcurl, libpng, libxml2, sdl, sdl-gfx, sdl-image, sdl-mixer, sdl-net, sdl-ttf
-Filename: pool/tur/warmux_11.04.1_x86_64.deb
-Size: 102446096
-MD5sum: 09d3b0f727da8e0702191661452dfccd
-SHA1: 77aa81d4dbaab81685f6e1cebdd380709ad756db
-SHA256: 31bf6f0f3c34d045bde43d527d476c684919aae6eb36d117caff5e135e624510
-Homepage: http://www.warmux.org
-Description: Worms-like game
-
-Package: wcslib-static
-Version: 8.2.2
-Architecture: x86_64
-Maintainer: @termux-user-repository
-Installed-Size: 1888
-Depends: wcslib (= 8.2.2)
-Filename: pool/tur/wcslib-static_8.2.2_x86_64.deb
-Size: 215704
-MD5sum: 051b6c6766db411d0c2fff604d2186fb
-SHA1: 829f3339cb25458478c005444c171925e0233939
-SHA256: 829ea84c02d7d8a8b6df08e55b88e1110cc67963d1fd3a0e43b6e6ec5a5fc129
-Homepage: https://www.atnf.csiro.au/people/Mark.Calabretta/WCS/
-Description: Static libraries for wcslib
-
-Package: wesnoth
-Version: 1.18.8-1
-Architecture: x86_64
-Maintainer: @IntinteDAO
-Installed-Size: 24368
-Depends: boost, dbus, fontconfig, libc++, libcairo, libcurl, libicu, libvorbis, openssl, pango, readline, sdl2, sdl2-image, sdl2-mixer, wesnoth-data
-Filename: pool/tur/wesnoth_1.18.8-1_x86_64.deb
-Size: 5696104
-MD5sum: 0459689a1009433732a05726e6c50dfb
-SHA1: 897535ac6ca6e0f44eb9992ed566b2258cd362af
-SHA256: 07714a9e61c3c116d77c3943f06d23f21cc78c15c67ba9f1e134d366ca2028b4
-Homepage: https://www.wesnoth.org/
-Description: Turn-based tactical strategy game with a high fantasy theme
-
-Package: widelands
-Version: 1.3.1
-Architecture: x86_64
-Maintainer: @IntinteDAO
-Installed-Size: 15944
-Depends: glew, libandroid-execinfo, libandroid-glob, libc++, libicu, libminizip, libpng, opengl, sdl2, sdl2-image, sdl2-mixer, sdl2-ttf, widelands-data, zlib
-Filename: pool/tur/widelands_1.3.1_x86_64.deb
-Size: 4037044
-MD5sum: 95d12fba180750fb5050e397edd0382d
-SHA1: ae002b3402bd2bb6426d18f88ccef72861a6d2b5
-SHA256: 7594fc0e31f6e8f6374c3fd1be4c75138b0c78d68cc3e906ab55d38a43b93fba
-Homepage: https://www.widelands.org/
-Description: A free, open source real-time strategy game with singleplayer campaigns and a multiplayer mode
-
-Package: wiggle
-Version: 1.3
-Architecture: x86_64
-Maintainer: @flosnvjx
-Installed-Size: 164
-Depends: ncurses
-Filename: pool/tur/wiggle_1.3_x86_64.deb
-Size: 54296
-MD5sum: 19ce5bb6fe631f8c1d21c5524bfdf461
-SHA1: 5f4424b6a15fa13f63a13046473d583902f0d51a
-SHA256: 35d01a1222080ad0b25e280830fc63857e300fab9a5fc33ff28990645a84866e
-Homepage: https://github.com/neilbrown/wiggle
-Description: A program for applying patches that patch cannot apply because of conflicting changes
-
-Package: wine-devel
-Version: 12.0~rc3
-Architecture: x86_64
-Maintainer: @termux-user-repository
-Installed-Size: 1284100
-Depends: fontconfig, freetype, krb5, libandroid-spawn, libc++, libgmp, libgnutls, libxcb, libxcomposite, libxcursor, libxfixes, libxrender, opengl, pulseaudio, sdl2 | sdl2-compat, vulkan-loader, xorg-xrandr
-Filename: pool/tur/wine-devel_12.0.rc3_x86_64.deb
-Size: 204767180
-MD5sum: 03417170acc28e9ea1c2cba83a285532
-SHA1: f4d25ec5c4716967863a4599b9fa6bda7ca053d8
-SHA256: fa9142954678729bcadccd9f08e32dddf53d46d089e97e73a1d7b6fad2de8eaa
-Homepage: https://www.winehq.org/
-Description: A compatibility layer for running Windows programs
-
-Package: wine-stable
-Version: 11.0-2
-Architecture: x86_64
-Maintainer: @termux
-Installed-Size: 3119212
-Depends: fontconfig, freetype, krb5, libandroid-spawn, libc++, libgmp, libgnutls, libxcb, libxcomposite, libxcursor, libxfixes, libxrender, opengl, pulseaudio, sdl2 | sdl2-compat, vulkan-loader, xorg-xrandr
-Filename: pool/tur/wine-stable_11.0-2_x86_64.deb
-Size: 148020876
-MD5sum: d3c8ad8bddfdeb6a74b052e5507b2298
-SHA1: 6ee117b86cfe204a9a35c9cc99cec035966f1da7
-SHA256: d83daf1dcb8437d9fb8a8f724cd6947b8fb8e0d5b47496254681bd106b6ca4bf
-Homepage: https://www.winehq.org/
-Description: A compatibility layer for running Windows programs
-
-Package: wine-staging
-Version: 12.0~rc3
-Architecture: x86_64
-Maintainer: @termux-user-repository
-Installed-Size: 1294508
-Depends: fontconfig, freetype, krb5, libandroid-spawn, libc++, libgmp, libgnutls, libxcb, libxcomposite, libxcursor, libxfixes, libxrender, opengl, pulseaudio, sdl2 | sdl2-compat, vulkan-loader, xorg-xrandr
-Filename: pool/tur/wine-staging_12.0.rc3_x86_64.deb
-Size: 207054576
-MD5sum: 1eebfe3c938a5ca4ae5977ed3a1d328b
-SHA1: 6e12a97a528421a345a4d3008bde0ecbbe546716
-SHA256: ff04139f06009a9acc1509dafeddc9226a16d303104bab569ea80f7ce9957e93
-Homepage: https://www.winehq.org/
-Description: A compatibility layer for running Windows programs
-
-Package: winetricks
-Version: 20260125
-Architecture: x86_64
-Maintainer: @termux-user-repository
-Installed-Size: 968
-Filename: pool/tur/winetricks_20260125_x86_64.deb
-Size: 155304
-MD5sum: 8bed12b0bacb1c04ca7ed6b6f1624ca7
-SHA1: 8965c0e94a6104fcf3645101c162ebffbf4a7c8d
-SHA256: 75be451823fa778b036f50bea4323f3644b15729c4dbb6dfbbdd0b748d92642f
-Homepage: https://github.com/Winetricks/winetricks
-Description: Work around problems and install applications under Wine
-
-Package: wordcraft
-Version: 0.21.0
-Architecture: x86_64
-Maintainer: @termux
-Installed-Size: 200288
-Depends: libx11, libxcb, libxcursor, libxi, libxrandr, libxkbcommon, vulkan-loader-android, hicolor-icon-theme
-Filename: pool/tur/wordcraft_0.21.0_x86_64.deb
-Size: 47174820
-MD5sum: b4a048a165e246d7cb195de4f12d4ff7
-SHA1: c223697dbd4d084b694925e33972054bcae4c641
-SHA256: 4ae90cd941b361fdf7ada6c65b76147a6244c38c8fd866ae1f25ac9816c0d2c1
-Homepage: https://getartcraft.com/apps/wordcraft
-Description: An open-source, clean-room word processor in pure Rust
-
-Package: xfdashboard-static
-Version: 1.0.0
-Architecture: x86_64
-Maintainer: @fervi
-Installed-Size: 2492
-Depends: xfdashboard (= 1.0.0)
-Filename: pool/tur/xfdashboard-static_1.0.0_x86_64.deb
-Size: 357388
-MD5sum: 51b059ff558c46d359866971fbd6bbc0
-SHA1: 9df9d53b93a832d2f49365a2bc82ac4e5ad9cae4
-SHA256: 0881c31bde51a9fd0a1f12f59c1ff95ffecfe2aacfc041f8c276da04777a550d
-Homepage: https://gitlab.xfce.org/apps/xfdashboard
-Description: Static libraries for xfdashboard
-
-Package: xfdashboard
-Version: 1.0.0
-Architecture: x86_64
-Maintainer: @fervi
-Installed-Size: 4652
-Depends: clutter, garcon, libwnck
-Filename: pool/tur/xfdashboard_1.0.0_x86_64.deb
-Size: 2501536
-MD5sum: f356c53729fc4cd8c90da938bffd3abe
-SHA1: 8eb83d06c5b73fa966ffc4d63df67397439c3cff
-SHA256: 7b06f856ab68141e9a180a2f16e116d6ca160d67984a97624826dec06075aa54
-Homepage: https://gitlab.xfce.org/apps/xfdashboard
-Description: Maybe a Gnome shell like dashboard for Xfce
-
-Package: xonotic
-Version: 0.8.6
-Architecture: x86_64
-Maintainer: @IntinteDAO
-Installed-Size: 7920
-Depends: freetype, libcurl, libgmp, libjpeg-turbo, libogg, libpng, libtheora, libvorbis, libx11, opengl, sdl2 | sdl2-compat, xonotic-data, zlib
-Filename: pool/tur/xonotic_0.8.6_x86_64.deb
-Size: 1902240
-MD5sum: 6657297a1c8b9243c1faaa7cd917e6cf
-SHA1: 086b3d7f86973796cc9c7cb93b88aea10dc3c5c7
-SHA256: 3ab099a7ffe517ac4e24d83733e8d614f5097e585cd44d1ddf0c9d6dd25e5a86
-Homepage: https://xonotic.org/
-Description: A free, fast-paced first-person shooter
-
-Package: xpenguins
-Version: 3.2.1
-Architecture: x86_64
-Maintainer: @fervi
-Installed-Size: 1652
-Depends: libxpm, gtk3, libandroid-glob
-Filename: pool/tur/xpenguins_3.2.1_x86_64.deb
-Size: 189876
-MD5sum: 0e9966ed1d41f9ec790b22df57c47331
-SHA1: 459e713d2424d88f9e8722cab4a72ac9a93deeb5
-SHA256: fa50169d18eaf721a008bb379abab1956a8a2c9f81c9d53c43b483c78b9a802a
-Homepage: https://www.ratrabbit.nl/ratrabbit/software/xpenguins/index.html
-Description: Xpenguins is a vintage application for Unix systems, showing penguins running, flying, falling etc. on the desktop, using windows as run paths.
-
-Package: xro
-Version: 3.0.1
-Architecture: x86_64
-Maintainer: ULTRAXAS <contact@ultraxas.com>
-Installed-Size: 27728
-Depends: bun, opentui
-Filename: pool/tur/xro_3.0.1_x86_64.deb
-Size: 4453292
-MD5sum: 948c3a0f4ad9dfe2e92ad1b29957db29
-SHA1: a6490a38c890bec305261244bcbe70f743dc6acc
-SHA256: d49db6e02020e9a0df45483f1ecb2a3d57aa13e5e337cb3aab1d386463d9967c
-Homepage: https://github.com/ULTRAXAS/xro
-Description: Xro 8.6 autonomous AI coding agent CLI by ULTRAXAS
-
-Package: xsv-rs
-Version: 0.13.0
-Architecture: x86_64
-Maintainer: @flosnvjx
-Installed-Size: 2356
-Filename: pool/tur/xsv-rs_0.13.0_x86_64.deb
-Size: 649420
-MD5sum: 14542b25ab900b9a1fcbf5f0e04e9b4f
-SHA1: 6b187ba95b5ff3dc9f7a33895e101a900ebbc714
-SHA256: b17a0ae64de0bb930b999ef4e7e92d09dc4ccc0bd65cca201d559a919ab174ab
-Homepage: https://github.com/BurntSushi/xsv
-Description: CSV/TSV manipulation utility in Rust
-
-Package: xsv-ucw
-Version: 1.0.1+2
-Architecture: x86_64
-Maintainer: @flosnvjx
-Installed-Size: 76
-Depends: pcre
-Conflicts: xsv-rs
-Filename: pool/tur/xsv-ucw_1.0.1+2_x86_64.deb
-Size: 12416
-MD5sum: 6975ac1fff3dfcffb47d5974dcb1f68a
-SHA1: 1db8ad3b3d3483c59809056729706b0819c6d042
-SHA256: 55ccb5675630f59b5ea6c9d024747f57b39cf1937c7806d519c5f404bd3895de
-Homepage: http://www.ucw.cz/gitweb/?p=xsv.git;a=summary
-Description: Utility to convert between formats, and rearrange fields on CSV/TSV/xSV input
-
-Package: youtube-tui
-Version: 0.9.4-1
-Architecture: x86_64
-Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
-Installed-Size: 14040
-Depends: libsixel, mpv | mpv-x, openssl
-Recommends: yt-dlp
-Filename: pool/tur/youtube-tui_0.9.4-1_x86_64.deb
-Size: 3897024
-MD5sum: 56bf40761f88190aea8cf7bc97647008
-SHA1: 916d1fdf6cd3f64c06cd6030eef1f5261e1cafb7
-SHA256: 8d9b444a9a7bf217e467b01102eb3a7c2a9074756dbbd889972e741027f8aaed
-Homepage: https://tui.siri.ws/youtube
-Description: An aesthetically pleasing YouTube TUI written in Rust
-
-Package: zaz
-Version: 1.0.0
-Architecture: x86_64
-Maintainer: @fervi
-Installed-Size: 22616
-Depends: sdl, libtheora, sdl-image, libftgl2
-Filename: pool/tur/zaz_1.0.0_x86_64.deb
-Size: 20303084
-MD5sum: e2d2b759f4ada4f1b2b0f7f36b6d8926
-SHA1: fe3fc12e9a870c56fc15577cf8eac90fc4ee1b27
-SHA256: 2acc319c06a9ac61777e473841902468d6d03c47564f628e388a00a026d5bdc7
-Homepage: https://zaz.sourceforge.net
-Description: Zaz is a game where the player has to get rid of incoming balls by arranging them in triplets.
-
-Package: zerotier-one
-Version: 1.16.2-1
-Architecture: x86_64
-Maintainer: @termux-user-repository
-Installed-Size: 18532
-Depends: miniupnpc, natpmpc, openssl
-Filename: pool/tur/zerotier-one_1.16.2-1_x86_64.deb
-Size: 5467504
-MD5sum: f6889fa40059de32ccce7ecd4dd007d7
-SHA1: c2645dc6923fef77c427158c41c0d478ea7e05aa
-SHA256: 96a66aa08718998c88e6f18d74fa4c6f98b7b8c0682cade1e95cffde9d5dbba7
-Homepage: https://www.zerotier.com
-Description: Creates virtual Ethernet networks of almost unlimited size.
-
-Package: 0ad-data
-Version: 0.28.0-1
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 3521528
-Filename: pool/tur/0ad-data_0.28.0-1_all.deb
-Size: 1449012272
-MD5sum: 6897358f042cb0472d186238c2818cc2
-SHA1: 5c5bfab434418f62835fc6ceb8d0b1d0f0c14d38
-SHA256: e0d43b2e0c92b251b18860e01964760ef4d271e4a51b11b3f5a66b95bda643aa
-Homepage: https://play0ad.com/
-Description: Data files for 0AD
-
-Package: abuse-frabs
-Version: 20210827
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 14668
-Depends: abuse
-Filename: pool/tur/abuse-frabs_20210827_all.deb
-Size: 2823380
-MD5sum: a09b7ec2f5a119cd9caaa4b7ff2c4479
-SHA1: 3f019552192eaacab7a9759cdede44a808028df1
-SHA256: 203b1131b8b728f0def4e69db7acee4c19e561228035d325b996e51634a426d7
-Homepage: https://github.com/IntinteDAO/Frabs
-Description: An open source Abuse game asset augmented by community scripts and map
-
-Package: adwaita-icon-theme
-Version: 44.0
-Architecture: all
-Maintainer: @termux
-Installed-Size: 15492
-Depends: hicolor-icon-theme, librsvg
-Filename: pool/tur/adwaita-icon-theme_44.0_all.deb
-Size: 668124
-MD5sum: b0364f18d97f9692df9b25ac94d8cd97
-SHA1: 9923dff91e1eba583580e1d1cf9425485d9051dc
-SHA256: 0f52e5a391128fe5159e1a44097db919c52f566ef7de88767519b9d08d0acade
-Homepage: https://gitlab.gnome.org/GNOME/adwaita-icon-theme
-Description: GNOME standard icons
-
-Package: ansiweather
-Version: 1.19.0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 68
-Depends: bc, curl, jq
-Filename: pool/tur/ansiweather_1.19.0_all.deb
-Size: 6080
-MD5sum: 802c2e970351e49b992f319422d4657e
-SHA1: aa02b70be01c17e5f3bb9ef83b932bf7dc040de1
-SHA256: b202d0fbaca59910a99afdca0f5960e47c4757d3750a95fdbd51a55f5a251213
-Homepage: https://github.com/fcambus/ansiweather
-Description: Weather in terminal, with ANSI colors and Unicode symbols
-
-Package: apkeditor
-Version: 1.4.9
-Architecture: all
-Maintainer: @Veha0001
-Installed-Size: 7604
-Depends: openjdk-21
-Filename: pool/tur/apkeditor_1.4.9_all.deb
-Size: 7250628
-MD5sum: 56b1e6213cf38e47aacf7795ae15be00
-SHA1: 894d1d2edb5e9f0c2bffba59fb4d6e09757b383f
-SHA256: 4d2e9e5bbeb6d8bd8f199b0c1abce77c311ac6ae669924d1910b9c9fbcd9bbc4
-Homepage: https://github.com/REAndroid/APKEditor
-Description: Android binary resource files editor
-
-Package: ardentryst
-Version: 20230615-2
-Architecture: all
-Maintainer: @fervi
-Installed-Size: 31236
-Depends: python, python-pygame, python-future
-Filename: pool/tur/ardentryst_20230615-2_all.deb
-Size: 24731372
-MD5sum: 35a685431bd22e573efa708d7f506e2c
-SHA1: dc91d7af23a46dabfe78661820d7b85405c604db
-SHA256: eeb0dddcf797e165840d76ee41a02d671ac8c5eb1c1efad0b4eab1b47812b69f
-Homepage: https://github.com/ardentryst/ardentryst
-Description: Ardentryst is an action/RPG sidescoller, focused not just on fighting, but on story, and character development.
-
-Package: beneath-a-steel-sky
-Version: 1.2
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 71280
-Depends: scummvm
-Filename: pool/tur/beneath-a-steel-sky_1.2_all.deb
-Size: 66014744
-MD5sum: bc3c10d5116bc7e78942400a0e8dba9b
-SHA1: f33b2bfd103c82d9562443669ccc37b84d096940
-SHA256: 41488a030254fcae3e953ace72c963c9b27b57c222032bd2c1675419c6acdfbb
-Homepage: https://www.scummvm.org/
-Description: Classic 2D point and click science fiction adventure game
-
-Package: biber-installer
-Version: 2.20-1
-Architecture: all
-Maintainer: Henrik Grimler @Grimler91
-Installed-Size: 60
-Depends: clang, libxml2 (>> 2.9.10-3), libxslt, make, openssl-tool, perl (>> 5.34.0-3), perl-net-ssleay, pkg-config
-Conflicts: biber
-Replaces: biber
-Filename: pool/tur/biber-installer_2.20-1_all.deb
-Size: 2376
-MD5sum: f3ef1c2d4ac0b4d28b10a0aa7465848f
-SHA1: 7fada3f1aa0752c11227152e7cd8581ba2c3b311
-SHA256: c8acb0945e188b889d129fa5a2dc45f1c1fa32f0b2dbffb213dd731a2bd1d76e
-Homepage: https://biblatex-biber.sourceforge.net
-Description: A Unicode-capable BibTeX replacement for biblatex users
-
-Package: ca-certificates-java
-Version: 1:2025.09.09
-Architecture: all
-Maintainer: @termux
-Installed-Size: 212
-Depends: ca-certificates (= 1:2025.09.09)
-Filename: pool/tur/ca-certificates-java_1:2025.09.09_all.deb
-Size: 115188
-MD5sum: cac5f160d66725aa3b4771da988284ac
-SHA1: 9599e5f80957a7769d1dc7fceb9fe1ed44988bbf
-SHA256: bcd7cb599d3ffe8f8ca9c88db24cc5bc5ece8b1ef1ca4c04c623b8ce410cf8a8
-Homepage: https://curl.se/docs/caextract.html
-Description: Common CA certificates (java keystore format)
-
-Package: ca-certificates
-Version: 1:2025.09.09
-Architecture: all
-Maintainer: @termux
-Installed-Size: 268
-Filename: pool/tur/ca-certificates_1:2025.09.09_all.deb
-Size: 125652
-MD5sum: f7151d3e7b5c9d355b353d3ef24a4b21
-SHA1: 39aa168680f46ba8cdf828f50c376fc79015b401
-SHA256: aae3be4ff7e7a0045ae75b718b404a3af86a0eda9002f55b9cbf58b6d964cd85
-Homepage: https://curl.se/docs/caextract.html
-Description: Common CA certificates
-
-Package: ddclient
-Version: 4.0.0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 376
-Depends: curl, perl
-Filename: pool/tur/ddclient_4.0.0_all.deb
-Size: 60640
-MD5sum: ed1041946ef612c7771bdd162c0b2844
-SHA1: 17226912faf8f7d02b9a8d0c81544e161f77ac53
-SHA256: bd82850e47a58b351f8d476b9135547987c0f72b5e20a4f96e477d8aa6d52eb5
-Homepage: https://github.com/ddclient/ddclient
-Description: Update dynamic DNS entries for accounts on many dynamic DNS services
-
-Package: djstub-cross
-Version: 0.9-2-1
-Architecture: all
-Maintainer: @stsp
-Installed-Size: 124
-Depends: djstub (= 0.9-2-1)
-Filename: pool/tur/djstub-cross_0.9-2-1_all.deb
-Size: 17608
-MD5sum: 23aee2d7c443c514a0a6a2afdc9b70ac
-SHA1: aafe1e7f9706e4615af75bf48aaafc8cdc949f58
-SHA256: 3adba5e24b75211854c7de54b2e4a9e383ba6b31b9785737e87f500a2c114b72
-Homepage: https://github.com/stsp/djstub
-Description: djstub for host (NOT for Termux)
-
-Package: djstub
-Version: 0.9-2-1
-Architecture: all
-Maintainer: @stsp
-Installed-Size: 120
-Depends: python
-Filename: pool/tur/djstub_0.9-2-1_all.deb
-Size: 17672
-MD5sum: 62819fcc99d526b8a56f6d7cd4c125fa
-SHA1: 9941d610cc50b044445b11e1da5c07d4acb129bf
-SHA256: eaff9f35572196026ab4c5ea99a28ebe15069801975672299ad2c6746ed5a62a
-Homepage: https://github.com/stsp/djstub
-Description: go32-compatible stub that supports COFF, PE and ELF payloads
-
-Package: drascula
-Version: 1.0
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 65356
-Depends: scummvm
-Filename: pool/tur/drascula_1.0_all.deb
-Size: 62117284
-MD5sum: 3956b58114a6b04a12f5192a24174906
-SHA1: 9049ddcc80c386070795374c7c32a4abc8d97110
-SHA256: 323af0d98daab9ec8e668d6ddc167882ba08a8a0db12014b149675790e421d4e
-Homepage: https://www.scummvm.org/
-Description: Classic 2D point and click comedy adventure game
-
-Package: electron-deps
-Version: 0.0.3-6
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 4
-Depends: atk, cups, dbus, fontconfig, freetype, gtk3, krb5, libc++, libevdev, libffi, libxkbcommon, libnss, libwayland, libx11, mesa, openssl, pango, pulseaudio
-Filename: pool/tur/electron-deps_0.0.3-6_all.deb
-Size: 804
-MD5sum: e0d72dad4134640da67ea10edaf89272
-SHA1: 9474f59b577125839afc6cd7a12c694d6863becf
-SHA256: ebdee26462f0df60bc6055f0b1c03f7786e6a69ef9cfd1b9abac531091e7de75
-Homepage: https://github.com/termux-user-repository/tur
-Description: A metapackage that contains dependencies for electron
-
-Package: electron
-Version: 26
-Architecture: all
-Maintainer: Chongyun Lee <uchkks@protonmail.com>
-Installed-Size: 4
-Depends: electron26
-Filename: pool/tur/electron_26_all.deb
-Size: 696
-MD5sum: 0d19af028a0a9d0273036f4121bd1749
-SHA1: 29de82a4be2757a1a8d9bffb841d0e010e8606c1
-SHA256: 88b300c0f65db324c38d3862772452f76f8e51028c67e624ceb808355a683a45
-Homepage: https://github.com/electron/electron
-Description: A metapackage that provides electron
-
-Package: emojify
-Version: 2.2.0
-Architecture: all
-Maintainer: @termux
-Installed-Size: 148
-Depends: bash
-Filename: pool/tur/emojify_2.2.0_all.deb
-Size: 19040
-MD5sum: dbb169f0ee7d1b6866aa172d18f4722d
-SHA1: ccfa0e955c62e61097899df9c553084ce3f103a3
-SHA256: 503e559b19ee5b0126252b1810451d2454a828788c7a055057bb9defa2901428
-Homepage: https://github.com/mrowa44/emojify
-Description: Emoji on the command line
-
-Package: extremetuxracer-data
-Version: 0.8.4
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 43884
-Filename: pool/tur/extremetuxracer-data_0.8.4_all.deb
-Size: 40579852
-MD5sum: 28c9edab1ad06f0a8f68cb3d305f092e
-SHA1: 1a91b5848cb9f648552fb445a67893ea5b1af160
-SHA256: 6f36134cde1617815607bc1503f18143dabdf243c27b9dfd538cda9003cb3336
-Homepage: https://sourceforge.net/projects/extremetuxracer/
-Description: Data files for Extreme Tux Racer
-
-Package: fakepkg
-Version: 1.42.2
-Architecture: all
-Maintainer: @flosnvjx
-Installed-Size: 60
-Depends: file, bsdtar, pacman
-Filename: pool/tur/fakepkg_1.42.2_all.deb
-Size: 5328
-MD5sum: 1ff25a68f73be55202209bde00ba8e75
-SHA1: 26fb9918cc6792ece58210ed191c877f6966d5b5
-SHA256: d48899d854f74fa3ea50d016874e878f2789e728d8e59645d544c9addbc5faf6
-Homepage: https://github.com/Edenhofer/fakepkg
-Description: Reassemble installed package from filesystem tree per libalpm database (bacman analogue)
-
-Package: flare-data
-Version: 1.15
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 639008
-Filename: pool/tur/flare-data_1.15_all.deb
-Size: 594835348
-MD5sum: 30ebee4c4b37dc594d9369281428f7e5
-SHA1: 893ec9a52e8f4509a3115bab89a96a3bfc011f50
-SHA256: 3f406b576eefdc12da0d8eef8923a0380d6da8f35b64651a7f91c204de32bdaf
-Homepage: https://flarerpg.org/
-Description: Data files for Flare (Empyrean Campaign)
-
-Package: flight-of-the-amazon-queen
-Version: 1.1
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 50148
-Depends: scummvm
-Filename: pool/tur/flight-of-the-amazon-queen_1.1_all.deb
-Size: 31842168
-MD5sum: be51dac8175bd7977634bbdfe2354ab3
-SHA1: 612c0c7228ad6ae8bb399d94d181d82e99a9b9be
-SHA256: 479ceac5d8fdb9ad75199c69c15b392d8fbfd02a2b462add33454a0fbae6c255
-Homepage: https://www.scummvm.org/
-Description: Classic 2D point and click fantasy adventure game
-
-Package: fonts-aenigma
-Version: 0.0.20080511
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 23700
-Filename: pool/tur/fonts-aenigma_0.0.20080511_all.deb
-Size: 7307784
-MD5sum: b91fc5b4be7ef149791c189d27b64870
-SHA1: 8541361527bfe66eddb20c5e4d1d4ebd05173f29
-SHA256: 3dfeb8249eca29ad0c94aa409f7691a945bd78131f52be613fa77fb612b55ecd
-Homepage: http://www.aenigmafonts.com/
-Description: 465 free display TrueType fonts by Brian Kent (Aenigma Fonts)
-
-Package: freeciv-data
-Version: 3.2.7
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 54736
-Filename: pool/tur/freeciv-data_3.2.7_all.deb
-Size: 22879608
-MD5sum: c4c1708d640191554a4df1f96c9d4789
-SHA1: d9ea0541e4db907ebb4f71cf269e09c16a655814
-SHA256: 36a15a1ffb91503184fd568615b840c78c5f2b08d50e0cb2735ef2bb892baf12
-Homepage: https://www.freeciv.org/
-Description: Data files for Freeciv game
-
-Package: freedoom
-Version: 0.13.0
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 78112
-Recommends: chocolate-doom
-Filename: pool/tur/freedoom_0.13.0_all.deb
-Size: 21128572
-MD5sum: c5192d281506aced3fadf12abae2e964
-SHA1: e66cdd068db3b25151a1852ac889e5bbb4d611dc
-SHA256: 4e17354913ea2636c227d4f772c822ae5c9436a7fd30686dad6f52916a7f27a7
-Homepage: https://freedoom.github.io/
-Description: Free content game data for Doom-compatible engines
-
-Package: gcc-default-10
-Version: 0.3-3
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 32
-Depends: gcc-10
-Conflicts: gcc-default-9, gcc-default-11, gcc-default-12, gcc-default-13, gcc-default-14
-Breaks: gcc-default-9, gcc-default-11, gcc-default-12, gcc-default-13, gcc-default-14
-Filename: pool/tur/gcc-default-10_0.3-3_all.deb
-Size: 1392
-MD5sum: 51c4f119a268733a0f39bfaec61c0476
-SHA1: 8d88bd558c3cd651e02580170b60fe1287411571
-SHA256: 0644efed1ff023437826a670ddba57cfd9c8d5cc01e94669cb32d163c08ac135
-Homepage: https://github.com/termux-user-repository/tur
-Description: Use GNU Compiler Collections as default compiler suit (Version 10)
-
-Package: gcc-default-11
-Version: 15
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 32
-Depends: gcc-11
-Conflicts: gcc-default-9, gcc-default-10, gcc-default-12, gcc-default-13, gcc-default-14, gcc-default-15
-Breaks: gcc-default-9, gcc-default-10, gcc-default-12, gcc-default-13, gcc-default-14, gcc-default-15
-Filename: pool/tur/gcc-default-11_15_all.deb
-Size: 1384
-MD5sum: 351fa6029357242907b6b00ec65fadbd
-SHA1: dd1ac50c51fdea13bce9ef1f5e6f816e749fd0cc
-SHA256: 896ec3cbcce224257cd13e3981b6614c3b8e72851d4512978b39b9b225912994
-Homepage: https://github.com/termux-user-repository/tur
-Description: Use GNU Compiler Collections as default compiler suit (Version 11)
-
-Package: gcc-default-12
-Version: 15-1
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 32
-Depends: gcc-12
-Conflicts: gcc-default-9, gcc-default-10, gcc-default-11, gcc-default-13, gcc-default-14, gcc-default-15
-Breaks: gcc-default-9, gcc-default-10, gcc-default-11, gcc-default-13, gcc-default-14, gcc-default-15
-Filename: pool/tur/gcc-default-12_15-1_all.deb
-Size: 1388
-MD5sum: e64d39e9f7744c970c261cf2de2f47be
-SHA1: 6915c76dca0c4e56fad5fff85f2f334ed963dfa8
-SHA256: 80715aab6472e047445efd42a42579cd83876fb288db8433cb52f0c3383db721
-Homepage: https://github.com/termux-user-repository/tur
-Description: Use GNU Compiler Collections as default compiler suit (Version 12)
-
-Package: gcc-default-13
-Version: 15-2
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 32
-Depends: gcc-13
-Conflicts: gcc-default-9, gcc-default-10, gcc-default-11, gcc-default-12, gcc-default-14, gcc-default-15
-Breaks: gcc-default-9, gcc-default-10, gcc-default-11, gcc-default-12, gcc-default-14, gcc-default-15
-Filename: pool/tur/gcc-default-13_15-2_all.deb
-Size: 1400
-MD5sum: e0d6bce158d99e6e2e2b3ab37038673d
-SHA1: 03fe1cc0da03b6a373a11c30aff2c4d03aac2382
-SHA256: a3f0e22eabb826d4449e31e8469287cdec5522a997f9dd2b7269be8236823f63
-Homepage: https://github.com/termux-user-repository/tur
-Description: Use GNU Compiler Collections as default compiler suit (Version 13)
-
-Package: gcc-default-14
-Version: 15-2
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 32
-Depends: gcc-14
-Conflicts: gcc-default-9, gcc-default-10, gcc-default-11, gcc-default-12, gcc-default-13, gcc-default-15
-Breaks: gcc-default-9, gcc-default-10, gcc-default-11, gcc-default-12, gcc-default-13, gcc-default-15
-Filename: pool/tur/gcc-default-14_15-2_all.deb
-Size: 1400
-MD5sum: f4a952f03e2e749dc8d9760a71946f18
-SHA1: f4ee1fa26b71add8bbe6cd740112cfaebdb5e44a
-SHA256: 84b2cb23b897966b70e74a2ca9f20f1db0b1764751d46d99e5852ae10582a091
-Homepage: https://github.com/termux-user-repository/tur
-Description: Use GNU Compiler Collections as default compiler suit (Version 14)
-
-Package: gcc-default-15
-Version: 15-2
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 32
-Depends: gcc-15
-Conflicts: gcc-default-9, gcc-default-10, gcc-default-11, gcc-default-12, gcc-default-13, gcc-default-14
-Breaks: gcc-default-9, gcc-default-10, gcc-default-11, gcc-default-12, gcc-default-13, gcc-default-14
-Filename: pool/tur/gcc-default-15_15-2_all.deb
-Size: 1400
-MD5sum: 7e71f7f8ddec66c1418f6481e4a9b3e6
-SHA1: 4cadb21ca91fb0b449b70decedb7fe802fc9c9ef
-SHA256: 12a7ca9ed2cfcb5a6b02dde2f8db55b3c51fb739506e00df41feec15d2185b05
-Homepage: https://github.com/termux-user-repository/tur
-Description: Use GNU Compiler Collections as default compiler suit (Version 15)
-
-Package: gcc-default-9
-Version: 0.3-3
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 32
-Depends: gcc-9
-Conflicts: gcc-default-10, gcc-default-11, gcc-default-12, gcc-default-13, gcc-default-14
-Breaks: gcc-default-10, gcc-default-11, gcc-default-12, gcc-default-13, gcc-default-14
-Filename: pool/tur/gcc-default-9_0.3-3_all.deb
-Size: 1392
-MD5sum: 7a7dc6d2783e2769328eb2db4a73184c
-SHA1: 33c5a942c49ab502b400a15210eb13667ebc9dfb
-SHA256: eecb9c1b7e47a87df51c1a1fe50d775d01f018c6fec49c4fac3c9b4127fdf4f2
-Homepage: https://github.com/termux-user-repository/tur
-Description: Use GNU Compiler Collections as default compiler suit (Version 9)
-
-Package: gcc-default
-Version: 15-2
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 44
-Depends: gcc-default-15
-Filename: pool/tur/gcc-default_15-2_all.deb
-Size: 1564
-MD5sum: 7bb3b7f733b7caf1035f5e4ab92c88cc
-SHA1: eb302439d8e707bf62ce57b514f377ddb7d2434f
-SHA256: 71044d3ce9a8b8532087e4a5bbc55e74f4258da6b6587cf953fc90f1567b9e28
-Homepage: https://github.com/termux-user-repository/tur
-Description: Use GNU Compiler Collections as default compiler suit
-
-Package: gdrive-downloader
-Version: 1:2.0
-Architecture: all
-Maintainer: @termux
-Installed-Size: 132
-Depends: bash, curl
-Filename: pool/tur/gdrive-downloader_1:2.0_all.deb
-Size: 18576
-MD5sum: 90ffd56b9d79b0edeecbcb1bf3ff989e
-SHA1: 692540396cf25a6f69bee60fe5901b37e143cd64
-SHA256: 8a58a921902179704acd4e9bd7f0248c1bf7fa693770f087f6ff735868bb0161
-Homepage: https://github.com/Akianonymus/gdrive-downloader
-Description: Download a gdrive folder or file easily, shell ftw
-
-Package: glib-cross
-Version: 2.80.5-1
-Architecture: all
-Maintainer: @termux
-Installed-Size: 80064
-Depends: glib (= 2.80.5-1)
-Filename: pool/tur/glib-cross_2.80.5-1_all.deb
-Size: 11838932
-MD5sum: 222a192ec2b469cc823716f5bea480f7
-SHA1: ca5e9f73ac36d57d96894dcd0c4c742ce7fe738c
-SHA256: 416e34dbc0e03e401203d95e44bf247762241fc0e6c82605abd182f3801eefa6
-Homepage: https://developer.gnome.org/glib/
-Description: glib for host (NOT for Termux)
-
-Package: gnat
-Version: 11
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 44
-Depends: gcc-11, gcc-default-11
-Filename: pool/tur/gnat_11_all.deb
-Size: 1692
-MD5sum: 6b62889053dc47f9166419f0bb96b42d
-SHA1: 576300aab26cdfdfe105950932e187d685bad599
-SHA256: e63e46bbf00437037d190387fa6bf53908a8ba7ec73973a472249f510bc61dd5
-Homepage: https://github.com/termux-user-repository/tur
-Description: GNU Ada Compiler
-
-Package: hangover
-Version: 10.0-1
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 64
-Depends: hangover-libwow64fex, hangover-libarm64ecfex, hangover-wine (= 10.0-1)
-Filename: pool/tur/hangover_10.0-1_all.deb
-Size: 9676
-MD5sum: feae9a17d1f0398afb5cb8fb825795db
-SHA1: 7d599c2b2962180776b015ae649d630e26fb7978
-SHA256: 49e05ccfa40d471044f644e1ac5046e8918d3f20528e8accbe698d1cee78b87e
-Homepage: https://github.com/AndreRH/hangover
-Description: Hangover runs simple Win64 and Win32 applications on arm64 Linux
-
-Package: hedgewars-data
-Version: 1.0.3
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 183444
-Filename: pool/tur/hedgewars-data_1.0.3_all.deb
-Size: 153158100
-MD5sum: 7cc3f8d4af9aa558cba91abb52f742fd
-SHA1: 9344d835dd0619b26ab17eff12a134246937a683
-SHA256: bec33b2ca57533aac85e184e32d7c70efebf23811699d2b420faebb5e339e1a8
-Homepage: https://hedgewars.org/
-Description: Data files for Hedgewars
-
-Package: itstool
-Version: 2.0.7-4
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 172
-Depends: libxml2-python
-Filename: pool/tur/itstool_2.0.7-4_all.deb
-Size: 17556
-MD5sum: b7f0c5ce0befa41891d5babe6e0385a4
-SHA1: 2278f23b0150a90b8efcd4a686a99734ba40d230
-SHA256: 34cc4591ddcd04852b97394c6f3c47f0f444784bf0d5dbc1c2b3a6ddc0331f83
-Homepage: https://itstool.org/
-Description: Translate XML with PO files using W3C Internationalization Tag Set rules
-
-Package: katifetch
-Version: 13.1
-Architecture: all
-Maintainer: ximimoments <valentinomartinezferreira456@gmail.com>
-Installed-Size: 488
-Filename: pool/tur/katifetch_13.1_all.deb
-Size: 92692
-MD5sum: ab0f9f1a787659db46c7aa699bcfc166
-SHA1: c0dde379b471d69e79a06ece96803d86d93518ca
-SHA256: 9c36170064ae4e589f8749a66842d13e05a4a7e973fe9ffb92c840c81a8e47b5
-Homepage: https://github.com/ximimoments/katifetch
-Description: A cross-platform system information tool written in Bash
-
-Package: librequake
-Version: 0.09~beta
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 243800
-Depends: quakespasm | vkquake
-Filename: pool/tur/librequake_0.09.beta_all.deb
-Size: 94228644
-MD5sum: 4c9e5b27dfcaac730d6dec66a73c9265
-SHA1: c86e1b22f2e76d671cf3343a420285213907a97f
-SHA256: 766fdedbe8a5f2ec67096467c1f6d93329c94c51c8c7438d2f2d983e579a200f
-Homepage: https://librequake.queer.sh/
-Description: Complete, free content replacement for Quake 1
-
-Package: lure-of-the-temptress
-Version: 1.1
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 2184
-Depends: scummvm
-Filename: pool/tur/lure-of-the-temptress_1.1_all.deb
-Size: 1456008
-MD5sum: 70e821556dfc3296ecd9e9d250eb947f
-SHA1: 6fe21a312c30a8eb16b8a56da8f82e49a0b45f25
-SHA256: 7b45abeaeb32afd66e76a67f8d0fad85934e973731858b27d793fc72304161f9
-Homepage: https://www.scummvm.org/
-Description: Classic 2D point and click fantasy adventure game
-
-Package: marsshooter-data
-Version: 0.7.6-2021.10.17-0
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 74520
-Filename: pool/tur/marsshooter-data_0.7.6-2021.10.17-0_all.deb
-Size: 70280576
-MD5sum: 396b795a66884b8ac695581ae7c92372
-SHA1: eac6f86738e304f611a6108f6f5d1108974da4a5
-SHA256: 904987315e9c9864ad3346a9ed47b6a05b71b468ba66a64982d8e2c06e9fe0a1
-Homepage: https://github.com/thelaui/M.A.R.S.
-Description: Data files for M.A.R.S. - a ridiculous Shooter
-
-Package: megaglest-data
-Version: 3.13.0-1
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 515912
-Filename: pool/tur/megaglest-data_3.13.0-1_all.deb
-Size: 296986580
-MD5sum: 239ca77dd9ae41bd4ac54bf17a2c6bcb
-SHA1: 9ef52319463c542e35c4020b5d6a4fc260afed63
-SHA256: 04da66a1ef3a88cfc92fc41cfc406897b3418848fd6320bff3212da9d5e7a4eb
-Homepage: https://megaglest.org/
-Description: MegaGlest game data files (maps, tilesets, scenarios, sounds, textures)
-
-Package: mesa-zink-dev
-Version: 22.0.5-5
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 148
-Depends: libglvnd-dev
-Breaks: mesa (<< 22.3.3-2), ndk-sysroot (<< 25b-3), mesa-dev
-Replaces: mesa (<< 22.3.3-2), ndk-sysroot (<< 25b-3), mesa-dev
-Provides: mesa-dev
-Filename: pool/tur/mesa-zink-dev_22.0.5-5_all.deb
-Size: 22420
-MD5sum: a90e1e8831e0a72fd7649392014dce69
-SHA1: 19aa814b0c3e87d4cdcf7d7cf3b0513819f0673e
-SHA256: ea4ae8a9a15cb03de1901e3fc525e159a83e94d723eda7922bd4e665eff44601
-Homepage: https://www.mesa3d.org
-Description: Mesa's OpenGL headers
-
-Package: mrrescue
-Version: 1.02e
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 11732
-Depends: love
-Filename: pool/tur/mrrescue_1.02e_all.deb
-Size: 11909448
-MD5sum: 5276988b3fcec777c2b3056828c2587a
-SHA1: 68d3c98d34b9df658131d64609f7a21af02111d4
-SHA256: 1be099091c4b2d39e15f583a0e9c74b778b21b3af96b50e8142755cd12d29965
-Homepage: https://tangramgames.dk/games/mrrescue/
-Description: Arcade 2D firefighting action game
-
-Package: naev-data
-Version: 0.13.5
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 285416
-Filename: pool/tur/naev-data_0.13.5_all.deb
-Size: 196015324
-MD5sum: f98458ee7ce7f7c9bdc637d10f2aa2fd
-SHA1: 7782728b8519f2198c7d579d2659845492ea4191
-SHA256: 5a463af9375a6873cbb15606ec798db681f14877bf25987dc7806ddc3d9caee1
-Homepage: https://naev.org/
-Description: Data files for Naev
-
-Package: nasm-segelf-cross
-Version: 2.16.01-4-1
-Architecture: all
-Maintainer: @stsp
-Installed-Size: 3556
-Depends: nasm-segelf (= 2.16.01-4-1)
-Filename: pool/tur/nasm-segelf-cross_2.16.01-4-1_all.deb
-Size: 798192
-MD5sum: fb3ff95b19403ed9a4270b6e017392c1
-SHA1: 63ec068195d60d8ed32bb67d6665f0c8027c9cc3
-SHA256: 2ff7b6501ac810da2988bd443096ad605ba18ccba9539a62d86bd6ac210ca4d0
-Homepage: https://github.com/stsp/nasm-segelf
-Description: nasm-segelf for host (NOT for Termux)
-
-Package: nerd-fonts
-Version: 3.5.1-2
-Architecture: all
-Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
-Installed-Size: 44
-Depends: ttf-cascadia-code-nerd, ttf-fantasque-sans-mono-nerd, ttf-fira-code-nerd, ttf-hack-nerd, ttf-inconsolata-nerd, ttf-iosevka-nerd, ttf-jetbrains-mono-nerd, ttf-meslo-nerd, ttf-roboto-mono-nerd, ttf-sourcecodepro-nerd, ttf-victor-mono-nerd, ttf-nerd-fonts-symbols
-Filename: pool/tur/nerd-fonts_3.5.1-2_all.deb
-Size: 3436
-MD5sum: 95d9b26be359301878a607a4086e9e3b
-SHA1: de32344b7dcaad9693578700229bf90ce88383f8
-SHA256: 8a7b33f0cbfa97765722c13eb21bee459b1b207f2268e67993883ab6c7724ecd
-Homepage: https://www.nerdfonts.com/
-Description: Meta package that installs all Nerd Fonts patched font packages provided by TUR
-
-Package: neverball-data
-Version: 1.6.0
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 146356
-Filename: pool/tur/neverball-data_1.6.0_all.deb
-Size: 41977668
-MD5sum: 675d0050401bfd887cda3cc8af29c18f
-SHA1: bdf3e24de3e00207840fdf118204718dd0bb4a2b
-SHA256: 2df2331dba77227619e480569ce229e2689dc0c628282f31f05ab928a835ca28
-Homepage: https://neverball.org/
-Description: Data files for Neverball and Neverputt
-
-Package: openarena-data
-Version: 0.8.8.20260412
-Architecture: all
-Maintainer: @termux
-Installed-Size: 400660
-Filename: pool/tur/openarena-data_0.8.8.20260412_all.deb
-Size: 397620068
-MD5sum: abcb36ad5e810d43123b037f8c683ef7
-SHA1: f17da7c843b81021d571a66e02fcf7fa4de8f8e2
-SHA256: d0089ffc4e4fbd3b5041baebc3d801ab734d6a9a7fdafedbe97cdb09db535c74
-Homepage: https://openarena.ws
-Description: Game data files for OpenArena
-
-Package: openclonk-data
-Version: 8.1
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 112080
-Filename: pool/tur/openclonk-data_8.1_all.deb
-Size: 112057896
-MD5sum: c5d391edb49f946e189facb10597c2b7
-SHA1: 257ab16abaa3a547f13eed402e3a29462d61f08b
-SHA256: 4ba7fdd232ca6aefee93fc9c2e745bb84784503bd398b2e34ccea484c7a9eba8
-Homepage: https://www.openclonk.org/
-Description: Data files for OpenClonk game
-
-Package: openjdk-11-source
-Version: 11.0.33
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 57112
-Filename: pool/tur/openjdk-11-source_11.0.33_all.deb
-Size: 52322372
-MD5sum: 2a408dd2d77b3bed2a89ebfad25252fa
-SHA1: c65a8d44bfaa0159c0685018715c93009ad9c86e
-SHA256: d94e3742c0ed20922ba2d1658aed1487544e12096f5e4e5daf0eda5093fc38df
-Homepage: https://openjdk.java.net
-Description: Source files for openjdk-11
-
-Package: openjdk-26-source
-Version: 26.0.2
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 52992
-Filename: pool/tur/openjdk-26-source_26.0.2_all.deb
-Size: 49731824
-MD5sum: eba1b9afa9a28ca0f75e9590d6c803a4
-SHA1: 7b4e0a647be984d1350a8667aa1c30a632e65f8c
-SHA256: 3bcb5e947d95128f0c3002401e67da7e12b69ca8ce98383743d31b0e254a9e6b
-Homepage: https://openjdk.java.net
-Description: Source files for openjdk-26
-
-Package: pingus-data
-Version: 0.8.0-2026.10.29-0
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 38148
-Filename: pool/tur/pingus-data_0.8.0-2026.10.29-0_all.deb
-Size: 14380096
-MD5sum: 691e7c07d2324e3be3d5c056a8437728
-SHA1: 8aa49a32c1772d9eae7fdb6b807fe771986a4a0f
-SHA256: 80d98f94ffb0fab10a878ddccbc54fea666d947837a13dfcb07f51507a303625
-Homepage: https://pingus.seul.org/
-Description: Data files for Pingus
-
-Package: python-ensurepip-wheels
-Version: 3.13.12-3
-Architecture: all
-Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
-Installed-Size: 1780
-Depends: python (= 3.13.12-3)
-Breaks: python (<< 3.11.1-3)
-Replaces: python (<< 3.11.1-3)
-Filename: pool/tur/python-ensurepip-wheels_3.13.12-3_all.deb
-Size: 1704184
-MD5sum: d61b92a6995707b3664fc52620852c3f
-SHA1: cb17a8789681a0465d6c28421fce8e6e82ef3135
-SHA256: 1fce7c17595f8842fcf4bb2df17e78bfa5ecf4d749c33f3427fbcbe01e7eba0e
-Homepage: https://python.org/
-Description: Wheels for Python ensurepip
-
-Package: python-future
-Version: 0.18.2-5
-Architecture: all
-Maintainer: @fervi
-Installed-Size: 2280
-Depends: python
-Filename: pool/tur/python-future_0.18.2-5_all.deb
-Size: 336196
-MD5sum: 1b2a9ff5b3336dea22f8c9da6ad6c58e
-SHA1: 4901e118cc71392a8bd102e77228edb959ad215f
-SHA256: b46b83252633235fb4a0c6921a55f218c572ec548c022914513b89602d9bae9e
-Homepage: https://python-future.org
-Description: Clean single-source support for Python 3 and 2
-
-Package: python-opengl
-Version: 3.1.6-5
-Architecture: all
-Maintainer: @fervi
-Installed-Size: 14960
-Depends: python, mesa
-Filename: pool/tur/python-opengl_3.1.6-5_all.deb
-Size: 668648
-MD5sum: b2e77bd43a5a7e476c77a440faaabcd1
-SHA1: e5a462c32991012c21d5811d5017706a675760e7
-SHA256: 2463a5aca303ad72c02580f083bc3e8e7e51bb05dfd60fce2f2d69e0956df83b
-Homepage: http://pyopengl.sourceforge.net
-Description: A cross-platform open source Python binding to the standard OpenGL API providing 2D and 3D graphic drawing
-
-Package: python-ply
-Version: 3.11-1
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 320
-Depends: python
-Filename: pool/tur/python-ply_3.11-1_all.deb
-Size: 40448
-MD5sum: 3a5669d990cc803fdb6d43d76f0f6a72
-SHA1: ee8dd55ec47d74925d3f57ad1f7354a341ef808c
-SHA256: d7bad0e4ea825288e36ee1989cb4527951091eebdf4f1b3f68c4d781208d3cf3
-Homepage: https://www.dabeaz.com/ply/
-Description: Implementation of lex and yacc in Python
-
-Package: redeclipse-data
-Version: 2.0.0
-Architecture: all
-Maintainer: @termux
-Installed-Size: 1077544
-Filename: pool/tur/redeclipse-data_2.0.0_all.deb
-Size: 907597884
-MD5sum: f0a5f0e0149deaf22e0cff9fde8f0f37
-SHA1: 1671be56321e5b135b7d45aa0dad31d02fda855e
-SHA256: 457a2e2922516c2a1c4e0056617d968ae9563e25361424cb3b8037c6cd240fce
-Homepage: https://www.redeclipse.net/
-Description: Game data files for Red Eclipse
-
-Package: rife-ncnn-vulkan
-Version: 0.1
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 4
-Depends: rife-ncnn-vulkan-is-nihui | rife-ncnn-vulkan-is-tntwise
-Filename: pool/tur/rife-ncnn-vulkan_0.1_all.deb
-Size: 740
-MD5sum: 6fc871d9247ec09f7f24dbee6429e1f0
-SHA1: c0b8f35b63173b26180215fff306433308628a8d
-SHA256: e2682c8a26513d740334cb2234fd981853f2e5f0bd0adf22be4cbe15b85b7cb2
-Homepage: https://github.com/nihui/rife-ncnn-vulkan
-Description: A metapackage that provides rife-ncnn-vulkan
-
-Package: rish-shizuku
-Version: 13.6.0
-Architecture: all
-Maintainer: @termux
-Installed-Size: 116
-Filename: pool/tur/rish-shizuku_13.6.0_all.deb
-Size: 28724
-MD5sum: ef5216110a8c48677ae5aa911c0d20c5
-SHA1: 8701859257dcbea07aee26f10251317069ff9fde
-SHA256: 993b802137c887b9393c44ef9df8fa274972287f5cb2b084175b83769e50a96f
-Homepage: https://shizuku.rikka.app
-Description: Run commands with elevated privileges using Shizuku
-
-Package: ruby-ri-2
-Version: 2.7.6-1
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 40
-Depends: ruby-2 (= 2.7.6-1)
-Filename: pool/tur/ruby-ri-2_2.7.6-1_all.deb
-Size: 1164
-MD5sum: ddb2fc1b17c1f6fec55f79e708dd80ed
-SHA1: 01314199d47d2e9afa019a0765be8ea137719cd4
-SHA256: 1942a6902c257728c21789abc18bd20ebd08babdb25f258b24eac5fd3d44b94f
-Homepage: https://www.ruby-lang.org/
-Description: Ruby documentation index
-
-Package: rust-nightly-docs
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 940516
-Filename: pool/tur/rust-nightly-docs_1.100.0-2026.08.24-nightly-0_all.deb
-Size: 36191196
-MD5sum: 0c8dcb03cc771d16578fd907f7c6fb11
-SHA1: d708579b4e111ed73db77ddd58d23f07b6fc893a
-SHA256: 951b3d4aad55f857c89d9893cd8a0291cd0f9b5cbdb612ef5c577187c0238486
-Homepage: https://www.rust-lang.org/
-Description: Rust documentation (nightly version)
-
-Package: rust-nightly-std-wasm32-unknown-unknown
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 90180
-Filename: pool/tur/rust-nightly-std-wasm32-unknown-unknown_1.100.0-2026.08.24-nightly-0_all.deb
-Size: 21105064
-MD5sum: 86fcf17d3ec679c9a7df245d914dbde6
-SHA1: a06270bf85caa1929c46d137ceceb338b6d93cc4
-SHA256: 364aa88e5ff4244b4eba07a948900c2af0627943f561830864de8d727c7b5a69
-Homepage: https://www.rust-lang.org/
-Description: Rust std for target wasm32-unknown-unknown (nightly version)
-
-Package: rust-nightly-std-wasm32-wasi
-Version: 1.84.0-2024.10.16-nightly-0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 74136
-Filename: pool/tur/rust-nightly-std-wasm32-wasi_1.84.0-2024.10.16-nightly-0_all.deb
-Size: 19054228
-MD5sum: cdf59ed10797e23340f979b7c2db253d
-SHA1: 8889a68deecbae0f0747b61af464746172ec4a05
-SHA256: 9853bd1c2c1fe48d5ff4345ca09e903c8a94ee40abaa308580146fb29ca22811
-Homepage: https://www.rust-lang.org
-Description: Rust std for target wasm32-wasi (nightly version)
-
-Package: rust-nightly-std-wasm32-wasip1
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 94708
-Filename: pool/tur/rust-nightly-std-wasm32-wasip1_1.100.0-2026.08.24-nightly-0_all.deb
-Size: 22265968
-MD5sum: 7b0916893b8af70e3fb45856e47b2008
-SHA1: 6943635112e0faee23917371b34b88ab78ed0b36
-SHA256: 3eea476c9c253f38da79a84d9ec4563cbed2fdfd951d941419dd57f59e0d3c8d
-Homepage: https://www.rust-lang.org/
-Description: Rust std for target wasm32-wasip1 (nightly version)
-
-Package: rust-nightly-std-wasm32-wasip2
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 97376
-Filename: pool/tur/rust-nightly-std-wasm32-wasip2_1.100.0-2026.08.24-nightly-0_all.deb
-Size: 22823300
-MD5sum: 97de2f1638e24d90556fde449a2617ef
-SHA1: 17f148a5d924a115578f091ebab774b754cb3b29
-SHA256: 638e6c15d5c2c735f0ff6e4d58f2ca27b54e0df9f91ab1ae83ca9a2a1078f9b4
-Homepage: https://www.rust-lang.org/
-Description: Rust std for target wasm32-wasip2 (nightly version)
-
-Package: rust-nightly-std-wasm32-wasip3
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 97824
-Filename: pool/tur/rust-nightly-std-wasm32-wasip3_1.100.0-2026.08.24-nightly-0_all.deb
-Size: 22910032
-MD5sum: d947c49e5f5f1a297c51db9696633dac
-SHA1: 9921d1699cf0e845c11fa62d977ea3c00cb3412c
-SHA256: 47bbb9847d2517bc4d6b852b785a11aee5c755dfa3d7dfe45dcb52012f736cdd
-Homepage: https://www.rust-lang.org/
-Description: Rust std for target wasm32-wasip3 (nightly version)
-
-Package: rust-nightly-std-wasm32v1-none
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 57348
-Filename: pool/tur/rust-nightly-std-wasm32v1-none_1.100.0-2026.08.24-nightly-0_all.deb
-Size: 12409320
-MD5sum: 84b8de1453b2d63923f13c75779ffbef
-SHA1: 735c92b4bedf77cd427385f03711c384c2dd0da2
-SHA256: 9f68953a03e4f422306304d274efb3936d031533ea8530cccac3fcad91aea962
-Homepage: https://www.rust-lang.org/
-Description: Rust std for target wasm32v1-none (nightly version)
-
-Package: rust-nightly-wasm32-unknown-unknown
-Version: 1.67.1-2023.02.27-nightly-0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 85472
-Depends: rustc-nightly (= 1.67.1-2023.02.27-nightly-0)
-Filename: pool/tur/rust-nightly-wasm32-unknown-unknown_1.67.1-2023.02.27-nightly-0_all.deb
-Size: 17715148
-MD5sum: 849705041666e7c36023ff02a220cbcd
-SHA1: fb3970540089924621e5ff22df246d732e47d27e
-SHA256: bb304fb5858e1fe217e0887b2055ad5cf7f6ae1a8747a135b6be70ef01f79498
-Homepage: https://www.rust-lang.org
-Description: rust std for wasm32-unknown-unknown target
-
-Package: rust-src-nightly
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 84288
-Filename: pool/tur/rust-src-nightly_1.100.0-2026.08.24-nightly-0_all.deb
-Size: 6247988
-MD5sum: 882a4099312f230e3d2f2816c37fa650
-SHA1: fa216c4cb0f8b5e01f9d720f7b3de2e1fd49bd17
-SHA256: b858d1ca1e9354ab238221688117f1f4a9d22522d6eebefdcd18e98a3338db1f
-Homepage: https://www.rust-lang.org/
-Description: Rust source code files (nightly version)
-
-Package: rustc-src-nightly
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 43728
-Filename: pool/tur/rustc-src-nightly_1.100.0-2026.08.24-nightly-0_all.deb
-Size: 5649492
-MD5sum: 17821a9218802c979a06f540190b38d0
-SHA1: 8c52d431ddcab5706197574c91bc685b4c456c56
-SHA256: 9f159afb516b80822221adfdf36c19ba6a2fdf8f73e5c5dfcb77dce695e11b5e
-Homepage: https://www.rust-lang.org/
-Description: Rust compiler source code files (nightly version)
-
-Package: scorched3d-data
-Version: 44
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 88996
-Depends: ttf-dejavu
-Filename: pool/tur/scorched3d-data_44_all.deb
-Size: 31890976
-MD5sum: d19e3bb8277a6a86b36c7e3d8707fedf
-SHA1: fec1daa486719a6342162f7a988ee8b3c1eac83d
-SHA256: 0b0cafaa5961cbed8673f33784a8fe5976aa675b19e2b021577edf3f3555b846
-Homepage: http://www.scorched3d.co.uk/
-Description: Data files for Scorched3D
-
-Package: seahorse-adventures
-Version: 1.4
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 4872
-Depends: python, python-pygame, fonts-aenigma, ttf-dejavu
-Filename: pool/tur/seahorse-adventures_1.4_all.deb
-Size: 1523188
-MD5sum: 15d3dc81de250f6fe23dfc9da848b8e5
-SHA1: 13d4e2b6bc1ba8ad47d50a219d1a8a8aa20669a7
-SHA256: bbe26b74e6e5e012a8a198ee3ddeb2672af7ea4c1010c599899a181d14bb46d6
-Homepage: https://github.com/dulsi/seahorse-adventures
-Description: 2D platform game in which Barbie the seahorse floats on bubbles to the moon
-
-Package: searchandrescue-data
-Version: 1.7.0
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 70992
-Filename: pool/tur/searchandrescue-data_1.7.0_all.deb
-Size: 46486792
-MD5sum: b57ece9f06d92587528382323b54c729
-SHA1: bc02f413b7ff6ada0479226fa85b690e97366948
-SHA256: ec43349ce896767b70afdd5c08d4db11f9d0ca11a1e5b845076f65c96e48953f
-Homepage: https://sourceforge.net/projects/searchandrescue/
-Description: Data files for Search and Rescue
-
-Package: shark
-Version: 2.5.1.0-beta-0
-Architecture: all
-Maintainer: @E343IO
-Installed-Size: 18912
-Depends: curl, php, unzip, p7zip, ncurses-utils, proot, resolv-conf, sox, ffmpeg, dialog
-Filename: pool/tur/shark_2.5.1.0-beta-0_all.deb
-Size: 19242544
-MD5sum: 6e10ca9ea21ac2dc69a32883eb558d2b
-SHA1: 37bde0ca97602c15134412f5927c1429f7d8ac84
-SHA256: 9b17e7f12dada4b83b8623c0cdd8658faa2abe7a639e4c500c9f9fc7dc185e52
-Homepage: https://github.com/Bhaviktutorials/shark
-Description: 🦈Future Of Phishing With less delay!!🦈
-
-Package: smallerc-cross
-Version: 1.0.2-4
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 2260
-Depends: smallerc (= 1.0.2-4)
-Filename: pool/tur/smallerc-cross_1.0.2-4_all.deb
-Size: 279516
-MD5sum: 81fd8c0cc477114e10f32740c4f8e042
-SHA1: 040421a91f656dbc3e41c468b91915652f662315
-SHA256: 1c1ec06a4d06bf2c900569da0d8fd22896c8ad3ee4b5bf4f7dead3ebffb9a06b
-Homepage: https://github.com/alexfru/SmallerC
-Description: SmallerC for host (NOT for Termux)
-
-Package: sqawk
-Version: 0.24.0
-Architecture: all
-Maintainer: @flosnvjx, @termux-user-repository
-Installed-Size: 360
-Depends: tcl, tcllib, libsqlite-tcl
-Filename: pool/tur/sqawk_0.24.0_all.deb
-Size: 101516
-MD5sum: a13fb05da876338b123b44742453148d
-SHA1: 206fb9fefee330bb940bfe5a76b3288e4ead05c3
-SHA256: 6fe9c12eb1461ecfa74ad97383b9f377225c6ced53bfc5d508e4e59265ddd71d
-Homepage: https://github.com/dbohdan/sqawk
-Description: Manipulate csv/tsv/json data using SQL in an AWK-like fashion (sqlite-tcl as backend with db dump)
-
-Package: supertuxkart-data-others
-Version: 1.5-2
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 214608
-Filename: pool/tur/supertuxkart-data-others_1.5-2_all.deb
-Size: 163062768
-MD5sum: e950b185aa618980e08fedc41f7e8102
-SHA1: da647eeb1635a5c769d959f2aa48bd61a402bf24
-SHA256: 70eabfe51f938a0fd8e320a5366d537f7f6935862a16c6f98faade78d09b0d87
-Homepage: https://supertuxkart.net
-Description: Data files for supertuxkart (except textures and tracks)
-
-Package: supertuxkart-data-textures
-Version: 1.5-2
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 291708
-Filename: pool/tur/supertuxkart-data-textures_1.5-2_all.deb
-Size: 294865900
-MD5sum: 635c13400b084b00d9f4cd2f16689087
-SHA1: 1c6bed864fa7b496bedc9590b1b2ca6873cb77f5
-SHA256: 17ec21e0bc6146dd9c1b0a1539b2c3adb3444dbce727e750a2196754d61c9c0e
-Homepage: https://supertuxkart.net
-Description: Data files for supertuxkart (textures part)
-
-Package: supertuxkart-data-tracks
-Version: 1.5-2
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 287444
-Filename: pool/tur/supertuxkart-data-tracks_1.5-2_all.deb
-Size: 232187832
-MD5sum: 0d05e63e358d351cf9cedf9609738993
-SHA1: f765e704dacc476b46fb9e371fa01de5fc5b4759
-SHA256: c8afcca468d2d6b893337e603202ee665b9e56381a4936f21f99bbc5469461c6
-Homepage: https://supertuxkart.net
-Description: Data files for supertuxkart (tracks part)
-
-Package: supertuxkart-data
-Version: 1.5-2
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 36
-Depends: supertuxkart-data-others, supertuxkart-data-textures, supertuxkart-data-tracks
-Filename: pool/tur/supertuxkart-data_1.5-2_all.deb
-Size: 860
-MD5sum: fa86764fca7ab43da3d48b1919070404
-SHA1: e804423783921a7a2e010b9a813e13028d79ce69
-SHA256: ebba4a1ad1c51d55e825fdda793f181f91bccffd54b285a1a64dba535aad9155
-Homepage: https://supertuxkart.net
-Description: Data files for supertuxkart (metapackage)
-
-Package: termux-install
-Version: 1.1.1-3
-Architecture: all
-Maintainer: @KrutosVIP
-Installed-Size: 112
-Depends: python, wget, proot
-Filename: pool/tur/termux-install_1.1.1-3_all.deb
-Size: 5852
-MD5sum: 1f7fe51631cec75c930fb781acb6d384
-SHA1: c377a7bb8931c6d60da05ebc5831f896a001b6cd
-SHA256: af2c01fbd7cdb168d954c2ebcf54d34dd6c2f342c930fac621f86fee31efa4b2
-Homepage: https://github.com/KrutosVIP/TermuxInstall
-Description: Install Termux to chroot from Termux
-
-Package: timgm6mb-soundfont
-Version: 1.3
-Architecture: all
-Maintainer: @IntinteDAO
-Installed-Size: 5880
-Filename: pool/tur/timgm6mb-soundfont_1.3_all.deb
-Size: 5414680
-MD5sum: b9eb0b9039840ff7f4789c4ae2831194
-SHA1: 30d73d54c32f8adbdbfe92253bf17073506f57c6
-SHA256: 2b9aa9da6c9ba4b72e6fa2dfda24db244b16cb44a88c0f1c15629f4828f984a3
-Homepage: https://packages.debian.org/sid/timgm6mb-soundfont
-Description: TimGM6mb General MIDI SoundFont from MuseScore
-
-Package: tizenbrew-installer
-Version: 1.1.3
-Architecture: all
-Maintainer: @zeldrisho
-Installed-Size: 14932
-Depends: nodejs (>= 20) | nodejs-lts (>= 20)
-Filename: pool/tur/tizenbrew-installer_1.1.3_all.deb
-Size: 1927372
-MD5sum: f022d373d10d3836ab74e5954897c5ce
-SHA1: 0b8c7e45dea483aadae00925d24690c34613eb92
-SHA256: aa23f9594934d3b6972e9a4a5e29e69c1ac6e6d765f941ddacc09dae9f1b8b12
-Homepage: https://github.com/reisxd/TizenBrewInstaller
-Description: Browser-based installer for TizenBrew and other Tizen TV apps
-
-Package: trigger-rally-data
-Version: 0.6.6.1-11
-Architecture: all
-Maintainer: @fervi
-Installed-Size: 121096
-Filename: pool/tur/trigger-rally-data_0.6.6.1-11_all.deb
-Size: 118515528
-MD5sum: e0275033d831a71cccdb3c3a9f81f648
-SHA1: 7c51386a37a86e7b988777dd7bddea92898944b4
-SHA256: 4a4a0daad5d444da07023e9cc793f99c422584c21b602144024c82e24232f958
-Homepage: https://trigger-rally.sourceforge.io
-Description: Data files for Trigger Rally
 
 Package: ttf-cascadia-code-nerd
 Version: 3.5.1-2
@@ -9335,6 +8883,61 @@ SHA256: 9c59aff817455b1b736e6824e4970db1453a33115d317e36c921a48c47c92986
 Homepage: https://www.nerdfonts.com/
 Description: Victor Mono patched with Nerd Fonts icons/glyphs (Font Awesome, Devicons, Octicons, Powerline, etc)
 
+Package: turbo-text-editor-static
+Version: 0.0.1-git-3db219eb-0
+Architecture: x86_64
+Maintainer: @termux-user-repository
+Installed-Size: 2992
+Depends: turbo-text-editor (= 0.0.1-git-3db219eb-0)
+Filename: pool/tur/turbo-text-editor-static_0.0.1-git-3db219eb-0_x86_64.deb
+Size: 552556
+MD5sum: 7b0276b1fcda65cc9529d33d28c821e6
+SHA1: d2af70f830c35d585f4987fb017dd9dad90d43a9
+SHA256: c905a92de4bb5bfc4997b3ae7b5ad6315e08071448857f9d4ea5c9a110c5cd7a
+Homepage: https://github.com/magiblot/turbo
+Description: Static libraries for turbo-text-editor
+
+Package: turbo-text-editor
+Version: 0.0.1-git-3db219eb-0
+Architecture: x86_64
+Maintainer: @termux-user-repository
+Installed-Size: 2624
+Depends: libandroid-support, libc++, ncurses
+Filename: pool/tur/turbo-text-editor_0.0.1-git-3db219eb-0_x86_64.deb
+Size: 707028
+MD5sum: 8b31990a48ea4e3dbfb2cc7cb52ae949
+SHA1: f314893d57e823edbcaf39d89bfe1991c69b44f4
+SHA256: 220ae4c2052b2933124655c2838d045053bd1da73447fe36e0804a4b9bd8453e
+Homepage: https://github.com/magiblot/turbo
+Description: An experimental text editor based on Scintilla and Turbo Vision
+
+Package: turbowarp
+Version: 1.17.1
+Architecture: x86_64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 69708
+Depends: electron43, libx11, xdg-utils
+Filename: pool/tur/turbowarp_1.17.1_x86_64.deb
+Size: 52530372
+MD5sum: 33b1f3b960b43150090c70c7fb886f53
+SHA1: 496ee4bc5c4ff0d906c41fcd86740eacc5865cb6
+SHA256: 2df53905e4b1df4eeb4fdad887d2ac88d2df404c7fc86a3bab9c845d7f95352a
+Homepage: https://desktop.turbowarp.org
+Description: Scratch mod with a compiler, dark mode and a bunch of addons
+
+Package: typioca
+Version: 3.1.0
+Architecture: x86_64
+Maintainer: @termux-user-repository
+Installed-Size: 10628
+Filename: pool/tur/typioca_3.1.0_x86_64.deb
+Size: 3085852
+MD5sum: 9e30a5ee2b564ca18fb8f275fd22da41
+SHA1: d6d2576a14196efb21109337b90657f10a772102
+SHA256: 5dc3728936815ca092eed885bfbcd2763425cf94adc2c2037076f2fb974f4e81
+Homepage: https://github.com/bloznelis/typioca
+Description: Cozy typing speed tester
+
 Package: ufoai-data
 Version: 2.5
 Architecture: all
@@ -9347,6 +8950,123 @@ SHA1: 7e3dc593f917b84e8fc1382ea7bbb6d52dbbceae
 SHA256: dfee2097c0ace4033c07af1c0e32106859b11ae8407254659531cd4d3730bca9
 Homepage: https://ufoai.org/
 Description: Data files for UFO: Alien Invasion
+
+Package: ufoai
+Version: 2.5
+Architecture: x86_64
+Maintainer: @IntinteDAO
+Installed-Size: 2604
+Depends: libc++, libcurl, libglvnd, libjpeg-turbo, libogg, libpng, libtheora, libvorbis, sdl2, sdl2-mixer, sdl2-ttf, ufoai-data, xvidcore, zlib
+Filename: pool/tur/ufoai_2.5_x86_64.deb
+Size: 826540
+MD5sum: 10e39ef9530792846947437e606be872
+SHA1: c970d2f360b14754b26d8a26f73d7c4e585bc509
+SHA256: a3e5a66cc0abe4e01abbd5729b27ac93bcd626d13d531f2d7e60022768b77e62
+Homepage: https://ufoai.org/
+Description: Squad-based tactical strategy game
+
+Package: upbrr
+Version: 0.4.2
+Architecture: x86_64
+Maintainer: @termux-user-repository
+Installed-Size: 54108
+Depends: ffmpeg
+Filename: pool/tur/upbrr_0.4.2_x86_64.deb
+Size: 14129152
+MD5sum: 9f6c698e7cac294c7de2a106421ae3fd
+SHA1: 44c7d884329eea2b1b58f5ad25432aa6f5ace666
+SHA256: 01273cd22f09d8ef454e8576a469ecfc4bdd3475d23b629cbe4eca05b41c3208
+Homepage: https://upbrr.com
+Description: Guided upload preparation app for private-tracker workflows
+
+Package: vectorcraft
+Version: 0.26.0
+Architecture: x86_64
+Maintainer: @termux-user-repository
+Installed-Size: 369168
+Depends: libx11, libxcb, libxcursor, libxi, libxrandr, libxkbcommon, vulkan-loader-android, hicolor-icon-theme
+Filename: pool/tur/vectorcraft_0.26.0_x86_64.deb
+Size: 96611332
+MD5sum: 1909bb8056c7645798a4995e235e1db3
+SHA1: b4217d1f855e7efc6102963a0b62315b0205efc8
+SHA256: d25e6877493e615f9f9b02c42d420e458da6f41d71c434f345c2cc38a669f8cf
+Homepage: https://github.com/storytold/vectorcraft
+Description: An open-source, clean-room reimplementation of Adobe Illustrator in pure Rust
+
+Package: vhs
+Version: 0.11.0
+Architecture: x86_64
+Maintainer: @termux-user-repository
+Installed-Size: 25004
+Depends: ttyd, ffmpeg
+Suggests: chromium
+Filename: pool/tur/vhs_0.11.0_x86_64.deb
+Size: 7491340
+MD5sum: 2e82b11e6ee77faf039c8c137211a356
+SHA1: 749fc90e6e9ad476bfa3089afa46c4af08fb777b
+SHA256: 85f552f6cb37e66b17f11c65ef7268288ba65be4a3d35ee78aeeb6903a417dd3
+Homepage: https://github.com/charmbracelet/vhs
+Description: Your CLI home video recorder
+
+Package: virglrenderer-android
+Version: 0.10.4
+Architecture: x86_64
+Maintainer: @licy183
+Installed-Size: 6156
+Depends: angle-android
+Filename: pool/tur/virglrenderer-android_0.10.4_x86_64.deb
+Size: 903564
+MD5sum: 76ac4d1d334423600662dff3492405d1
+SHA1: 306e3ae65f766e64d879129dce5aec1a4b728e5b
+SHA256: edbd39bac0fa2f1b7ef46245d3e6bc5c9da454da362f062fd45e5425abd59dbf
+Homepage: https://virgil3d.github.io/
+Description: A virtual 3D GPU for use inside qemu virtual machines over OpenGLES libraries on Android
+
+Package: virglrenderer-mesa-zink
+Version: 20220627
+Architecture: x86_64
+Maintainer: @termux-user-repository
+Installed-Size: 572
+Depends: libdrm, libepoxy, libglvnd, libx11, mesa-zink
+Conflicts: virglrenderer
+Replaces: virglrenderer
+Provides: virglrenderer
+Filename: pool/tur/virglrenderer-mesa-zink_20220627_x86_64.deb
+Size: 177788
+MD5sum: fa075fbfd44bc987ac3fc36cf20d0df3
+SHA1: aaf4b35ee7f3fa66fea34794d9e49bec8780c5a8
+SHA256: 67fc241ced5fe2c99fd7985f2aa9627913879726bffe5a03f6e3040f010c1163
+Homepage: https://virgil3d.github.io/
+Description: A virtual 3D GPU for use inside qemu virtual machines
+
+Package: vkquake
+Version: 1.38.0
+Architecture: x86_64
+Maintainer: @IntinteDAO
+Installed-Size: 2464
+Depends: libandroid-execinfo, libflac, libmpg123, libogg, libopus, libvorbis, opusfile, sdl3, vulkan-loader
+Recommends: librequake
+Filename: pool/tur/vkquake_1.38.0_x86_64.deb
+Size: 909924
+MD5sum: 27e645dab0b1eb0a68aee551584f7f57
+SHA1: 4e3e67427ca31bca2ffd8473ac338ada4c99bf73
+SHA256: 4be215501de5f697ddea791774028d9ed4037c04d41c82b4ed806d642a934597
+Homepage: https://github.com/Novum/vkQuake
+Description: Vulkan Quake port based on QuakeSpasm
+
+Package: vomit
+Version: 0.4.0-1
+Architecture: x86_64
+Maintainer: @flosnvjx
+Installed-Size: 4964
+Depends: openssl
+Filename: pool/tur/vomit_0.4.0-1_x86_64.deb
+Size: 1474000
+MD5sum: af4b3bf98dfb4037c0b6195fabcda941
+SHA1: 9892347e501ab0502b3352fa225581900fd38ca7
+SHA256: 4e70dcce5acdd4480234a4eda2d9a9a606f531a10315b0ec98312def4fb30900
+Homepage: https://git.sr.ht/~bitfehler/vomit
+Description: Utility to manage your local emails in Maildir++ format with IMAP synchronization support
 
 Package: vulkan-headers
 Version: 1.3.285
@@ -9361,6 +9081,49 @@ SHA256: 71398cf4ffbca64cfab2b9e97b0606ff350ae05d9bd078b8bf00969f1765e212
 Homepage: https://github.com/KhronosGroup/Vulkan-Headers
 Description: Vulkan Header files and API registry
 
+Package: vulkan-loader-generic
+Version: 1.3.279
+Architecture: x86_64
+Maintainer: @termux
+Installed-Size: 560
+Conflicts: vulkan-loader-android
+Provides: vulkan-loader-android
+Filename: pool/tur/vulkan-loader-generic_1.3.279_x86_64.deb
+Size: 119748
+MD5sum: ca1823935ee967ec89b5786cb79c1eba
+SHA1: b558c2fd9ad016155d6ec2012aefd8d8dee9451a
+SHA256: 915915e575ab2fd2560087f220698bcda52c79927b2602edcd1277413c7a6848
+Homepage: https://github.com/KhronosGroup/Vulkan-Loader
+Description: Vulkan Loader
+
+Package: warmux
+Version: 11.04.1
+Architecture: x86_64
+Maintainer: @IntinteDAO
+Installed-Size: 117984
+Depends: libcurl, libpng, libxml2, sdl, sdl-gfx, sdl-image, sdl-mixer, sdl-net, sdl-ttf
+Filename: pool/tur/warmux_11.04.1_x86_64.deb
+Size: 102446096
+MD5sum: 09d3b0f727da8e0702191661452dfccd
+SHA1: 77aa81d4dbaab81685f6e1cebdd380709ad756db
+SHA256: 31bf6f0f3c34d045bde43d527d476c684919aae6eb36d117caff5e135e624510
+Homepage: http://www.warmux.org
+Description: Worms-like game
+
+Package: wcslib-static
+Version: 8.2.2
+Architecture: x86_64
+Maintainer: @termux-user-repository
+Installed-Size: 1888
+Depends: wcslib (= 8.2.2)
+Filename: pool/tur/wcslib-static_8.2.2_x86_64.deb
+Size: 215704
+MD5sum: 051b6c6766db411d0c2fff604d2186fb
+SHA1: 829f3339cb25458478c005444c171925e0233939
+SHA256: 829ea84c02d7d8a8b6df08e55b88e1110cc67963d1fd3a0e43b6e6ec5a5fc129
+Homepage: https://www.atnf.csiro.au/people/Mark.Calabretta/WCS/
+Description: Static libraries for wcslib
+
 Package: wesnoth-data
 Version: 1.18.8-1
 Architecture: all
@@ -9373,6 +9136,20 @@ SHA1: cef35e3576ad0b1e7eda88a3521354a2a87ad59e
 SHA256: 047206f59f065c346983712097c073c9c9eb22a3342f258175cfc53d07e4fa06
 Homepage: https://www.wesnoth.org/
 Description: Data files for Battle for Wesnoth
+
+Package: wesnoth
+Version: 1.18.8-1
+Architecture: x86_64
+Maintainer: @IntinteDAO
+Installed-Size: 24368
+Depends: boost, dbus, fontconfig, libc++, libcairo, libcurl, libicu, libvorbis, openssl, pango, readline, sdl2, sdl2-image, sdl2-mixer, wesnoth-data
+Filename: pool/tur/wesnoth_1.18.8-1_x86_64.deb
+Size: 5696104
+MD5sum: 0459689a1009433732a05726e6c50dfb
+SHA1: 897535ac6ca6e0f44eb9992ed566b2258cd362af
+SHA256: 07714a9e61c3c116d77c3943f06d23f21cc78c15c67ba9f1e134d366ca2028b4
+Homepage: https://www.wesnoth.org/
+Description: Turn-based tactical strategy game with a high fantasy theme
 
 Package: widelands-data
 Version: 1.3.1
@@ -9387,6 +9164,131 @@ SHA256: 0f5d7ef3c8946903404cad9e05323aea015ae7ace86a1edd4b2413695f004dcc
 Homepage: https://www.widelands.org/
 Description: Platform-independent data for widelands
 
+Package: widelands
+Version: 1.3.1
+Architecture: x86_64
+Maintainer: @IntinteDAO
+Installed-Size: 15944
+Depends: glew, libandroid-execinfo, libandroid-glob, libc++, libicu, libminizip, libpng, opengl, sdl2, sdl2-image, sdl2-mixer, sdl2-ttf, widelands-data, zlib
+Filename: pool/tur/widelands_1.3.1_x86_64.deb
+Size: 4037044
+MD5sum: 95d12fba180750fb5050e397edd0382d
+SHA1: ae002b3402bd2bb6426d18f88ccef72861a6d2b5
+SHA256: 7594fc0e31f6e8f6374c3fd1be4c75138b0c78d68cc3e906ab55d38a43b93fba
+Homepage: https://www.widelands.org/
+Description: A free, open source real-time strategy game with singleplayer campaigns and a multiplayer mode
+
+Package: wiggle
+Version: 1.3
+Architecture: x86_64
+Maintainer: @flosnvjx
+Installed-Size: 164
+Depends: ncurses
+Filename: pool/tur/wiggle_1.3_x86_64.deb
+Size: 54296
+MD5sum: 19ce5bb6fe631f8c1d21c5524bfdf461
+SHA1: 5f4424b6a15fa13f63a13046473d583902f0d51a
+SHA256: 35d01a1222080ad0b25e280830fc63857e300fab9a5fc33ff28990645a84866e
+Homepage: https://github.com/neilbrown/wiggle
+Description: A program for applying patches that patch cannot apply because of conflicting changes
+
+Package: wine-devel
+Version: 12.0~rc3
+Architecture: x86_64
+Maintainer: @termux-user-repository
+Installed-Size: 1284100
+Depends: fontconfig, freetype, krb5, libandroid-spawn, libc++, libgmp, libgnutls, libxcb, libxcomposite, libxcursor, libxfixes, libxrender, opengl, pulseaudio, sdl2 | sdl2-compat, vulkan-loader, xorg-xrandr
+Filename: pool/tur/wine-devel_12.0.rc3_x86_64.deb
+Size: 204767180
+MD5sum: 03417170acc28e9ea1c2cba83a285532
+SHA1: f4d25ec5c4716967863a4599b9fa6bda7ca053d8
+SHA256: fa9142954678729bcadccd9f08e32dddf53d46d089e97e73a1d7b6fad2de8eaa
+Homepage: https://www.winehq.org/
+Description: A compatibility layer for running Windows programs
+
+Package: wine-stable
+Version: 11.0-2
+Architecture: x86_64
+Maintainer: @termux
+Installed-Size: 3119212
+Depends: fontconfig, freetype, krb5, libandroid-spawn, libc++, libgmp, libgnutls, libxcb, libxcomposite, libxcursor, libxfixes, libxrender, opengl, pulseaudio, sdl2 | sdl2-compat, vulkan-loader, xorg-xrandr
+Filename: pool/tur/wine-stable_11.0-2_x86_64.deb
+Size: 148020876
+MD5sum: d3c8ad8bddfdeb6a74b052e5507b2298
+SHA1: 6ee117b86cfe204a9a35c9cc99cec035966f1da7
+SHA256: d83daf1dcb8437d9fb8a8f724cd6947b8fb8e0d5b47496254681bd106b6ca4bf
+Homepage: https://www.winehq.org/
+Description: A compatibility layer for running Windows programs
+
+Package: wine-staging
+Version: 12.0~rc3
+Architecture: x86_64
+Maintainer: @termux-user-repository
+Installed-Size: 1294508
+Depends: fontconfig, freetype, krb5, libandroid-spawn, libc++, libgmp, libgnutls, libxcb, libxcomposite, libxcursor, libxfixes, libxrender, opengl, pulseaudio, sdl2 | sdl2-compat, vulkan-loader, xorg-xrandr
+Filename: pool/tur/wine-staging_12.0.rc3_x86_64.deb
+Size: 207054576
+MD5sum: 1eebfe3c938a5ca4ae5977ed3a1d328b
+SHA1: 6e12a97a528421a345a4d3008bde0ecbbe546716
+SHA256: ff04139f06009a9acc1509dafeddc9226a16d303104bab569ea80f7ce9957e93
+Homepage: https://www.winehq.org/
+Description: A compatibility layer for running Windows programs
+
+Package: winetricks
+Version: 20260125
+Architecture: x86_64
+Maintainer: @termux-user-repository
+Installed-Size: 968
+Filename: pool/tur/winetricks_20260125_x86_64.deb
+Size: 155304
+MD5sum: 8bed12b0bacb1c04ca7ed6b6f1624ca7
+SHA1: 8965c0e94a6104fcf3645101c162ebffbf4a7c8d
+SHA256: 75be451823fa778b036f50bea4323f3644b15729c4dbb6dfbbdd0b748d92642f
+Homepage: https://github.com/Winetricks/winetricks
+Description: Work around problems and install applications under Wine
+
+Package: wordcraft
+Version: 0.21.0
+Architecture: x86_64
+Maintainer: @termux
+Installed-Size: 200288
+Depends: libx11, libxcb, libxcursor, libxi, libxrandr, libxkbcommon, vulkan-loader-android, hicolor-icon-theme
+Filename: pool/tur/wordcraft_0.21.0_x86_64.deb
+Size: 47174820
+MD5sum: b4a048a165e246d7cb195de4f12d4ff7
+SHA1: c223697dbd4d084b694925e33972054bcae4c641
+SHA256: 4ae90cd941b361fdf7ada6c65b76147a6244c38c8fd866ae1f25ac9816c0d2c1
+Homepage: https://getartcraft.com/apps/wordcraft
+Description: An open-source, clean-room word processor in pure Rust
+
+Package: xfdashboard-static
+Version: 1.0.0
+Architecture: x86_64
+Maintainer: @fervi
+Installed-Size: 2492
+Depends: xfdashboard (= 1.0.0)
+Filename: pool/tur/xfdashboard-static_1.0.0_x86_64.deb
+Size: 357388
+MD5sum: 51b059ff558c46d359866971fbd6bbc0
+SHA1: 9df9d53b93a832d2f49365a2bc82ac4e5ad9cae4
+SHA256: 0881c31bde51a9fd0a1f12f59c1ff95ffecfe2aacfc041f8c276da04777a550d
+Homepage: https://gitlab.xfce.org/apps/xfdashboard
+Description: Static libraries for xfdashboard
+
+Package: xfdashboard
+Version: 1.0.0
+Architecture: x86_64
+Maintainer: @fervi
+Installed-Size: 4652
+Depends: clutter, garcon, libwnck
+Filename: pool/tur/xfdashboard_1.0.0_x86_64.deb
+Size: 2501536
+MD5sum: f356c53729fc4cd8c90da938bffd3abe
+SHA1: 8eb83d06c5b73fa966ffc4d63df67397439c3cff
+SHA256: 7b06f856ab68141e9a180a2f16e116d6ca160d67984a97624826dec06075aa54
+Homepage: https://gitlab.xfce.org/apps/xfdashboard
+Description: Maybe a Gnome shell like dashboard for Xfce
+
 Package: xonotic-data
 Version: 0.8.6
 Architecture: all
@@ -9399,6 +9301,119 @@ SHA1: f9959f79f1ed1849596128522d90077075d3dedd
 SHA256: a19de00d12a61e76bdb367caf91bf7e85227fa1208c7888a1440d95ba0655d78
 Homepage: https://xonotic.org/
 Description: Data files for Xonotic
+
+Package: xonotic
+Version: 0.8.6
+Architecture: x86_64
+Maintainer: @IntinteDAO
+Installed-Size: 7920
+Depends: freetype, libcurl, libgmp, libjpeg-turbo, libogg, libpng, libtheora, libvorbis, libx11, opengl, sdl2 | sdl2-compat, xonotic-data, zlib
+Filename: pool/tur/xonotic_0.8.6_x86_64.deb
+Size: 1902240
+MD5sum: 6657297a1c8b9243c1faaa7cd917e6cf
+SHA1: 086b3d7f86973796cc9c7cb93b88aea10dc3c5c7
+SHA256: 3ab099a7ffe517ac4e24d83733e8d614f5097e585cd44d1ddf0c9d6dd25e5a86
+Homepage: https://xonotic.org/
+Description: A free, fast-paced first-person shooter
+
+Package: xpenguins
+Version: 3.2.1
+Architecture: x86_64
+Maintainer: @fervi
+Installed-Size: 1652
+Depends: libxpm, gtk3, libandroid-glob
+Filename: pool/tur/xpenguins_3.2.1_x86_64.deb
+Size: 189876
+MD5sum: 0e9966ed1d41f9ec790b22df57c47331
+SHA1: 459e713d2424d88f9e8722cab4a72ac9a93deeb5
+SHA256: fa50169d18eaf721a008bb379abab1956a8a2c9f81c9d53c43b483c78b9a802a
+Homepage: https://www.ratrabbit.nl/ratrabbit/software/xpenguins/index.html
+Description: Xpenguins is a vintage application for Unix systems, showing penguins running, flying, falling etc. on the desktop, using windows as run paths.
+
+Package: xro
+Version: 3.0.1
+Architecture: x86_64
+Maintainer: ULTRAXAS <contact@ultraxas.com>
+Installed-Size: 27728
+Depends: bun, opentui
+Filename: pool/tur/xro_3.0.1_x86_64.deb
+Size: 4453292
+MD5sum: 948c3a0f4ad9dfe2e92ad1b29957db29
+SHA1: a6490a38c890bec305261244bcbe70f743dc6acc
+SHA256: d49db6e02020e9a0df45483f1ecb2a3d57aa13e5e337cb3aab1d386463d9967c
+Homepage: https://github.com/ULTRAXAS/xro
+Description: Xro 8.6 autonomous AI coding agent CLI by ULTRAXAS
+
+Package: xsv-rs
+Version: 0.13.0
+Architecture: x86_64
+Maintainer: @flosnvjx
+Installed-Size: 2356
+Filename: pool/tur/xsv-rs_0.13.0_x86_64.deb
+Size: 649420
+MD5sum: 14542b25ab900b9a1fcbf5f0e04e9b4f
+SHA1: 6b187ba95b5ff3dc9f7a33895e101a900ebbc714
+SHA256: b17a0ae64de0bb930b999ef4e7e92d09dc4ccc0bd65cca201d559a919ab174ab
+Homepage: https://github.com/BurntSushi/xsv
+Description: CSV/TSV manipulation utility in Rust
+
+Package: xsv-ucw
+Version: 1.0.1+2
+Architecture: x86_64
+Maintainer: @flosnvjx
+Installed-Size: 76
+Depends: pcre
+Conflicts: xsv-rs
+Filename: pool/tur/xsv-ucw_1.0.1+2_x86_64.deb
+Size: 12416
+MD5sum: 6975ac1fff3dfcffb47d5974dcb1f68a
+SHA1: 1db8ad3b3d3483c59809056729706b0819c6d042
+SHA256: 55ccb5675630f59b5ea6c9d024747f57b39cf1937c7806d519c5f404bd3895de
+Homepage: http://www.ucw.cz/gitweb/?p=xsv.git;a=summary
+Description: Utility to convert between formats, and rearrange fields on CSV/TSV/xSV input
+
+Package: youtube-tui
+Version: 0.9.4-1
+Architecture: x86_64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 14040
+Depends: libsixel, mpv | mpv-x, openssl
+Recommends: yt-dlp
+Filename: pool/tur/youtube-tui_0.9.4-1_x86_64.deb
+Size: 3897024
+MD5sum: 56bf40761f88190aea8cf7bc97647008
+SHA1: 916d1fdf6cd3f64c06cd6030eef1f5261e1cafb7
+SHA256: 8d9b444a9a7bf217e467b01102eb3a7c2a9074756dbbd889972e741027f8aaed
+Homepage: https://tui.siri.ws/youtube
+Description: An aesthetically pleasing YouTube TUI written in Rust
+
+Package: zaz
+Version: 1.0.0
+Architecture: x86_64
+Maintainer: @fervi
+Installed-Size: 22616
+Depends: sdl, libtheora, sdl-image, libftgl2
+Filename: pool/tur/zaz_1.0.0_x86_64.deb
+Size: 20303084
+MD5sum: e2d2b759f4ada4f1b2b0f7f36b6d8926
+SHA1: fe3fc12e9a870c56fc15577cf8eac90fc4ee1b27
+SHA256: 2acc319c06a9ac61777e473841902468d6d03c47564f628e388a00a026d5bdc7
+Homepage: https://zaz.sourceforge.net
+Description: Zaz is a game where the player has to get rid of incoming balls by arranging them in triplets.
+
+Package: zerotier-one
+Version: 1.16.2-1
+Architecture: x86_64
+Maintainer: @termux-user-repository
+Installed-Size: 18532
+Depends: miniupnpc, natpmpc, openssl
+Filename: pool/tur/zerotier-one_1.16.2-1_x86_64.deb
+Size: 5467504
+MD5sum: f6889fa40059de32ccce7ecd4dd007d7
+SHA1: c2645dc6923fef77c427158c41c0d478ea7e05aa
+SHA256: 96a66aa08718998c88e6f18d74fa4c6f98b7b8c0682cade1e95cffde9d5dbba7
+Homepage: https://www.zerotier.com
+Description: Creates virtual Ethernet networks of almost unlimited size.
 
 Package: zphisher
 Version: 2.3.2
