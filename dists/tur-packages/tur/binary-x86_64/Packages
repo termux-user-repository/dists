@@ -894,6 +894,21 @@ SHA256: f4cad06d75b60927cc84ce658ddfe1e10be4f977fa52bababa278b312d3c7996
 Homepage: https://djoffe.com/gnukem
 Description: Dave Gnukem is an open source retro-style 2D scrolling platform shooter, inspired by and similar to Duke Nukem 1 (a famous original 1991 game that launched the Duke Nukem series)
 
+Package: dbdelve
+Version: 0.8.2
+Architecture: x86_64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 171904
+Depends: fontconfig, libc++, libwayland, libx11, libxcb, libxkbcommon, vulkan-loader-generic
+Recommends: gnome-keyring, openssh, vulkan-icd, xdg-utils
+Filename: pool/tur/dbdelve_0.8.2_x86_64.deb
+Size: 38132872
+MD5sum: 241c22c2e2adb0ab17d511667007b6de
+SHA1: 099042e74a10811e226d3ce47cbeb523b02c5acd
+SHA256: 449d7e81268a73365d07c78685837751f5a5bceb5ba9204faf97f033e2b0ea2d
+Homepage: https://github.com/ShayanAbbas1/dbdelve
+Description: A fast, native, multi-engine database client
+
 Package: dbgate
 Version: 7.4.0
 Architecture: x86_64
@@ -6579,6 +6594,21 @@ SHA1: 0b93dfaca8ac1258d2f54b24988f0e7bf84707d4
 SHA256: 902519167a5bc214e66fee107d140e2a0e385a8543cb7f33bdb908f4f7a746c9
 Homepage: https://github.com/TNTwise/rife-ncnn-vulkan
 Description: TNTwise's fork of rife-ncnn-vulkan: RIFE, Real-Time Intermediate Flow Estimation for Video Frame Interpolation implemented with ncnn library
+
+Package: rscode
+Version: 1.151.0.5
+Architecture: x86_64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 331868
+Depends: bun, curl, fontconfig, gdk-pixbuf, glib, gtk3, krb5, libc++, libcairo, libsoup3, libsqlite, libwayland, libx11, libxcb, libxkbcommon, openssl, pango, procps, ripgrep, vulkan-loader-generic, webkit2gtk-4.1, zlib
+Recommends: git, vulkan-icd
+Filename: pool/tur/rscode_1.151.0.5_x86_64.deb
+Size: 67069916
+MD5sum: 76fedcf1581b4368e08416dd3e7068f3
+SHA1: b6ce1cb943b247720ad4f65038b8407dde0d63ad
+SHA256: 4f8be4799af0b2ca0709e97c89fa5c60dc03947d35e9383f5a99afd77167e20e
+Homepage: https://github.com/rokartur/rscode
+Description: VS Code rebuilt as a native app in Rust
 
 Package: rsudo
 Version: 0.1.0
