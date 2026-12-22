@@ -97,9 +97,20 @@ upload_deb_to_dists_repo() {
         return 1
     fi
 	sleep 1
-    if ! gh release upload -R "github.com/$dists_owner/$package_name" "$release_version" "$deb_name" --clobber; then
-        echo "$deb_name issues while uploading to $dists_owner/$package_name:$release_version"
-    fi
+    local attempt max_attempts=3 delay=2
+    for attempt in $(seq 1 "$max_attempts"); do
+        if gh release upload -R "github.com/$dists_owner/$package_name" "$release_version" "$deb_name" --clobber; then
+            return 0
+        fi
+        if [[ "$attempt" -lt "$max_attempts" ]]; then
+            echo "$deb_name upload failed (attempt $attempt/$max_attempts), retrying in ${delay}s..." >&2
+            sleep "$delay"
+            delay=$((delay * 2))
+        fi
+    done
+
+    echo "$deb_name failed to upload to $dists_owner/$package_name:$release_version after $max_attempts attempts" >&2
+    return 1
 }
 
 ## fetch remote pool for debfile name

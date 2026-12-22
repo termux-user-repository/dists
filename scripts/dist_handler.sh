@@ -66,7 +66,8 @@ add_package_metadata() {
     shopt -u nullglob
     for tar_file in "${tar_files[@]}"; do
         echo "processing $tar_file"
-        tar -xf $tar_file
+        rm -rf debs
+        tar -xf "$tar_file"
         
         local repo_component
         for repo_component in "${components_array[@]}"; do
@@ -78,59 +79,118 @@ add_package_metadata() {
             fi
 
             shopt -s nullglob
-            local deb_file deb_file_after_sed
-            for deb_file in $(cat "debs/built_${repo_component}_packages.txt" | sed -E 's/(..*)/debs\/\1_\*.deb debs\/\1-static_\*.deb/g'); do
-                deb_file=$(basename $deb_file)
+            local deb_path deb_file deb_file_after_sed
+            for deb_path in $(cat "debs/built_${repo_component}_packages.txt" | sed -E 's/(..*)/debs\/\1_\*.deb debs\/\1-static_\*.deb/g'); do
+                [[ -f "$deb_path" ]] || continue
+                deb_file=$(basename "$deb_path")
                 deb_file_after_sed="$(echo "$deb_file" | sed 's/[^\a-zA-Z0-9._+-]/./g')"
                 echo "scanning $deb_file"
-                dpkg-scanpackages "debs/$deb_file" >| "$POOL_DIR/$repo_component/$deb_file"
+                dpkg-scanpackages "$deb_path" >| "$POOL_DIR/$repo_component/$deb_file"
                 ## update Filename: indices to relative path
                 sed -i "/Filename:/c\Filename: pool/$repo_component/$deb_file_after_sed" "$POOL_DIR/$repo_component/$deb_file"
-                mv -f "debs/$deb_file" "$PROCESSED_DEB"
+                mv -f "$deb_path" "$PROCESSED_DEB"
             done
             shopt -u nullglob
         done
     done
 }
 remove_old_version() {
-	echo "Removing Old version debfiles....."
-	for comp in "${components_array[@]}";do
-		cd $POOL_DIR/$comp 
-		for package_name in `ls | cut -d'_' -f1 | uniq`; do
-			_versions="$(find . -name "${package_name}_*_*.deb" | sed -E 's|^.*/([^_]*)_([^_]*)_([^\.]*)\.deb$|\2|g')"
-			latest_version="$(echo "$_versions" | tail -n1)"
-			for _version in $_versions; do
-				if dpkg --compare-versions "$_version" gt "$latest_version"; then
-					latest_version="$_version"
-				fi
-			done
-			echo "Latest $package_name $latest_version"
-			find . -name "${package_name}_*" -not -iname "${package_name}_${latest_version}_*" -exec rm {} \;
-		done
-	done
+    echo "Removing Old version debfiles....."
+    local comp deb base pkg rest ver arch key
+    local -A latest_ver latest_file all_ver
+    local -a files
+    for comp in "${components_array[@]}"; do
+        cd "$POOL_DIR/$comp"
+        latest_ver=()
+        latest_file=()
+        all_ver=()
+        shopt -s nullglob
+        files=(./*.deb)
+        shopt -u nullglob
 
+        # Pass 1: keep latest version per (package_name, arch) so a single
+        # architecture arriving first does not wipe older builds of other arches.
+        for deb in "${files[@]}"; do
+            base="${deb#./}"
+            if [[ "$base" != *_*_*.deb ]]; then
+                echo "skip unrecognized pool file: $comp/$base" >&2
+                continue
+            fi
+            pkg="${base%%_*}"
+            rest="${base#*_}"
+            ver="${rest%%_*}"
+            arch="${rest#*_}"
+            arch="${arch%.deb}"
+            if [[ -z "$pkg" || -z "$ver" || -z "$arch" ]]; then
+                echo "skip unrecognized pool file: $comp/$base" >&2
+                continue
+            fi
+
+            key="${pkg}"$'\x1f'"${arch}"
+            if [[ -z "${latest_ver[$key]:-}" ]]; then
+                latest_ver["$key"]="$ver"
+                latest_file["$key"]="$base"
+            elif [[ "$ver" != "${latest_ver[$key]}" ]]; then
+                if dpkg --compare-versions "$ver" gt "${latest_ver[$key]}"; then
+                    echo "Removing old $comp/${latest_file[$key]} (superseded by $ver)"
+                    rm -f -- "${latest_file[$key]}"
+                    latest_ver["$key"]="$ver"
+                    latest_file["$key"]="$base"
+                else
+                    echo "Removing old $comp/$base (superseded by ${latest_ver[$key]})"
+                    rm -f -- "$base"
+                fi
+            fi
+        done
+
+        # Pass 2: if a package switched to arch=all with a newer version,
+        # remove older arch-specific stubs superseded by it.
+        for key in "${!latest_ver[@]}"; do
+            pkg="${key%%$'\x1f'*}"
+            arch="${key#*$'\x1f'}"
+            if [[ "$arch" == "all" ]]; then
+                all_ver["$pkg"]="${latest_ver[$key]}"
+            fi
+        done
+        for key in "${!latest_ver[@]}"; do
+            pkg="${key%%$'\x1f'*}"
+            arch="${key#*$'\x1f'}"
+            if [[ "$arch" != "all" && -n "${all_ver[$pkg]:-}" ]]; then
+                if dpkg --compare-versions "${latest_ver[$key]}" lt "${all_ver[$pkg]}"; then
+                    echo "Removing old $comp/${latest_file[$key]} (superseded by all ${all_ver[$pkg]})"
+                    rm -f -- "${latest_file[$key]}"
+                fi
+            fi
+        done
+    done
 }
 
 create_packages() {
     echo "creating package file. "
-    for comp in "${components_array[@]}";do
+    local comp arch packages_file f
+    local -a deb_files sorted_files
+    for comp in "${components_array[@]}"; do
         echo "creating packages for $comp components"
-        cd $POOL_DIR/$comp
-        for arch in "${arch_array[@]}";do
-            echo $arch
-            echo $(pwd)
-            count_deb_metadata_file=$(find . -name "*[$arch|all].deb" 2> /dev/null | wc -l)
-            echo "$count_deb_metadata_file"
-            if [[ $count_deb_metadata_file == 0 ]];then
-                echo "continue"
-                continue
+        cd "$POOL_DIR/$comp"
+        for arch in "${arch_array[@]}"; do
+            packages_file="$Dists_DIR/$Suite/$comp/binary-${arch}/Packages"
+            shopt -s nullglob
+            deb_files=(./*_"${arch}".deb ./*_all.deb)
+            shopt -u nullglob
+            echo "$comp $arch: ${#deb_files[@]} package(s)"
+            if [[ ${#deb_files[@]} -eq 0 ]]; then
+                : >| "$packages_file"
+            else
+                sorted_files=()
+                while IFS= read -r -d '' f; do
+                    sorted_files+=("$f")
+                done < <(printf '%s\0' "${deb_files[@]}" | LC_ALL=C sort -z)
+                cat -- "${sorted_files[@]}" >| "$packages_file"
             fi
-            echo "$(pwd) $comp"
-            cat ./*{$arch,all}.deb 2>/dev/null >| $Dists_DIR/$Suite/$comp/binary-${arch}/Packages || true
 
             # -n: deterministic output (no embedded timestamp), so unchanged
             # indexes stay byte-identical between runs.
-            gzip -9nk $Dists_DIR/$Suite/$comp/binary-${arch}/Packages
+            gzip -9nkf "$packages_file"
             echo "packages file created for $comp $arch"
         done
     done
