@@ -229,9 +229,11 @@ remove_archive_from_temp_gh() {
 drop_date_only_changes() {
     pushd $(dirname $BASE_DIR)
     local status_output release_file
+    local -a track_paths=(pool dists)
+    [[ -d libraries ]] && track_paths+=(libraries)
     # Everything except plain modifications of the signature trio counts as
-    # a real change (pool edits, Packages index edits, added/removed files).
-    status_output=$(git status --porcelain -- pool dists \
+    # a real change (pool edits, libraries edits, Packages index edits, added/removed files).
+    status_output=$(git status --porcelain -- "${track_paths[@]}" \
         | grep -Ev '^ M dists/[^/]+/(Release|InRelease|Release\.gpg)$' \
         || true)
     if [[ -n "$status_output" ]]; then
@@ -292,8 +294,10 @@ commit() {
     drop_date_only_changes
     pushd $(dirname $BASE_DIR)
     echo "pushing changes"
-    if [[ -n "$(git status --porcelain -- pool dists)" ]]; then
-        git add -- pool dists
+    local -a track_paths=(pool dists)
+    [[ -d libraries ]] && track_paths+=(libraries)
+    if [[ -n "$(git status --porcelain -- "${track_paths[@]}")" ]]; then
+        git add -- "${track_paths[@]}"
         local commit_message="Update dists files"
         if [[ -n "${updated_packages:-}" ]]; then
             commit_message="Updated: ${updated_packages% }"
