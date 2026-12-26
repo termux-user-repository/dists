@@ -5,6 +5,11 @@ Reads pool/<component>/<pkg>_<ver>_<arch>.deb metadata stubs, downloads each mat
 .deb into a temporary directory (deleted immediately after extraction), and generates
 missing (or forced) libraries/<component>/<stem>.json files.
 
+By default, downloads directly from GitHub Releases in the same priority order as
+cf-worker.js (tur-dists/<pkg> -> termux-user-repository/dists/<pkg> -> legacy 0.1 tag)
+to avoid triggering GitHub rate limits on the Cloudflare Worker edge IP. Pass --base-url
+to download from a custom mirror or proxy instead.
+
 Examples:
   # Backfill everything except all-arch data packages and tur-multilib:
   TMPDIR=/var/tmp ./scripts/backfill_libraries.py \\
@@ -13,8 +18,8 @@ Examples:
   # Backfill specific packages across all arches:
   ./scripts/backfill_libraries.py --packages libtbb openblas
 
-  # Backfill packages up to 50 MB on aarch64 and rebuild dists/tur-packages/libraries-*.json:
-  ./scripts/backfill_libraries.py --arch aarch64 --max-size-mb 50 --rebuild-index
+  # Use a custom mirror instead of direct GitHub Releases:
+  ./scripts/backfill_libraries.py --base-url https://mirror.example.com/tur --skip-all
 """
 
 from __future__ import annotations
@@ -22,6 +27,8 @@ from __future__ import annotations
 import argparse
 import http.client
 import json
+import posixpath
+import re
 import sys
 import tempfile
 import time
@@ -32,8 +39,8 @@ from pathlib import Path
 
 from extract_libraries import cmd_build_index, extract_deb_libraries
 
-BASE_URL = "https://tur.kcubeterm.com"
 USER_AGENT = "TUR-Libraries-Backfill/1.0 (+https://github.com/termux-user-repository/dists)"
+DEB_NAME_SANITIZE_RE = re.compile(r"[^a-zA-Z0-9._+-]+")
 
 
 def parse_pool_stub(stub_path: Path) -> dict[str, str]:
@@ -43,6 +50,25 @@ def parse_pool_stub(stub_path: Path) -> dict[str, str]:
             k, v = line.split(": ", 1)
             fields[k.strip()] = v.strip()
     return fields
+
+
+def candidate_urls(filename_rel: str, base_url: str | None) -> list[str]:
+    if base_url:
+        return [f"{base_url.rstrip('/')}/{filename_rel.lstrip('/')}"]
+
+    deb_name = DEB_NAME_SANITIZE_RE.sub(".", posixpath.basename(filename_rel))
+    parts = deb_name.split("_")
+    urls: list[str] = []
+    if len(parts) >= 2 and parts[0] and parts[1]:
+        pkg, ver = parts[0], parts[1]
+        urls.append(f"https://github.com/tur-dists/{pkg}/releases/download/{ver}/{deb_name}")
+        urls.append(
+            f"https://github.com/termux-user-repository/dists/releases/download/{pkg}/{deb_name}"
+        )
+    urls.append(
+        f"https://github.com/termux-user-repository/dists/releases/download/0.1/{deb_name}"
+    )
+    return urls
 
 
 def is_retryable_error(exc: BaseException) -> bool:
@@ -60,13 +86,7 @@ def is_retryable_error(exc: BaseException) -> bool:
     )
 
 
-def download_file(
-    url: str,
-    dest: Path,
-    expected_size: int = 0,
-    retries: int = 3,
-    timeout: int = 120,
-) -> int:
+def download_single_url(url: str, dest: Path, retries: int = 3, timeout: int = 120) -> int:
     attempts = max(1, retries)
     last_exc: BaseException | None = None
     for attempt in range(1, attempts + 1):
@@ -74,14 +94,18 @@ def download_file(
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
             written = 0
             with urllib.request.urlopen(req, timeout=timeout) as resp, open(dest, "wb") as out:
+                cl_header = resp.headers.get("Content-Length")
+                content_length = int(cl_header) if cl_header and cl_header.isdigit() else 0
                 while True:
                     chunk = resp.read(1024 * 1024)
                     if not chunk:
                         break
                     out.write(chunk)
                     written += len(chunk)
-            if expected_size > 0 and written != expected_size:
-                raise OSError(f"truncated download: got {written} bytes, expected {expected_size}")
+            if content_length > 0 and written != content_length:
+                raise OSError(
+                    f"truncated download: got {written} bytes, Content-Length={content_length}"
+                )
             return written
         except BaseException as exc:
             last_exc = exc
@@ -91,6 +115,29 @@ def download_file(
                 raise
             delay = min(30, 2 ** attempt)
             time.sleep(delay)
+    assert last_exc is not None
+    raise last_exc
+
+
+def download_from_candidates(
+    urls: list[str],
+    dest: Path,
+    retries: int = 3,
+    timeout: int = 120,
+    delay: float = 0.0,
+) -> tuple[int, str]:
+    last_exc: BaseException | None = None
+    for idx, url in enumerate(urls):
+        if delay > 0 and idx > 0:
+            time.sleep(delay)
+        try:
+            written = download_single_url(url, dest, retries=retries, timeout=timeout)
+            return written, url
+        except urllib.error.HTTPError as exc:
+            last_exc = exc
+            if exc.code == 404:
+                continue
+            raise
     assert last_exc is not None
     raise last_exc
 
@@ -109,20 +156,23 @@ def process_one(
     out_path: Path,
     filename_rel: str,
     expected_size: int,
-    base_url: str,
+    base_url: str | None,
     retries: int,
     timeout: int,
+    delay: float,
 ) -> tuple[str, bool, int, str]:
-    url = f"{base_url.rstrip('/')}/{filename_rel.lstrip('/')}"
+    if delay > 0:
+        time.sleep(delay)
+    urls = candidate_urls(filename_rel, base_url)
     with tempfile.TemporaryDirectory(prefix="tur-backfill-") as tmpdir:
         deb_file = Path(tmpdir) / stub_path.name
         try:
-            downloaded = download_file(
-                url,
+            downloaded, _ = download_from_candidates(
+                urls,
                 deb_file,
-                expected_size=expected_size,
                 retries=retries,
                 timeout=timeout,
+                delay=delay,
             )
             data = extract_deb_libraries(deb_file, comp)
         except Exception as exc:
@@ -130,12 +180,10 @@ def process_one(
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(data, indent=2, sort_keys=False) + "\n", encoding="utf-8")
-    return (
-        f"{comp}/{stub_path.name}",
-        True,
-        downloaded,
-        f"provides={len(data['provides'])}, libraries={len(data['libraries'])}",
-    )
+    detail = f"provides={len(data['provides'])}, libraries={len(data['libraries'])}"
+    if expected_size > 0 and downloaded != expected_size:
+        detail += f" [WARN: remote size {downloaded} != pool Size {expected_size}]"
+    return f"{comp}/{stub_path.name}", True, downloaded, detail
 
 
 def main() -> int:
@@ -159,9 +207,19 @@ def main() -> int:
     parser.add_argument("--skip-all", action="store_true", help="Skip Architecture: all packages")
     parser.add_argument("--force", action="store_true", help="Overwrite existing libraries/*.json")
     parser.add_argument("--jobs", type=int, default=4, help="Parallel download/extract workers (default: 4)")
-    parser.add_argument("--retries", type=int, default=3, help="Download attempts per .deb (default: 3)")
+    parser.add_argument("--retries", type=int, default=3, help="Download attempts per URL (default: 3)")
     parser.add_argument("--timeout", type=int, default=120, help="Per-read socket timeout in seconds (default: 120)")
-    parser.add_argument("--base-url", default=BASE_URL, help=f"Repository base URL (default: {BASE_URL})")
+    parser.add_argument(
+        "--delay",
+        type=float,
+        default=0.0,
+        help="Optional per-request delay in seconds to throttle downloads (default: 0)",
+    )
+    parser.add_argument(
+        "--base-url",
+        default=None,
+        help="Custom repository mirror/proxy base URL (default: direct GitHub Releases)",
+    )
     parser.add_argument("--rebuild-index", action="store_true", help="Also regenerate dists/tur-packages/libraries-*.json")
     args = parser.parse_args()
 
@@ -214,8 +272,9 @@ def main() -> int:
 
     total = len(tasks)
     total_size = sum(t[4] for t in tasks)
+    mode_desc = f"mirror {args.base_url}" if args.base_url else "direct GitHub Releases"
     print(
-        f"Queued {total} package(s) ({format_size(total_size)}) to backfill (skipped {skipped}).",
+        f"Queued {total} package(s) ({format_size(total_size)}) via {mode_desc} (skipped {skipped}).",
         flush=True,
     )
 
@@ -238,6 +297,7 @@ def main() -> int:
                 args.base_url,
                 args.retries,
                 args.timeout,
+                args.delay,
             )
             for comp, stub, out, fn, size in tasks
         ]
