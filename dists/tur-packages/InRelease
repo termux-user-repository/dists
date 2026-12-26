@@ -5,7 +5,7 @@ Origin: Termux-user-repository tur-packages
 Label: Termux-user-repository tur-packages
 Suite: tur-packages
 Codename: tur-packages
-Date: Sat, 26 Dec 2026 05:03:32 +0000
+Date: Sat, 26 Dec 2026 05:04:00 +0000
 Architectures: aarch64 arm i686 x86_64
 Components: tur tur-on-device tur-hacking tur-continuous tur-multilib tur-nightly tur-redroid 
 Description: Created with love for Termux community
@@ -64,8 +64,8 @@ MD5:
  6552268d8a3f272e475670d958162194 106135 tur/binary-arm/Packages.gz
  3644c4b4418a70403f137ad6aba01414 307967 tur/binary-i686/Packages
  a88c9a2a1cabc57714d57427824b9961 100899 tur/binary-i686/Packages.gz
- f0005713b41404d90f37e268d95342a6 339601 tur/binary-x86_64/Packages
- 97e0a52ee9ab2f0cfdbced841909deeb 112214 tur/binary-x86_64/Packages.gz
+ ace8503d7f37cc94bbc0d7f6ae2538ec 339601 tur/binary-x86_64/Packages
+ 9ced9f76d75cd399faa400402daa6943 112211 tur/binary-x86_64/Packages.gz
 SHA1:
  d63b0e8f1b76c7e9f7a82c0506661e881b41ed89 459 tur-continuous/binary-aarch64/Packages
  6882ddc7db3eed17db59cc239681ac8aa67d596d 328 tur-continuous/binary-aarch64/Packages.gz
@@ -121,8 +121,8 @@ SHA1:
  0b5a586097b1bd678668faca5ff76658df4c7f4d 106135 tur/binary-arm/Packages.gz
  38a8a0f8c6d3b1f2a829da639b0d921c879fc158 307967 tur/binary-i686/Packages
  cb3e9871f8ccc40529e2c83cd878141849a663b1 100899 tur/binary-i686/Packages.gz
- 52033289d1af1eb689f1389ab6a88f0050b5354b 339601 tur/binary-x86_64/Packages
- cded03e1e23b5f4af5a07391994bd9f0eb5b05f9 112214 tur/binary-x86_64/Packages.gz
+ db5e28d3ea820fcd100c4900081b8cab77f003c5 339601 tur/binary-x86_64/Packages
+ 3f06d16bb1976c96ec3a82c4e19b63574801bf90 112211 tur/binary-x86_64/Packages.gz
 SHA256:
  bbac736b5f8ab8ce69477e8d2e2ca48d9164ee324a629dd738be2723bc4833ad 459 tur-continuous/binary-aarch64/Packages
  ba8f72d60cf0154ca0a5afb21a1be74e26a4ac7e63ba9dd921eb5ea7d51d7d03 328 tur-continuous/binary-aarch64/Packages.gz
@@ -178,8 +178,8 @@ SHA256:
  48e1834ee59737996d498f59b4a23f7a5d9ca0d3c094f35652efb802b864a30b 106135 tur/binary-arm/Packages.gz
  91908535963cd2d019f90c8a77942e56381de5de931589377631439a8b62c09c 307967 tur/binary-i686/Packages
  cecc3ea1381cf08f2b68b4aa698ee8330b79e3587d8782c249a05d212478604a 100899 tur/binary-i686/Packages.gz
- 6c43849e4a61222476a3368f902ae60eacf05161411d46fd160acb55ca1ab0e5 339601 tur/binary-x86_64/Packages
- 5ea2fe7100547045d6ca101f0cec69be351fec5440adfbe4f3d753b31ef9fbfb 112214 tur/binary-x86_64/Packages.gz
+ 4077c07b3b28cd3a8553018372a78e2694b7588c0ed9c393e347474518814b6c 339601 tur/binary-x86_64/Packages
+ 12877c674d7cd453ab09cc4e130b546b7616d0780b16814835ec90dd1af83271 112211 tur/binary-x86_64/Packages.gz
 SHA512:
  db4ce3ff9cb1f2fc1b5e7e6f605af3dd1c1546b020d878d954fe55899b7864751b7c91f9d149832f1fc4b626eb7ed9af8ecd7d459fafe164c7c0b5e72b2bbea3 459 tur-continuous/binary-aarch64/Packages
  16626abecf972f015c3269f94941bbd90d5c7e033b8169c92e07e4f2ec2a2d7711288ab1e05458179355da7805b340a1cc85bf8d43e9a71f25c07c4977961a57 328 tur-continuous/binary-aarch64/Packages.gz
@@ -235,19 +235,19 @@ SHA512:
  a1a40b2ed4310e4869f813e9d919cb39160fc5ba2396230c51483f6234d35f9af645f65f274e5a8d0fc49157609f4020dcdba6561a37e7549a0006d00f242038 106135 tur/binary-arm/Packages.gz
  a99df56771fb225664aa232a924aac0b68efd7b4658051490f0d3087e26dfa5784a31eb7e124bc676e1d54aed49e85d1effd99a2cb112d36bfe895e43b81f249 307967 tur/binary-i686/Packages
  29abae45ae0dfc984dbfb1dfb6e18a9c203056c2494eb87ee358bccf2ba930e1222fd97716332b1acbb4992984ee93224406ce1c7cae8ec79d7a19ab7e8408ce 100899 tur/binary-i686/Packages.gz
- c5d0e5b59e549f9edec7d10460b7ac72d94b5d98f90425813378b56d40392feeb659bbd5c9af13838b23a432ab1f228e0cc18d88756459e07435bd0221461719 339601 tur/binary-x86_64/Packages
- 0615962716f372cb1b34d36f0848e29238d787ce6db03c77371250b3ddd94982558b4375de14c286a8bc07ec650af5f693e84426edf55731ac1e2f9b65367d50 112214 tur/binary-x86_64/Packages.gz
+ 0381f84f4cbc126fae8014e878fadafe0fb9b1f27f002b76714f48e905f78ae28e6fc26115a326b9d8dda169cc13a6fbf3db15c81c443e50f4a298552e69568f 339601 tur/binary-x86_64/Packages
+ 7866bad3e294ecc06b20bba5444f680bad0f634844cfa05c34cd681f41b49b131052fe418d3181b7cef765ff53e8db16bb5e79532c3753695b1f74bb05d91be8 112211 tur/binary-x86_64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEQ+7DopNDQzFXF/9valxVDCYGZ9EFAmsvSqYACgkQalxVDCYG
-Z9GT8Av/cdKY410Ov5KiQfDDxiSgrcrPmtuFl9hFC+ZebJUWutIQnSFv7xlidpS0
-uA6Mp3OVyEuiebPU4pckflJjEVmJDJiGn6gfgXutEgu4nXu/BYqn8/yFqINmowR1
-7SWLpPfy0bCclaOk4wUWbCrJT9Nq2jRjeqQMRhT4DjCV813ojrwGNu+cLwFp7nND
-KC7N7nYcbCLzxO8nJ+N+x1zmGh2sIfERWOntb/G2tvoYCjypb68o62CWxRSLzfGc
-n2ht4/sLFRxxNmrJm94HR6iFqT5J6GYGFedW8/0FuJf85R4eqdp6XsKGau6NGaEM
-MKx/W/cgTF506W3CK4+51aWs663LPBoF/xGpDVDT3s83Bf/Rsydtk2vMmViW6HUN
-i8BZfIXUnQ2FrwB6b10AQ+UMz9qIVlYLszTQoSXL/pB5VjBK7LlGMiuE3Ue+QGe0
-x+n/cM8WdYTU11rJfqJt73PYpXr1VvyJhwVrl2q+xZn9W3Z5PbXrgsBHyTBEGpFv
-6Zo+Vv91
-=HpUq
+iQGzBAEBCgAdFiEEQ+7DopNDQzFXF/9valxVDCYGZ9EFAmsvSsIACgkQalxVDCYG
+Z9EEXgv/Qi13pD154/GbfjX3apcUxQ1GHGMZDsmMZEqEZ8m8DxeLw4wIadK2HPxO
+63UzUe91/JkBA7en7A4TTgFifC6fdeHeAsHvIW4P8kXSktPN0oxngrTSEgmV0nzd
+1/B01u07ndw5Su2Mvt+I9gnIlVoyxTjxKVcokq5f1xukdaRjgMe4GbzBk2wXY5Nc
+2ZAhxVKxeda/T0uyIrsBdtfC6a93yqC657c+UsNEsLb+sT9wCjI+0JCYzWHi8Za3
+iOXBbvYK9T89UOb89pNoQ+SH/DjtMhmMkbwcgHk4zAjd/up6UMO62zq3zehnnzSi
+/8BasA6+5CezpTUHiypxuFfCLZAQdD4iHcP5900k8zizgh+WNHfqXOsK6dnSzXoQ
+w5T1gh/cAKufcCa6TnwaZ5H1hj0NHJSL4/9U8XsIETbDqCCnqnaREyFvM53IE4Yp
+dinTyrYmz2VtkJsv4WB1dL+aePWgtgFQ+0NZYLPHNXx10n1+SxU5/6NGXsVU0vRv
+HbA29NvZ
+=SshN
 -----END PGP SIGNATURE-----
