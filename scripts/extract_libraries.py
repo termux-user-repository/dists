@@ -58,6 +58,23 @@ ANDROID_SYSTEM_LIBS: frozenset[str] = frozenset(
     }
 )
 
+# Linux glibc / musl runtime libraries and dynamic loaders. An ELF whose DT_NEEDED
+# references any of these is a non-Android Linux binary/shared library (e.g. bundled
+# desktop Linux prebuilts in Electron/Node/.NET apps or host python*-cross modules).
+NON_ANDROID_RUNTIME_LIBS: frozenset[str] = frozenset(
+    {
+        "libc.so.6",
+        "libm.so.6",
+        "libdl.so.2",
+        "libpthread.so.0",
+        "librt.so.1",
+        "ld-linux-x86-64.so.2",
+        "ld-linux-aarch64.so.1",
+        "ld-linux-armhf.so.3",
+        "ld-linux.so.2",
+    }
+)
+
 # ELF constants
 ELF_MAGIC = b"\x7fELF"
 ET_EXEC = 2
@@ -124,6 +141,14 @@ def parse_elf_header(header: bytes) -> tuple[int, int] | None:
         return None
     e_type, e_machine = struct.unpack_from("<HH", header, 16)
     return e_type, e_machine
+
+
+def is_non_android_needed(needed: list[str]) -> bool:
+    return any(
+        lib in NON_ANDROID_RUNTIME_LIBS
+        or lib.startswith(("libc.musl-", "ld-musl-"))
+        for lib in needed
+    )
 
 
 def inspect_elf_with_readelf(elf_path: str) -> tuple[str | None, list[str], str | None, str | None]:
@@ -262,14 +287,17 @@ def extract_deb_libraries(deb_path: Path, component: str) -> dict[str, Any]:
                         continue
 
                     e_type, e_machine = elf_info
-                    if is_so_filename(base) and e_type == ET_DYN:
-                        provides.add(rel)
+                    is_so_elf = is_so_filename(base) and e_type == ET_DYN
 
                     if architecture == "all":
+                        if is_so_elf:
+                            provides.add(rel)
                         continue
                     if e_type not in (ET_EXEC, ET_DYN):
                         continue
                     if e_machine not in allowed_machines:
+                        if is_so_elf:
+                            provides.add(rel)
                         continue
                     if rel.startswith("glibc/"):
                         continue
@@ -287,10 +315,17 @@ def extract_deb_libraries(deb_path: Path, component: str) -> dict[str, Any]:
                     interp, needed, runpath, rpath = inspect_elf_with_readelf(tmp_elf)
                     os.unlink(tmp_elf)
 
-                    if not needed:
-                        continue
-                    # Skip non-Android binaries (e.g. Linux glibc or host helpers).
+                    # Skip non-Android binaries and shared libraries (e.g. Linux glibc/musl
+                    # prebuilts bundled in Electron/Node/.NET apps or host cross-build modules).
                     if interp is not None and not interp.startswith("/system/bin/linker"):
+                        continue
+                    if is_non_android_needed(needed):
+                        continue
+
+                    if is_so_elf:
+                        provides.add(rel)
+
+                    if not needed:
                         continue
 
                     effective_rpath = runpath if runpath is not None else rpath

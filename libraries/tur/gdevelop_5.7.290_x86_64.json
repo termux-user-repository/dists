@@ -3,57 +3,6 @@
   "version": "5.7.290",
   "architecture": "x86_64",
   "component": "tur",
-  "provides": [
-    "opt/gdevelop/resources/app.asar.unpacked/node_modules/steamworks.js/dist/linux64/libsteam_api.so"
-  ],
-  "libraries": [
-    {
-      "soname": "ld-linux-x86-64.so.2",
-      "paths": [
-        "lib"
-      ]
-    },
-    {
-      "soname": "ld-linux-x86-64.so.2",
-      "paths": [
-        "opt/gdevelop/resources/app.asar.unpacked/node_modules/steamworks.js/dist/linux64"
-      ]
-    },
-    {
-      "soname": "libc.so.6",
-      "paths": [
-        "lib"
-      ]
-    },
-    {
-      "soname": "libc.so.6",
-      "paths": [
-        "opt/gdevelop/resources/app.asar.unpacked/node_modules/steamworks.js/dist/linux64"
-      ]
-    },
-    {
-      "soname": "libdl.so.2",
-      "paths": [
-        "lib"
-      ]
-    },
-    {
-      "soname": "libgcc_s.so.1",
-      "paths": [
-        "opt/gdevelop/resources/app.asar.unpacked/node_modules/steamworks.js/dist/linux64"
-      ]
-    },
-    {
-      "soname": "libm.so.6",
-      "paths": [
-        "opt/gdevelop/resources/app.asar.unpacked/node_modules/steamworks.js/dist/linux64"
-      ]
-    },
-    {
-      "soname": "libpthread.so.0",
-      "paths": [
-        "lib"
-      ]
-    }
-  ]
+  "provides": [],
+  "libraries": []
 }

@@ -356,62 +356,7 @@
       "architecture": "x86_64",
       "component": "tur",
       "provides": [],
-      "libraries": [
-        {
-          "soname": "ld-linux-x86-64.so.2",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libc.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libcrypto.so.3",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libdl.so.2",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libgcc_s.so.1",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libm.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libpthread.so.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "librt.so.1",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libssl.so.3",
-          "paths": [
-            "lib"
-          ]
-        }
-      ]
+      "libraries": []
     },
     "anland": {
       "version": "5.13.5",
@@ -2472,17 +2417,8 @@
       "version": "2.11.5",
       "architecture": "x86_64",
       "component": "tur",
-      "provides": [
-        "lib/cleanuparr/libMono.Unix.so"
-      ],
-      "libraries": [
-        {
-          "soname": "libc.so.6",
-          "paths": [
-            "lib"
-          ]
-        }
-      ]
+      "provides": [],
+      "libraries": []
     },
     "clucene": {
       "version": "2.3.3.4-7",
@@ -2512,138 +2448,10 @@
       "version": "4.151.0",
       "architecture": "x86_64",
       "component": "tur",
-      "provides": [
-        "lib/code-server/lib/vscode/extensions/microsoft-authentication/dist/libmsalruntime.so"
-      ],
+      "provides": [],
       "libraries": [
         {
-          "soname": "ld-linux-x86-64.so.2",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libX11.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libX11.so.6",
-          "paths": [
-            "lib/code-server/lib/vscode/extensions/microsoft-authentication/dist"
-          ]
-        },
-        {
           "soname": "libc++_shared.so",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libc.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libc.so.6",
-          "paths": [
-            "lib/code-server/lib/vscode/extensions/microsoft-authentication/dist"
-          ]
-        },
-        {
-          "soname": "libcrypto.so.3",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libcurl.so.4",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libdbus-1.so.3",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libgcc_s.so.1",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libgcc_s.so.1",
-          "paths": [
-            "lib/code-server/lib/vscode/extensions/microsoft-authentication/dist"
-          ]
-        },
-        {
-          "soname": "libgdk-3.so.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libglib-2.0.so.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libgobject-2.0.so.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libgtk-3.so.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libm.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libsecret-1.so.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libsoup-3.0.so.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libstdc++.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libstdc++.so.6",
-          "paths": [
-            "lib/code-server/lib/vscode/extensions/microsoft-authentication/dist"
-          ]
-        },
-        {
-          "soname": "libuuid.so.1",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libwebkit2gtk-4.1.so.0",
           "paths": [
             "lib"
           ]
@@ -6853,59 +6661,8 @@
       "version": "5.7.290",
       "architecture": "x86_64",
       "component": "tur",
-      "provides": [
-        "opt/gdevelop/resources/app.asar.unpacked/node_modules/steamworks.js/dist/linux64/libsteam_api.so"
-      ],
-      "libraries": [
-        {
-          "soname": "ld-linux-x86-64.so.2",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "ld-linux-x86-64.so.2",
-          "paths": [
-            "opt/gdevelop/resources/app.asar.unpacked/node_modules/steamworks.js/dist/linux64"
-          ]
-        },
-        {
-          "soname": "libc.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libc.so.6",
-          "paths": [
-            "opt/gdevelop/resources/app.asar.unpacked/node_modules/steamworks.js/dist/linux64"
-          ]
-        },
-        {
-          "soname": "libdl.so.2",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libgcc_s.so.1",
-          "paths": [
-            "opt/gdevelop/resources/app.asar.unpacked/node_modules/steamworks.js/dist/linux64"
-          ]
-        },
-        {
-          "soname": "libm.so.6",
-          "paths": [
-            "opt/gdevelop/resources/app.asar.unpacked/node_modules/steamworks.js/dist/linux64"
-          ]
-        },
-        {
-          "soname": "libpthread.so.0",
-          "paths": [
-            "lib"
-          ]
-        }
-      ]
+      "provides": [],
+      "libraries": []
     },
     "genext2fs": {
       "version": "1.7.6",
@@ -8909,38 +8666,12 @@
       "version": "3.7.27",
       "architecture": "x86_64",
       "component": "tur",
-      "provides": [
-        "opt/joplin-desktop/resources/app.asar.unpacked/node_modules/onnxruntime-node/bin/napi-v6/linux/x64/libonnxruntime.so.1"
-      ],
+      "provides": [],
       "libraries": [
-        {
-          "soname": "ld-linux-x86-64.so.2",
-          "paths": [
-            "opt/joplin-desktop/resources/app.asar.unpacked/node_modules/onnxruntime-node/bin/napi-v6/linux/x64"
-          ]
-        },
         {
           "soname": "libc++_shared.so",
           "paths": [
             "lib"
-          ]
-        },
-        {
-          "soname": "libc.so.6",
-          "paths": [
-            "opt/joplin-desktop/resources/app.asar.unpacked/node_modules/onnxruntime-node/bin/napi-v6/linux/x64"
-          ]
-        },
-        {
-          "soname": "libdl.so.2",
-          "paths": [
-            "opt/joplin-desktop/resources/app.asar.unpacked/node_modules/onnxruntime-node/bin/napi-v6/linux/x64"
-          ]
-        },
-        {
-          "soname": "libgcc_s.so.1",
-          "paths": [
-            "opt/joplin-desktop/resources/app.asar.unpacked/node_modules/onnxruntime-node/bin/napi-v6/linux/x64"
           ]
         },
         {
@@ -8950,33 +8681,9 @@
           ]
         },
         {
-          "soname": "libm.so.6",
-          "paths": [
-            "opt/joplin-desktop/resources/app.asar.unpacked/node_modules/onnxruntime-node/bin/napi-v6/linux/x64"
-          ]
-        },
-        {
-          "soname": "libpthread.so.0",
-          "paths": [
-            "opt/joplin-desktop/resources/app.asar.unpacked/node_modules/onnxruntime-node/bin/napi-v6/linux/x64"
-          ]
-        },
-        {
-          "soname": "librt.so.1",
-          "paths": [
-            "opt/joplin-desktop/resources/app.asar.unpacked/node_modules/onnxruntime-node/bin/napi-v6/linux/x64"
-          ]
-        },
-        {
           "soname": "libsecret-1.so.0",
           "paths": [
             "lib"
-          ]
-        },
-        {
-          "soname": "libstdc++.so.6",
-          "paths": [
-            "opt/joplin-desktop/resources/app.asar.unpacked/node_modules/onnxruntime-node/bin/napi-v6/linux/x64"
           ]
         }
       ]
@@ -8988,55 +8695,7 @@
       "provides": [],
       "libraries": [
         {
-          "soname": "ld-linux-x86-64.so.2",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
           "soname": "libc++_shared.so",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libc.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libdl.so.2",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libgcc_s.so.1",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libm.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libpthread.so.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "librt.so.1",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libstdc++.so.6",
           "paths": [
             "lib"
           ]
@@ -14670,19 +14329,12 @@
       "architecture": "x86_64",
       "component": "tur-hacking",
       "provides": [
-        "lib/openbullet2/libraries/libMono.Unix.so",
         "lib/openbullet2/libraries/libe_sqlite3.so",
         "lib/openbullet2/runtimes/linux-bionic-x64/native/libcurl-impersonate.so"
       ],
       "libraries": [
         {
           "soname": "libc++_shared.so",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libc.so.6",
           "paths": [
             "lib"
           ]
@@ -17014,24 +16666,6 @@
           ]
         },
         {
-          "soname": "libc.musl-x86_64.so.1",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libc.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libgcc_s.so.1",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
           "soname": "libglib-2.0.so.0",
           "paths": [
             "lib"
@@ -17044,25 +16678,7 @@
           ]
         },
         {
-          "soname": "libm.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libpthread.so.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
           "soname": "libsecret-1.so.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libstdc++.so.6",
           "paths": [
             "lib"
           ]
@@ -19315,172 +18931,12 @@
       "architecture": "x86_64",
       "component": "tur",
       "provides": [
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_asyncio.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_bisect.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_blake2.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_bz2.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_codecs_cn.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_codecs_hk.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_codecs_iso2022.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_codecs_jp.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_codecs_kr.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_codecs_tw.cpython-310-x86_64-linux-gnu.so",
         "opt/python3.10/cross/lib/python3.10/lib-dynload/_contextvars.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_crypt.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_csv.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_ctypes.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_ctypes_test.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_curses.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_curses_panel.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_datetime.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_decimal.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_elementtree.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_hashlib.cpython-310-x86_64-linux-gnu.so",
         "opt/python3.10/cross/lib/python3.10/lib-dynload/_heapq.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_json.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_lsprof.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_lzma.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_md5.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_multibytecodec.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_multiprocessing.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_opcode.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_pickle.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_posixshmem.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_posixsubprocess.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_queue.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_random.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_sha1.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_sha256.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_sha3.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_sha512.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_socket.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_sqlite3.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_ssl.cpython-310-x86_64-linux-gnu.so",
         "opt/python3.10/cross/lib/python3.10/lib-dynload/_statistics.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_struct.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_testbuffer.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_testcapi.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_testclinic.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_testimportmultiple.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_testinternalcapi.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_testmultiphase.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_uuid.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_xxsubinterpreters.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_xxtestfuzz.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/_zoneinfo.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/array.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/audioop.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/binascii.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/cmath.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/fcntl.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/grp.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/math.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/mmap.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/ossaudiodev.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/pyexpat.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/readline.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/resource.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/select.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/spwd.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/syslog.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/termios.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/unicodedata.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/xxlimited.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/xxlimited_35.cpython-310-x86_64-linux-gnu.so",
-        "opt/python3.10/cross/lib/python3.10/lib-dynload/zlib.cpython-310-x86_64-linux-gnu.so"
+        "opt/python3.10/cross/lib/python3.10/lib-dynload/_testimportmultiple.cpython-310-x86_64-linux-gnu.so"
       ],
-      "libraries": [
-        {
-          "soname": "libbz2.so.1.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libc.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libcrypt.so.1",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libcrypto.so.3",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libffi.so.8",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "liblzma.so.5",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libm.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libncursesw.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libpanelw.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libreadline.so.8",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libsqlite3.so.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libssl.so.3",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libtinfo.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libuuid.so.1",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libz.so.1",
-          "paths": [
-            "lib"
-          ]
-        }
-      ]
+      "libraries": []
     },
     "python3.10-static": {
       "version": "3.10.22",
@@ -19709,173 +19165,12 @@
       "architecture": "x86_64",
       "component": "tur",
       "provides": [
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_asyncio.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_bisect.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_blake2.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_bz2.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_codecs_cn.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_codecs_hk.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_codecs_iso2022.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_codecs_jp.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_codecs_kr.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_codecs_tw.cpython-311-x86_64-linux-gnu.so",
         "opt/python3.11/cross/lib/python3.11/lib-dynload/_contextvars.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_crypt.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_csv.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_ctypes.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_ctypes_test.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_curses.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_curses_panel.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_datetime.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_decimal.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_elementtree.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_hashlib.cpython-311-x86_64-linux-gnu.so",
         "opt/python3.11/cross/lib/python3.11/lib-dynload/_heapq.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_json.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_lsprof.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_lzma.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_md5.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_multibytecodec.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_multiprocessing.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_opcode.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_pickle.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_posixshmem.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_posixsubprocess.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_queue.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_random.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_sha1.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_sha256.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_sha3.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_sha512.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_socket.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_sqlite3.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_ssl.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_statistics.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_struct.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_testbuffer.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_testcapi.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_testclinic.cpython-311-x86_64-linux-gnu.so",
         "opt/python3.11/cross/lib/python3.11/lib-dynload/_testimportmultiple.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_testinternalcapi.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_testmultiphase.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_typing.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_uuid.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_xxsubinterpreters.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_xxtestfuzz.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/_zoneinfo.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/array.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/audioop.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/binascii.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/cmath.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/fcntl.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/grp.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/math.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/mmap.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/ossaudiodev.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/pyexpat.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/readline.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/resource.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/select.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/spwd.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/syslog.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/termios.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/unicodedata.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/xxlimited.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/xxlimited_35.cpython-311-x86_64-linux-gnu.so",
-        "opt/python3.11/cross/lib/python3.11/lib-dynload/zlib.cpython-311-x86_64-linux-gnu.so"
+        "opt/python3.11/cross/lib/python3.11/lib-dynload/_typing.cpython-311-x86_64-linux-gnu.so"
       ],
-      "libraries": [
-        {
-          "soname": "libbz2.so.1.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libc.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libcrypt.so.1",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libcrypto.so.3",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libffi.so.8",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "liblzma.so.5",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libm.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libncursesw.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libpanelw.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libreadline.so.8",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libsqlite3.so.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libssl.so.3",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libtinfo.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libuuid.so.1",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libz.so.1",
-          "paths": [
-            "lib"
-          ]
-        }
-      ]
+      "libraries": []
     },
     "python3.11-static": {
       "version": "3.11.18",
@@ -20105,174 +19400,11 @@
       "architecture": "x86_64",
       "component": "tur",
       "provides": [
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_asyncio.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_bisect.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_blake2.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_bz2.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_codecs_cn.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_codecs_hk.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_codecs_iso2022.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_codecs_jp.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_codecs_kr.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_codecs_tw.cpython-312-x86_64-linux-gnu.so",
         "opt/python3.12/cross/lib/python3.12/lib-dynload/_contextvars.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_crypt.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_csv.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_ctypes.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_ctypes_test.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_curses.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_curses_panel.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_datetime.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_decimal.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_elementtree.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_hashlib.cpython-312-x86_64-linux-gnu.so",
         "opt/python3.12/cross/lib/python3.12/lib-dynload/_heapq.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_json.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_lsprof.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_lzma.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_md5.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_multibytecodec.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_multiprocessing.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_opcode.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_pickle.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_posixshmem.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_posixsubprocess.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_queue.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_random.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_sha1.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_sha2.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_sha3.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_socket.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_ssl.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_statistics.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_struct.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_testbuffer.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_testcapi.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_testclinic.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_testimportmultiple.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_testinternalcapi.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_testmultiphase.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_testsinglephase.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_uuid.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_xxinterpchannels.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_xxsubinterpreters.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_xxtestfuzz.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/_zoneinfo.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/array.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/audioop.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/binascii.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/cmath.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/fcntl.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/grp.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/math.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/mmap.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/ossaudiodev.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/pyexpat.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/readline.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/resource.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/select.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/spwd.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/syslog.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/termios.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/unicodedata.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/xxlimited.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/xxlimited_35.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/xxsubtype.cpython-312-x86_64-linux-gnu.so",
-        "opt/python3.12/cross/lib/python3.12/lib-dynload/zlib.cpython-312-x86_64-linux-gnu.so"
+        "opt/python3.12/cross/lib/python3.12/lib-dynload/_testimportmultiple.cpython-312-x86_64-linux-gnu.so"
       ],
-      "libraries": [
-        {
-          "soname": "libbz2.so.1.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libc.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libcrypt.so.1",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libcrypto.so.3",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libffi.so.8",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "liblzma.so.5",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libm.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libncursesw.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libpanelw.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libreadline.so.8",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libsqlite3.so.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libssl.so.3",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libtinfo.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libuuid.so.1",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libz.so.1",
-          "paths": [
-            "lib"
-          ]
-        }
-      ]
+      "libraries": []
     },
     "python3.12-static": {
       "version": "3.12.16",
@@ -20496,168 +19628,12 @@
       "architecture": "x86_64",
       "component": "tur",
       "provides": [
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_asyncio.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_bisect.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_blake2.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_bz2.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_codecs_cn.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_codecs_hk.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_codecs_iso2022.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_codecs_jp.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_codecs_kr.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_codecs_tw.cpython-313-x86_64-linux-gnu.so",
         "opt/python3.13/cross/lib/python3.13/lib-dynload/_contextvars.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_csv.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_ctypes.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_ctypes_test.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_curses.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_curses_panel.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_datetime.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_decimal.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_elementtree.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_hashlib.cpython-313-x86_64-linux-gnu.so",
         "opt/python3.13/cross/lib/python3.13/lib-dynload/_heapq.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_interpchannels.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_interpqueues.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_interpreters.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_json.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_lsprof.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_lzma.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_md5.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_multibytecodec.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_multiprocessing.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_opcode.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_pickle.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_posixshmem.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_posixsubprocess.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_queue.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_random.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_sha1.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_sha2.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_sha3.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_socket.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_sqlite3.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_ssl.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_statistics.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_struct.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_testbuffer.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_testcapi.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_testclinic.cpython-313-x86_64-linux-gnu.so",
         "opt/python3.13/cross/lib/python3.13/lib-dynload/_testclinic_limited.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_testexternalinspection.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_testimportmultiple.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_testinternalcapi.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_testlimitedcapi.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_testmultiphase.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_testsinglephase.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_uuid.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_xxtestfuzz.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/_zoneinfo.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/array.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/binascii.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/cmath.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/fcntl.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/grp.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/math.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/mmap.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/pyexpat.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/readline.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/resource.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/select.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/syslog.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/termios.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/unicodedata.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/xxlimited.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/xxlimited_35.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/xxsubtype.cpython-313-x86_64-linux-gnu.so",
-        "opt/python3.13/cross/lib/python3.13/lib-dynload/zlib.cpython-313-x86_64-linux-gnu.so"
+        "opt/python3.13/cross/lib/python3.13/lib-dynload/_testimportmultiple.cpython-313-x86_64-linux-gnu.so"
       ],
-      "libraries": [
-        {
-          "soname": "libbz2.so.1.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libc.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libcrypto.so.3",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libffi.so.8",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "liblzma.so.5",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libm.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libncursesw.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libpanelw.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libreadline.so.8",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libsqlite3.so.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libssl.so.3",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libtinfo.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libuuid.so.1",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libz.so.1",
-          "paths": [
-            "lib"
-          ]
-        }
-      ]
+      "libraries": []
     },
     "python3.13-static": {
       "version": "3.13.18",
@@ -20873,172 +19849,10 @@
       "architecture": "x86_64",
       "component": "tur",
       "provides": [
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_asyncio.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_bisect.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_blake2.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_codecs_cn.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_codecs_hk.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_codecs_iso2022.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_codecs_jp.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_codecs_kr.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_codecs_tw.cpython-37m-x86_64-linux-gnu.so",
         "opt/python3.7/cross/lib/python3.7/lib-dynload/_contextvars.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_crypt.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_csv.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_ctypes.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_ctypes_test.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_curses.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_curses_panel.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_datetime.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_decimal.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_elementtree.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_hashlib.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_heapq.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_json.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_lsprof.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_lzma.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_md5.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_multibytecodec.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_multiprocessing.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_opcode.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_pickle.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_posixsubprocess.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_queue.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_random.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_sha1.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_sha256.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_sha3.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_sha512.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_socket.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_sqlite3.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_ssl.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_struct.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_testbuffer.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_testcapi.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_testimportmultiple.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_testmultiphase.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_uuid.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/_xxtestfuzz.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/array.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/audioop.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/binascii.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/cmath.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/fcntl.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/grp.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/math.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/mmap.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/nis.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/ossaudiodev.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/parser.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/pyexpat.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/readline.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/resource.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/select.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/spwd.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/syslog.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/termios.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/unicodedata.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/xxlimited.cpython-37m-x86_64-linux-gnu.so",
-        "opt/python3.7/cross/lib/python3.7/lib-dynload/zlib.cpython-37m-x86_64-linux-gnu.so"
+        "opt/python3.7/cross/lib/python3.7/lib-dynload/_testimportmultiple.cpython-37m-x86_64-linux-gnu.so"
       ],
-      "libraries": [
-        {
-          "soname": "libc.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libcrypt.so.1",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libcrypto.so.3",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libffi.so.8",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "liblzma.so.5",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libm.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libncursesw.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libnsl.so.2",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libpanelw.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libreadline.so.8",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libsqlite3.so.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libssl.so.3",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libtinfo.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libtirpc.so.3",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libuuid.so.1",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libz.so.1",
-          "paths": [
-            "lib"
-          ]
-        }
-      ]
+      "libraries": []
     },
     "python3.7-static": {
       "version": "3.7.17",
@@ -21258,165 +20072,16 @@
       "architecture": "x86_64",
       "component": "tur",
       "provides": [
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_asyncio.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_bisect.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_blake2.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_bz2.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_codecs_cn.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_codecs_hk.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_codecs_iso2022.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_codecs_jp.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_codecs_kr.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_codecs_tw.cpython-38-x86_64-linux-gnu.so",
         "opt/python3.8/cross/lib/python3.8/lib-dynload/_contextvars.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_crypt.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_csv.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_ctypes.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_ctypes_test.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_curses.cpython-38-x86_64-linux-gnu.so",
         "opt/python3.8/cross/lib/python3.8/lib-dynload/_curses_panel.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_datetime.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_decimal.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_elementtree.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_hashlib.cpython-38-x86_64-linux-gnu.so",
         "opt/python3.8/cross/lib/python3.8/lib-dynload/_heapq.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_json.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_lsprof.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_lzma.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_md5.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_multibytecodec.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_multiprocessing.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_opcode.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_pickle.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_posixshmem.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_posixsubprocess.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_queue.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_random.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_sha1.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_sha256.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_sha3.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_sha512.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_socket.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_sqlite3.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_ssl.cpython-38-x86_64-linux-gnu.so",
         "opt/python3.8/cross/lib/python3.8/lib-dynload/_statistics.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_struct.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_testbuffer.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_testcapi.cpython-38-x86_64-linux-gnu.so",
         "opt/python3.8/cross/lib/python3.8/lib-dynload/_testimportmultiple.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_testinternalcapi.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_testmultiphase.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_uuid.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_xxsubinterpreters.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/_xxtestfuzz.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/array.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/audioop.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/binascii.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/cmath.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/fcntl.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/grp.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/math.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/mmap.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/ossaudiodev.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/parser.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/pyexpat.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/readline.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/resource.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/select.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/spwd.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/syslog.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/termios.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/unicodedata.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/xxlimited.cpython-38-x86_64-linux-gnu.so",
-        "opt/python3.8/cross/lib/python3.8/lib-dynload/zlib.cpython-38-x86_64-linux-gnu.so"
+        "opt/python3.8/cross/lib/python3.8/lib-dynload/_testinternalcapi.cpython-38-x86_64-linux-gnu.so"
       ],
       "libraries": [
         {
-          "soname": "libbz2.so.1.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libc.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libcrypt.so.1",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libcrypto.so.3",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libffi.so.8",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "liblzma.so.5",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libm.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libncursesw.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
           "soname": "libpanelw.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libreadline.so.8",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libsqlite3.so.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libssl.so.3",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libtinfo.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libuuid.so.1",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libz.so.1",
           "paths": [
             "lib"
           ]
@@ -21642,166 +20307,15 @@
       "architecture": "x86_64",
       "component": "tur",
       "provides": [
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_asyncio.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_bisect.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_blake2.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_bz2.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_codecs_cn.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_codecs_hk.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_codecs_iso2022.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_codecs_jp.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_codecs_kr.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_codecs_tw.cpython-39-x86_64-linux-gnu.so",
         "opt/python3.9/cross/lib/python3.9/lib-dynload/_contextvars.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_crypt.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_csv.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_ctypes.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_ctypes_test.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_curses.cpython-39-x86_64-linux-gnu.so",
         "opt/python3.9/cross/lib/python3.9/lib-dynload/_curses_panel.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_datetime.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_decimal.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_elementtree.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_hashlib.cpython-39-x86_64-linux-gnu.so",
         "opt/python3.9/cross/lib/python3.9/lib-dynload/_heapq.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_json.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_lsprof.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_lzma.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_md5.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_multibytecodec.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_multiprocessing.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_opcode.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_pickle.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_posixshmem.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_posixsubprocess.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_queue.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_random.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_sha1.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_sha256.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_sha3.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_sha512.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_socket.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_sqlite3.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_ssl.cpython-39-x86_64-linux-gnu.so",
         "opt/python3.9/cross/lib/python3.9/lib-dynload/_statistics.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_struct.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_testbuffer.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_testcapi.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_testimportmultiple.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_testinternalcapi.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_testmultiphase.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_uuid.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_xxsubinterpreters.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_xxtestfuzz.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/_zoneinfo.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/array.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/audioop.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/binascii.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/cmath.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/fcntl.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/grp.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/math.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/mmap.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/ossaudiodev.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/parser.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/pyexpat.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/readline.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/resource.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/select.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/spwd.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/syslog.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/termios.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/unicodedata.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/xxlimited.cpython-39-x86_64-linux-gnu.so",
-        "opt/python3.9/cross/lib/python3.9/lib-dynload/zlib.cpython-39-x86_64-linux-gnu.so"
+        "opt/python3.9/cross/lib/python3.9/lib-dynload/_testimportmultiple.cpython-39-x86_64-linux-gnu.so"
       ],
       "libraries": [
         {
-          "soname": "libbz2.so.1.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libc.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libcrypt.so.1",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libcrypto.so.3",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libffi.so.8",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "liblzma.so.5",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libm.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libncursesw.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
           "soname": "libpanelw.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libreadline.so.8",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libsqlite3.so.0",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libssl.so.3",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libtinfo.so.6",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libuuid.so.1",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libz.so.1",
           "paths": [
             "lib"
           ]

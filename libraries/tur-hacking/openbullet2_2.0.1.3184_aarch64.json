@@ -4,25 +4,12 @@
   "architecture": "aarch64",
   "component": "tur-hacking",
   "provides": [
-    "lib/openbullet2/libraries/libMono.Unix.so",
     "lib/openbullet2/libraries/libe_sqlite3.so",
     "lib/openbullet2/runtimes/linux-bionic-arm64/native/libcurl-impersonate.so"
   ],
   "libraries": [
     {
-      "soname": "ld-linux-aarch64.so.1",
-      "paths": [
-        "lib"
-      ]
-    },
-    {
       "soname": "libc++_shared.so",
-      "paths": [
-        "lib"
-      ]
-    },
-    {
-      "soname": "libc.so.6",
       "paths": [
         "lib"
       ]
