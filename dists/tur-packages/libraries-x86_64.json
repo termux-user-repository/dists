@@ -21343,11 +21343,17 @@
       ]
     },
     "rscode": {
-      "version": "1.151.0.5",
+      "version": "1.151.0.6",
       "architecture": "x86_64",
       "component": "tur",
       "provides": [],
       "libraries": [
+        {
+          "soname": "libX11.so",
+          "paths": [
+            "lib"
+          ]
+        },
         {
           "soname": "libc++_shared.so",
           "paths": [
