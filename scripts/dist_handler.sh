@@ -3,6 +3,7 @@ set -e -o pipefail
 shopt -s extglob
 BASE_DIR=$(realpath "$(dirname "$BASH_SOURCE")")
 POOL_DIR="$(dirname "$BASE_DIR")/pool"
+LIBS_DIR="$(dirname "$BASE_DIR")/libraries"
 PROCESSED_DEB=$BASE_DIR/processed_deb
 mkdir -p $PROCESSED_DEB
 echo $POOL_DIR
@@ -49,6 +50,7 @@ create_dist_structure() {
     rm -rf $Dists_DIR
     mkdir -p $Dists_DIR
     mkdir -p $POOL_DIR
+    mkdir -p $LIBS_DIR
     mkdir -p $Dists_DIR/$Suite
     ## component dir.
     for comp in "${components_array[@]}";do
@@ -56,6 +58,7 @@ create_dist_structure() {
         mkdir -p $Dists_DIR/$Suite/$comp/binary-{aarch64,arm,i686,x86_64}
         ## pool direcectory if not exist.
         mkdir -p $POOL_DIR/$comp
+        mkdir -p $LIBS_DIR/$comp
     done
 
 
@@ -101,6 +104,10 @@ add_package_metadata() {
                 dpkg-scanpackages "$deb_path" >| "$POOL_DIR/$repo_component/$deb_file"
                 ## update Filename: indices to relative path
                 sed -i "/Filename:/c\Filename: pool/$repo_component/$deb_file_after_sed" "$POOL_DIR/$repo_component/$deb_file"
+                echo "extracting libraries for $deb_file"
+                python3 "$BASE_DIR/extract_libraries.py" extract "$deb_path" \
+                    --component "$repo_component" \
+                    -o "$LIBS_DIR/$repo_component/${deb_file%.deb}.json"
                 mv -f "$deb_path" "$PROCESSED_DEB"
             done
             shopt -u nullglob
@@ -178,6 +185,14 @@ remove_old_version() {
     done
 }
 
+prune_orphan_libraries() {
+    echo "Pruning orphan library metadata..."
+    python3 "$BASE_DIR/extract_libraries.py" prune \
+        --pool-dir "$POOL_DIR" \
+        --libraries-dir "$LIBS_DIR" \
+        --components "${components_array[@]}"
+}
+
 create_packages() {
     echo "creating package file. "
     local comp arch packages_file f
@@ -207,6 +222,15 @@ create_packages() {
             echo "packages file created for $comp $arch"
         done
     done
+}
+
+create_libraries() {
+    echo "Creating libraries index files..."
+    python3 "$BASE_DIR/extract_libraries.py" build-index \
+        --libraries-dir "$LIBS_DIR" \
+        --dists-suite-dir "$Dists_DIR/$Suite" \
+        --components "${components_array[@]}" \
+        --arches "${arch_array[@]}"
 }
 
 add_general_info() {
@@ -294,6 +318,8 @@ download_unprocessed_debs
 create_dist_structure
 add_package_metadata
 remove_old_version
+prune_orphan_libraries
 create_packages
+create_libraries
 generate_release_file
 sign_release_file

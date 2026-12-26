@@ -5,6 +5,7 @@ set -e -o pipefail
 ##
 ## This only drops the package metadata stubs:
 ##   - pool/<component>/<pkg>_<version>_<arch>.deb
+##   - libraries/<component>/<pkg>_<version>_<arch>.json (if present)
 ##
 ## dists/ (Packages(.gz), Release, InRelease, Release.gpg) is intentionally
 ## left untouched so the published Release checksums remain valid with zero
@@ -16,6 +17,7 @@ set -e -o pipefail
 
 BASE_DIR=$(realpath "$(dirname "$BASH_SOURCE")")
 POOL_DIR="$(dirname "$BASE_DIR")/pool"
+LIBS_DIR="$(dirname "$BASE_DIR")/libraries"
 REPO_JSON="$(dirname "$BASE_DIR")/repo.json"
 
 all_components=($(jq -r '.[].name' "$REPO_JSON"))
@@ -47,30 +49,41 @@ else
 fi
 
 removed_stubs=()
+removed_lib_stubs=()
 for comp in "${components[@]}"; do
     pool_comp_dir="$POOL_DIR/$comp"
     [[ -d "$pool_comp_dir" ]] || continue
 
     shopt -s nullglob
     stubs=("$pool_comp_dir/${package_name}_"*.deb)
+    lib_stubs=("$LIBS_DIR/$comp/${package_name}_"*.json)
     shopt -u nullglob
-    if [[ ${#stubs[@]} -eq 0 ]]; then
+    if [[ ${#stubs[@]} -eq 0 && ${#lib_stubs[@]} -eq 0 ]]; then
         continue
     fi
 
-    echo "[$comp] removing pool entries:"
-    printf '  %s\n' "${stubs[@]##*/}"
-    rm -f "${stubs[@]}"
-    removed_stubs+=("${stubs[@]##*/}")
+    if [[ ${#stubs[@]} -gt 0 ]]; then
+        echo "[$comp] removing pool entries:"
+        printf '  %s\n' "${stubs[@]##*/}"
+        rm -f "${stubs[@]}"
+        removed_stubs+=("${stubs[@]##*/}")
+    fi
+
+    if [[ ${#lib_stubs[@]} -gt 0 ]]; then
+        echo "[$comp] removing library metadata entries:"
+        printf '  %s\n' "${lib_stubs[@]##*/}"
+        rm -f "${lib_stubs[@]}"
+        removed_lib_stubs+=("${lib_stubs[@]##*/}")
+    fi
 done
 
-if [[ ${#removed_stubs[@]} -eq 0 ]]; then
+if [[ ${#removed_stubs[@]} -eq 0 && ${#removed_lib_stubs[@]} -eq 0 ]]; then
     echo "no pool entry found for package: $package_name" >&2
     exit 1
 fi
 
 echo
-echo "removed ${#removed_stubs[@]} pool entry(ies) for '$package_name'"
+echo "removed ${#removed_stubs[@]} pool entry(ies) and ${#removed_lib_stubs[@]} library entry(ies) for '$package_name'"
 
 ## Hint about related packages (e.g. <pkg>-static, <pkg>-data) that are
 ## still around; they are separate packages and must be removed explicitly.
@@ -91,5 +104,9 @@ fi
 echo
 echo "dists/ was left untouched so existing signatures stay valid until CI rebuilds."
 echo "Next steps:"
-echo "  1. git add pool && git commit -m 'Remove $package_name' && git push"
+if [[ ${#removed_lib_stubs[@]} -gt 0 ]]; then
+    echo "  1. git add pool libraries && git commit -m 'Remove $package_name' && git push"
+else
+    echo "  1. git add pool && git commit -m 'Remove $package_name' && git push"
+fi
 echo "  2. trigger the auto-build workflow (workflow_dispatch) to rebuild and re-sign dists"
