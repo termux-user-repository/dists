@@ -1,0 +1,53 @@
+{
+  "package": "gcc-15",
+  "version": "15.3.0-1",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "libexec/gcc/x86_64-linux-android/15.3.0/liblto_plugin.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgmp.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libisl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libmpc.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libmpfr.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libzstd.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

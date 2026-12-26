@@ -2141,17 +2141,17 @@ Homepage: http://gcc.gnu.org/
 Description: GNU C compiler
 
 Package: gcc-15
-Version: 15.3.0
+Version: 15.3.0-1
 Architecture: aarch64
 Maintainer: @licy183
-Installed-Size: 286164
+Installed-Size: 425316
 Depends: binutils, libc++, libgmp, libmpfr, libmpc, libisl, zlib, ndk-sysroot-gcc-compact (>= 27b-3)
 Breaks: binutils-is-llvm
-Filename: pool/tur/gcc-15_15.3.0_aarch64.deb
-Size: 68397112
-MD5sum: 82ef997ef1f6146d379f424320f07764
-SHA1: d95fe9ba74ce8f67ddb4a755e48cfe6d790583db
-SHA256: 4f1a478cd23ec9e45f8bef74ccbf3a33f755559b3ce46683db0d4944777feee6
+Filename: pool/tur/gcc-15_15.3.0-1_aarch64.deb
+Size: 91563384
+MD5sum: 5645c817e3db33734806e1e1ae553fd0
+SHA1: 5610df6956c2881711cbb531b0d2cc83ffa63dad
+SHA256: f38b1df7adc7f8f33fccb2c4a6f3b5bccab7ee95e82126e2e2fe038be3b3276c
 Homepage: http://gcc.gnu.org/
 Description: GNU C compiler
 
@@ -2514,16 +2514,16 @@ Homepage: https://camaya.net/gloox/
 Description: A rock-solid, full-featured XMPP client library
 
 Package: gnat
-Version: 11
+Version: 15
 Architecture: all
 Maintainer: @termux-user-repository
-Installed-Size: 44
-Depends: gcc-11, gcc-default-11
-Filename: pool/tur/gnat_11_all.deb
-Size: 1692
-MD5sum: 6b62889053dc47f9166419f0bb96b42d
-SHA1: 576300aab26cdfdfe105950932e187d685bad599
-SHA256: e63e46bbf00437037d190387fa6bf53908a8ba7ec73973a472249f510bc61dd5
+Installed-Size: 48
+Depends: gcc-15 (>= 15.3.0-1), gcc-default-15
+Filename: pool/tur/gnat_15_all.deb
+Size: 1716
+MD5sum: 9f61e0ba73f2cbc9cfbd2fedb7f409f6
+SHA1: cbe90d7bd3c5d0d33ecdfe888c6a30036bc4935d
+SHA256: 14d6df0dad9a6239e4097311cc1b2f315c4b557582520367525ccf39bac67b87
 Homepage: https://github.com/termux-user-repository/tur
 Description: GNU Ada Compiler
 
