@@ -2,7 +2,7 @@ Origin: Termux-user-repository tur-packages
 Label: Termux-user-repository tur-packages
 Suite: tur-packages
 Codename: tur-packages
-Date: Fri, 25 Dec 2026 23:09:50 +0000
+Date: Sat, 26 Dec 2026 05:03:32 +0000
 Architectures: aarch64 arm i686 x86_64
 Components: tur tur-on-device tur-hacking tur-continuous tur-multilib tur-nightly tur-redroid 
 Description: Created with love for Termux community
@@ -55,8 +55,8 @@ MD5:
  4a4dd3598707603b3f76a2378a4504aa 20 tur-redroid/binary-i686/Packages.gz
  d41d8cd98f00b204e9800998ecf8427e 0 tur-redroid/binary-x86_64/Packages
  4a4dd3598707603b3f76a2378a4504aa 20 tur-redroid/binary-x86_64/Packages.gz
- c27059fc84a8c0fe0feed554a04aa405 344023 tur/binary-aarch64/Packages
- dffbd77127c07a6d2dd62ceb0e082bd9 113054 tur/binary-aarch64/Packages.gz
+ d278740413ba2c0baf740e420869d3d8 344023 tur/binary-aarch64/Packages
+ 95a4379eed022c03d43f3b8cd2c0f819 113062 tur/binary-aarch64/Packages.gz
  1584ca78ccbcf0dbde3517f68d410bff 323815 tur/binary-arm/Packages
  6552268d8a3f272e475670d958162194 106135 tur/binary-arm/Packages.gz
  3644c4b4418a70403f137ad6aba01414 307967 tur/binary-i686/Packages
@@ -112,8 +112,8 @@ SHA1:
  a0fddd5458378c1bf3c10dd2f5c060d1347741ed 20 tur-redroid/binary-i686/Packages.gz
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 tur-redroid/binary-x86_64/Packages
  a0fddd5458378c1bf3c10dd2f5c060d1347741ed 20 tur-redroid/binary-x86_64/Packages.gz
- 0a40da280353bc50254c4b00e897e7312a5fc6df 344023 tur/binary-aarch64/Packages
- 30c7299c9fff49a308a2022820004d57fc38ca8d 113054 tur/binary-aarch64/Packages.gz
+ 93717a234c94a601331fc9ab82ea2c4bc9a0b9b6 344023 tur/binary-aarch64/Packages
+ 8b1f6c11b46915f9adcbdb7aafbc9b35d44c4bd1 113062 tur/binary-aarch64/Packages.gz
  0fb8eb11964ccc418218ef798500cb817c38184b 323815 tur/binary-arm/Packages
  0b5a586097b1bd678668faca5ff76658df4c7f4d 106135 tur/binary-arm/Packages.gz
  38a8a0f8c6d3b1f2a829da639b0d921c879fc158 307967 tur/binary-i686/Packages
@@ -169,8 +169,8 @@ SHA256:
  f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec 20 tur-redroid/binary-i686/Packages.gz
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 tur-redroid/binary-x86_64/Packages
  f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec 20 tur-redroid/binary-x86_64/Packages.gz
- c5204f84708210895c36ba6fbb12654cd17d37c08d5309ce109e4e165b4862f4 344023 tur/binary-aarch64/Packages
- 7aa1f56b207f08e5d9b7069562307776750ec585f07cd2a2086ae89847c1b59d 113054 tur/binary-aarch64/Packages.gz
+ fe6f64043866a0c20b0b767d36450b03cdd8e6f581d20e51570cca767aef6187 344023 tur/binary-aarch64/Packages
+ 5f9842baad563474e465149128091bf869bc7c09d4cc15bc51b583a18820a6c4 113062 tur/binary-aarch64/Packages.gz
  68453ebd20586f7b325598873f59449078c50cd2536464ea0297b869a3b22788 323815 tur/binary-arm/Packages
  48e1834ee59737996d498f59b4a23f7a5d9ca0d3c094f35652efb802b864a30b 106135 tur/binary-arm/Packages.gz
  91908535963cd2d019f90c8a77942e56381de5de931589377631439a8b62c09c 307967 tur/binary-i686/Packages
@@ -226,8 +226,8 @@ SHA512:
  1b46b9b08d5b338be9d732a1724795b2eab63daffde377218727c90857b79fe6a47bceed495117fcde60f7339812ef75ef4c69f82dd79fb69b6cbf8006b521f2 20 tur-redroid/binary-i686/Packages.gz
  cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e 0 tur-redroid/binary-x86_64/Packages
  1b46b9b08d5b338be9d732a1724795b2eab63daffde377218727c90857b79fe6a47bceed495117fcde60f7339812ef75ef4c69f82dd79fb69b6cbf8006b521f2 20 tur-redroid/binary-x86_64/Packages.gz
- c5608c5e981cf9350ee3fee40db82d5e9ae1fb0f31fa5e91dcb8a30f32b90bb67060cf91ab28179f0634277364f97cc09810086570aacba25b82957cf8bda3a3 344023 tur/binary-aarch64/Packages
- 0e534007019d6905cf828fcac2cc96569df0e236e2c691d23a5179630d8c25dcb51c19fa68ec11fd9d37b9704ad54f781529458407f7c1eba608a12ed90382d2 113054 tur/binary-aarch64/Packages.gz
+ a42a0de506bd267dc0f20e661b659f70bcc05bc4dba9aa170652731000a2339e7bca6052b7272571d3aeb8785c611fbb1bab6d5ea89bd84eec1b760fd20e859f 344023 tur/binary-aarch64/Packages
+ 9b74f560cc92f05e3bd0d6897a3003e00271929c6bbbb25bbe598db3be0150e0d1ab8b122cc974e5e807369c8366b5c165fc3717a3aeda6d7e3d03c04e351b35 113062 tur/binary-aarch64/Packages.gz
  c3e1e1f0801d28df6e470fa2604d1277ccfa593be3802ea9adb145763971728fbc51a6f6cd5633d53457a9930ad76f0675953d86201e038f4e9d3a75a674e644 323815 tur/binary-arm/Packages
  a1a40b2ed4310e4869f813e9d919cb39160fc5ba2396230c51483f6234d35f9af645f65f274e5a8d0fc49157609f4020dcdba6561a37e7549a0006d00f242038 106135 tur/binary-arm/Packages.gz
  a99df56771fb225664aa232a924aac0b68efd7b4658051490f0d3087e26dfa5784a31eb7e124bc676e1d54aed49e85d1effd99a2cb112d36bfe895e43b81f249 307967 tur/binary-i686/Packages
