@@ -1,0 +1,31 @@
+{
+  "package": "libxml2",
+  "version": "2.13.4-1",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/libxml2.so",
+    "lib/libxml2.so.2",
+    "lib/libxml2.so.2.13.4"
+  ],
+  "libraries": [
+    {
+      "soname": "libiconv.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "liblzma.so.5",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

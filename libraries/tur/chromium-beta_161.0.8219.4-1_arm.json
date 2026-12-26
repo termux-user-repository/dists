@@ -1,0 +1,197 @@
+{
+  "package": "chromium-beta",
+  "version": "161.0.8219.4-1",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "opt/chromium-beta/libEGL.so",
+    "opt/chromium-beta/libGLESv2.so",
+    "opt/chromium-beta/libVkICD_mock_icd.so",
+    "opt/chromium-beta/libffmpeg.so",
+    "opt/chromium-beta/libvk_swiftshader.so",
+    "opt/chromium-beta/libvulkan.so.1"
+  ],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXcomposite.so",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXdamage.so",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXext.so",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXfixes.so",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXrandr.so",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-shmem.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatk-1.0.so.0",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatk-bridge-2.0.so.0",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatspi.so.0",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcairo.so.2",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcups.so.2",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdbus-1.so",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libexpat.so.1",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfontconfig.so",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgbm.so",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgio-2.0.so.0",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libglib-2.0.so.0",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgobject-2.0.so.0",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnspr4.so",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnss3.so",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnssutil3.so",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpango-1.0.so.0",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsmime3.so",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb.so",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxkbcommon.so",
+      "paths": [
+        "opt/chromium-beta",
+        "lib"
+      ]
+    }
+  ]
+}

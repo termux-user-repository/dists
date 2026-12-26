@@ -1,0 +1,41 @@
+{
+  "package": "perl-net-ssleay",
+  "version": "1.94-3",
+  "architecture": "arm",
+  "component": "tur-on-device",
+  "provides": [
+    "lib/perl5/site_perl/5.44.0/arm-android/auto/Net/SSLeay/SSLeay.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-utimes.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcrypto.so.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libperl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libssl.so.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "package": "libcompiler-rt-16",
+  "version": "1:16.0.6-1",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "opt/libllvm-16/lib/clang/16/lib/linux/libclang_rt.asan-x86_64-android.so",
+    "opt/libllvm-16/lib/clang/16/lib/linux/libclang_rt.hwasan-x86_64-android.so",
+    "opt/libllvm-16/lib/clang/16/lib/linux/libclang_rt.hwasan_aliases-x86_64-android.so",
+    "opt/libllvm-16/lib/clang/16/lib/linux/libclang_rt.tsan-x86_64-android.so",
+    "opt/libllvm-16/lib/clang/16/lib/linux/libclang_rt.ubsan_minimal-x86_64-android.so",
+    "opt/libllvm-16/lib/clang/16/lib/linux/libclang_rt.ubsan_standalone-x86_64-android.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "opt/libllvm-16/lib/clang/16/lib/lib",
+        "lib"
+      ]
+    }
+  ]
+}

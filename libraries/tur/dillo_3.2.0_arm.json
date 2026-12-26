@@ -1,0 +1,63 @@
+{
+  "package": "dillo",
+  "version": "3.2.0",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcrypto.so.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfltk.so.1.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libiconv.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libjpeg.so.8",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpng16.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libssl.so.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

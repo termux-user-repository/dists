@@ -1,0 +1,23 @@
+{
+  "package": "python-is-python3.11",
+  "version": "3.11.18",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/libpython3.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.11.so.1.0",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

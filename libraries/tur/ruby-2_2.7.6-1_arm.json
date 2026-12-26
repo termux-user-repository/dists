@@ -1,0 +1,181 @@
+{
+  "package": "ruby-2",
+  "version": "2.7.6-1",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "lib/libruby.so.2.7",
+    "lib/libruby.so.2.7.6",
+    "lib/ruby/2.7.0/arm-linux-androideabi/bigdecimal.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/cgi/escape.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/continuation.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/coverage.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/date_core.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/dbm.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/digest.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/digest/bubblebabble.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/digest/md5.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/digest/rmd160.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/digest/sha1.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/digest/sha2.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/big5.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/cesu_8.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/cp949.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/emacs_mule.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/encdb.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/euc_jp.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/euc_kr.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/euc_tw.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/gb18030.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/gb2312.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/gbk.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/iso_8859_1.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/iso_8859_10.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/iso_8859_11.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/iso_8859_13.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/iso_8859_14.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/iso_8859_15.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/iso_8859_16.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/iso_8859_2.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/iso_8859_3.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/iso_8859_4.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/iso_8859_5.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/iso_8859_6.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/iso_8859_7.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/iso_8859_8.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/iso_8859_9.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/koi8_r.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/koi8_u.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/shift_jis.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/trans/big5.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/trans/cesu_8.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/trans/chinese.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/trans/ebcdic.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/trans/emoji.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/trans/emoji_iso2022_kddi.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/trans/emoji_sjis_docomo.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/trans/emoji_sjis_kddi.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/trans/emoji_sjis_softbank.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/trans/escape.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/trans/gb18030.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/trans/gbk.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/trans/iso2022.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/trans/japanese.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/trans/japanese_euc.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/trans/japanese_sjis.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/trans/korean.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/trans/single_byte.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/trans/transdb.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/trans/utf8_mac.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/trans/utf_16_32.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/utf_16be.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/utf_16le.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/utf_32be.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/utf_32le.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/windows_1250.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/windows_1251.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/windows_1252.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/windows_1253.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/windows_1254.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/windows_1257.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/enc/windows_31j.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/etc.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/fcntl.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/fiber.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/fiddle.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/io/console.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/io/nonblock.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/io/wait.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/json/ext/generator.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/json/ext/parser.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/monitor.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/nkf.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/objspace.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/openssl.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/pathname.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/psych.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/pty.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/racc/cparse.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/rbconfig/sizeof.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/readline.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/ripper.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/sdbm.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/socket.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/stringio.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/strscan.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/syslog.so",
+    "lib/ruby/2.7.0/arm-linux-androideabi/zlib.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib",
+        "lib/openssl-1.1"
+      ]
+    },
+    {
+      "soname": "libcrypto.so.1.1",
+      "paths": [
+        "lib",
+        "lib/openssl-1.1"
+      ]
+    },
+    {
+      "soname": "libffi.so",
+      "paths": [
+        "lib",
+        "lib/openssl-1.1"
+      ]
+    },
+    {
+      "soname": "libgdbm.so",
+      "paths": [
+        "lib",
+        "lib/openssl-1.1"
+      ]
+    },
+    {
+      "soname": "libgdbm_compat.so",
+      "paths": [
+        "lib",
+        "lib/openssl-1.1"
+      ]
+    },
+    {
+      "soname": "libgmp.so",
+      "paths": [
+        "lib",
+        "lib/openssl-1.1"
+      ]
+    },
+    {
+      "soname": "libreadline.so.8",
+      "paths": [
+        "lib",
+        "lib/openssl-1.1"
+      ]
+    },
+    {
+      "soname": "libssl.so.1.1",
+      "paths": [
+        "lib",
+        "lib/openssl-1.1"
+      ]
+    },
+    {
+      "soname": "libyaml-0.so",
+      "paths": [
+        "lib",
+        "lib/openssl-1.1"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib",
+        "lib/openssl-1.1"
+      ]
+    }
+  ]
+}

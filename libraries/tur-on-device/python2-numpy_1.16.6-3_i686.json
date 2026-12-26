@@ -1,0 +1,39 @@
+{
+  "package": "python2-numpy",
+  "version": "1.16.6-3",
+  "architecture": "i686",
+  "component": "tur-on-device",
+  "provides": [
+    "lib/python2.7/site-packages/numpy/core/_dummy.so",
+    "lib/python2.7/site-packages/numpy/core/_multiarray_tests.so",
+    "lib/python2.7/site-packages/numpy/core/_multiarray_umath.so",
+    "lib/python2.7/site-packages/numpy/core/_operand_flag_tests.so",
+    "lib/python2.7/site-packages/numpy/core/_rational_tests.so",
+    "lib/python2.7/site-packages/numpy/core/_struct_ufunc_tests.so",
+    "lib/python2.7/site-packages/numpy/core/_umath_tests.so",
+    "lib/python2.7/site-packages/numpy/fft/fftpack_lite.so",
+    "lib/python2.7/site-packages/numpy/linalg/_umath_linalg.so",
+    "lib/python2.7/site-packages/numpy/linalg/lapack_lite.so",
+    "lib/python2.7/site-packages/numpy/random/mtrand.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopenblas.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython2.7.so.1.0",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

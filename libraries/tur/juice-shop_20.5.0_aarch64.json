@@ -1,0 +1,15 @@
+{
+  "package": "juice-shop",
+  "version": "20.5.0",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

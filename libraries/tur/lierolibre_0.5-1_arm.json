@@ -1,0 +1,45 @@
+{
+  "package": "lierolibre",
+  "version": "0.5-1",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libSDL.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL_mixer-1.2.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libboost_program_options.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libconfig++.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

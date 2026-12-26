@@ -1,0 +1,44 @@
+{
+  "package": "liborcus",
+  "version": "0.21.0-1",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [
+    "lib/liborcus-0.21.so",
+    "lib/liborcus-mso-0.21.so",
+    "lib/liborcus-parser-0.21.so",
+    "lib/liborcus-spreadsheet-model-0.21.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libboost_iostreams.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libboost_program_options.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libixion-0.20.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

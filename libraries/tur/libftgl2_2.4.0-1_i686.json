@@ -1,0 +1,37 @@
+{
+  "package": "libftgl2",
+  "version": "2.4.0-1",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "lib/libftgl.so",
+    "lib/libftgl.so.2",
+    "lib/libftgl.so.2.4.0"
+  ],
+  "libraries": [
+    {
+      "soname": "libGL.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libGLU.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfreetype.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

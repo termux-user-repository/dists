@@ -1,0 +1,88 @@
+{
+  "package": "rustc-nightly",
+  "version": "1.100.0-2026.08.24-nightly-0",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "opt/rust-nightly/lib/libdarling_macro-f60a2272e7b0967c.so",
+    "opt/rust-nightly/lib/libderive_setters-515f44e919a8e4fa.so",
+    "opt/rust-nightly/lib/libderive_where-bc6a60b2fb283e2e.so",
+    "opt/rust-nightly/lib/libdisplaydoc-16e4790b166de956.so",
+    "opt/rust-nightly/lib/libproc_macro_hack-984278ba21e24c85.so",
+    "opt/rust-nightly/lib/libref_cast_impl-8894b1ae65c78097.so",
+    "opt/rust-nightly/lib/librustc_driver-bd9222b6029de62a.so",
+    "opt/rust-nightly/lib/librustc_index_macros-830865bb5840b997.so",
+    "opt/rust-nightly/lib/librustc_macros-e4ac52a8dcd7f083.so",
+    "opt/rust-nightly/lib/librustc_type_ir_macros-242bd4bbda066624.so",
+    "opt/rust-nightly/lib/libschemars_derive-46b9a74bef35ae13.so",
+    "opt/rust-nightly/lib/libserde_derive-14710185f9b183af.so",
+    "opt/rust-nightly/lib/libstd-1c00b226969f2f27.so",
+    "opt/rust-nightly/lib/libthiserror_impl-10df13b50affbe21.so",
+    "opt/rust-nightly/lib/libtracing_attributes-ba55162de284cd3f.so",
+    "opt/rust-nightly/lib/libunic_langid_macros_impl-392e510f42bccc6a.so",
+    "opt/rust-nightly/lib/libyoke_derive-0926d7eb544f9562.so",
+    "opt/rust-nightly/lib/libzerofrom_derive-abb6e170a3db3709.so",
+    "opt/rust-nightly/lib/libzerovec_derive-c94b9e59c09f4bce.so",
+    "opt/rust-nightly/lib/rustlib/i686-linux-android/lib/libdarling_macro-f60a2272e7b0967c.so",
+    "opt/rust-nightly/lib/rustlib/i686-linux-android/lib/libderive_setters-515f44e919a8e4fa.so",
+    "opt/rust-nightly/lib/rustlib/i686-linux-android/lib/libderive_where-bc6a60b2fb283e2e.so",
+    "opt/rust-nightly/lib/rustlib/i686-linux-android/lib/libdisplaydoc-16e4790b166de956.so",
+    "opt/rust-nightly/lib/rustlib/i686-linux-android/lib/libproc_macro_hack-984278ba21e24c85.so",
+    "opt/rust-nightly/lib/rustlib/i686-linux-android/lib/libref_cast_impl-8894b1ae65c78097.so",
+    "opt/rust-nightly/lib/rustlib/i686-linux-android/lib/librustc_driver-bd9222b6029de62a.so",
+    "opt/rust-nightly/lib/rustlib/i686-linux-android/lib/librustc_index_macros-830865bb5840b997.so",
+    "opt/rust-nightly/lib/rustlib/i686-linux-android/lib/librustc_macros-e4ac52a8dcd7f083.so",
+    "opt/rust-nightly/lib/rustlib/i686-linux-android/lib/librustc_type_ir_macros-242bd4bbda066624.so",
+    "opt/rust-nightly/lib/rustlib/i686-linux-android/lib/libschemars_derive-46b9a74bef35ae13.so",
+    "opt/rust-nightly/lib/rustlib/i686-linux-android/lib/libserde_derive-14710185f9b183af.so",
+    "opt/rust-nightly/lib/rustlib/i686-linux-android/lib/libthiserror_impl-10df13b50affbe21.so",
+    "opt/rust-nightly/lib/rustlib/i686-linux-android/lib/libtracing_attributes-ba55162de284cd3f.so",
+    "opt/rust-nightly/lib/rustlib/i686-linux-android/lib/libunic_langid_macros_impl-392e510f42bccc6a.so",
+    "opt/rust-nightly/lib/rustlib/i686-linux-android/lib/libyoke_derive-0926d7eb544f9562.so",
+    "opt/rust-nightly/lib/rustlib/i686-linux-android/lib/libzerofrom_derive-abb6e170a3db3709.so",
+    "opt/rust-nightly/lib/rustlib/i686-linux-android/lib/libzerovec_derive-c94b9e59c09f4bce.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libLLVM.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-execinfo.so",
+      "paths": [
+        "opt/rust-nightly/lib/rustlib/i686-linux-android/lib",
+        "opt/rust-nightly/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcrypto.so.3",
+      "paths": [
+        "opt/rust-nightly/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libssl.so.3",
+      "paths": [
+        "opt/rust-nightly/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "opt/rust-nightly/lib",
+        "lib"
+      ]
+    }
+  ]
+}

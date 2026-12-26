@@ -1,0 +1,110 @@
+{
+  "package": "wine-devel",
+  "version": "12.0~rc3",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "opt/wine-devel/lib/wine/i386-unix/avicap32.so",
+    "opt/wine-devel/lib/wine/i386-unix/crypt32.so",
+    "opt/wine-devel/lib/wine/i386-unix/ctapi32.so",
+    "opt/wine-devel/lib/wine/i386-unix/dnsapi.so",
+    "opt/wine-devel/lib/wine/i386-unix/dwrite.so",
+    "opt/wine-devel/lib/wine/i386-unix/kerberos.so",
+    "opt/wine-devel/lib/wine/i386-unix/localspl.so",
+    "opt/wine-devel/lib/wine/i386-unix/mountmgr.so",
+    "opt/wine-devel/lib/wine/i386-unix/msv1_0.so",
+    "opt/wine-devel/lib/wine/i386-unix/netapi32.so",
+    "opt/wine-devel/lib/wine/i386-unix/nsiproxy.so",
+    "opt/wine-devel/lib/wine/i386-unix/ntdll.so",
+    "opt/wine-devel/lib/wine/i386-unix/odbc32.so",
+    "opt/wine-devel/lib/wine/i386-unix/opengl32.so",
+    "opt/wine-devel/lib/wine/i386-unix/qcap.so",
+    "opt/wine-devel/lib/wine/i386-unix/secur32.so",
+    "opt/wine-devel/lib/wine/i386-unix/win32u.so",
+    "opt/wine-devel/lib/wine/i386-unix/winebth.so",
+    "opt/wine-devel/lib/wine/i386-unix/winebus.so",
+    "opt/wine-devel/lib/wine/i386-unix/wined3d.so",
+    "opt/wine-devel/lib/wine/i386-unix/winedmo.so",
+    "opt/wine-devel/lib/wine/i386-unix/wineps.so",
+    "opt/wine-devel/lib/wine/i386-unix/winepulse.so",
+    "opt/wine-devel/lib/wine/i386-unix/winevulkan.so",
+    "opt/wine-devel/lib/wine/i386-unix/winewayland.so",
+    "opt/wine-devel/lib/wine/i386-unix/winex11.so",
+    "opt/wine-devel/lib/wine/i386-unix/winspool.so",
+    "opt/wine-devel/lib/wine/i386-unix/ws2_32.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXext.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-spawn.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcom_err.so.3",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgssapi_krb5.so.2",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libk5crypto.so.3",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libkrb5.so.3",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpulse.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwayland-client.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwayland-egl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxkbcommon.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxkbregistry.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

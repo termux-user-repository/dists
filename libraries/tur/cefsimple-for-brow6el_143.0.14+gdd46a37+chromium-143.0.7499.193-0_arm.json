@@ -1,0 +1,30 @@
+{
+  "package": "cefsimple-for-brow6el",
+  "version": "143.0.14+gdd46a37+chromium-143.0.7499.193-0",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcef.so",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    }
+  ]
+}

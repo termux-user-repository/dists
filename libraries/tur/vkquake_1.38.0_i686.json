@@ -1,0 +1,57 @@
+{
+  "package": "vkquake",
+  "version": "1.38.0",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libFLAC.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL3.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-execinfo.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcurl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libmpg123.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopusfile.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libvorbisfile.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libvulkan.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

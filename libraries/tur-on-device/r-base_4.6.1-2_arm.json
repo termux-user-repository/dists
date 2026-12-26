@@ -1,0 +1,109 @@
+{
+  "package": "r-base",
+  "version": "4.6.1-2",
+  "architecture": "arm",
+  "component": "tur-on-device",
+  "provides": [
+    "lib/R/lib/libR.so",
+    "lib/R/lib/libRblas.so",
+    "lib/R/lib/libRlapack.so",
+    "lib/R/library/KernSmooth/libs/KernSmooth.so",
+    "lib/R/library/MASS/libs/MASS.so",
+    "lib/R/library/Matrix/libs/Matrix.so",
+    "lib/R/library/class/libs/class.so",
+    "lib/R/library/cluster/libs/cluster.so",
+    "lib/R/library/foreign/libs/foreign.so",
+    "lib/R/library/grDevices/libs/grDevices.so",
+    "lib/R/library/graphics/libs/graphics.so",
+    "lib/R/library/grid/libs/grid.so",
+    "lib/R/library/lattice/libs/lattice.so",
+    "lib/R/library/methods/libs/methods.so",
+    "lib/R/library/mgcv/libs/mgcv.so",
+    "lib/R/library/nlme/libs/nlme.so",
+    "lib/R/library/nnet/libs/nnet.so",
+    "lib/R/library/parallel/libs/parallel.so",
+    "lib/R/library/rpart/libs/rpart.so",
+    "lib/R/library/spatial/libs/spatial.so",
+    "lib/R/library/splines/libs/splines.so",
+    "lib/R/library/stats/libs/stats.so",
+    "lib/R/library/survival/libs/survival.so",
+    "lib/R/library/tools/libs/tools.so",
+    "lib/R/library/utils/libs/utils.so",
+    "lib/R/modules/internet.so",
+    "lib/R/modules/lapack.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-glob.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libbz2.so.1.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcurl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdeflate.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libiconv.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libicui18n.so.79",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libicuuc.so.79",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "liblzma.so.5",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpcre2-8.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libreadline.so.8",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libzstd.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

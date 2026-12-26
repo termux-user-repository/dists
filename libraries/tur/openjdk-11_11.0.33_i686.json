@@ -1,0 +1,92 @@
+{
+  "package": "openjdk-11",
+  "version": "11.0.33",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "lib/jvm/java-11-openjdk/lib/jli/libjli.so",
+    "lib/jvm/java-11-openjdk/lib/libattach.so",
+    "lib/jvm/java-11-openjdk/lib/libawt.so",
+    "lib/jvm/java-11-openjdk/lib/libawt_headless.so",
+    "lib/jvm/java-11-openjdk/lib/libdt_socket.so",
+    "lib/jvm/java-11-openjdk/lib/libextnet.so",
+    "lib/jvm/java-11-openjdk/lib/libinstrument.so",
+    "lib/jvm/java-11-openjdk/lib/libj2gss.so",
+    "lib/jvm/java-11-openjdk/lib/libj2pcsc.so",
+    "lib/jvm/java-11-openjdk/lib/libj2pkcs11.so",
+    "lib/jvm/java-11-openjdk/lib/libjaas.so",
+    "lib/jvm/java-11-openjdk/lib/libjava.so",
+    "lib/jvm/java-11-openjdk/lib/libjavajpeg.so",
+    "lib/jvm/java-11-openjdk/lib/libjdwp.so",
+    "lib/jvm/java-11-openjdk/lib/libjimage.so",
+    "lib/jvm/java-11-openjdk/lib/libjsig.so",
+    "lib/jvm/java-11-openjdk/lib/libjsound.so",
+    "lib/jvm/java-11-openjdk/lib/liblcms.so",
+    "lib/jvm/java-11-openjdk/lib/libmanagement.so",
+    "lib/jvm/java-11-openjdk/lib/libmanagement_agent.so",
+    "lib/jvm/java-11-openjdk/lib/libmanagement_ext.so",
+    "lib/jvm/java-11-openjdk/lib/libmlib_image.so",
+    "lib/jvm/java-11-openjdk/lib/libnet.so",
+    "lib/jvm/java-11-openjdk/lib/libnio.so",
+    "lib/jvm/java-11-openjdk/lib/libprefs.so",
+    "lib/jvm/java-11-openjdk/lib/librmi.so",
+    "lib/jvm/java-11-openjdk/lib/libsctp.so",
+    "lib/jvm/java-11-openjdk/lib/libsunec.so",
+    "lib/jvm/java-11-openjdk/lib/libunpack.so",
+    "lib/jvm/java-11-openjdk/lib/libverify.so",
+    "lib/jvm/java-11-openjdk/lib/libzip.so",
+    "lib/jvm/java-11-openjdk/lib/server/libjsig.so",
+    "lib/jvm/java-11-openjdk/lib/server/libjvm.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-shmem.so",
+      "paths": [
+        "lib/jvm/java-11-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-spawn.so",
+      "paths": [
+        "lib/jvm/java-11-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libasound.so",
+      "paths": [
+        "lib/jvm/java-11-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libiconv.so",
+      "paths": [
+        "lib/jvm/java-11-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libjpeg.so.8",
+      "paths": [
+        "lib/jvm/java-11-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "liblcms2.so",
+      "paths": [
+        "lib/jvm/java-11-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib/jvm/java-11-openjdk/lib",
+        "lib"
+      ]
+    }
+  ]
+}

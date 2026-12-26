@@ -1,0 +1,69 @@
+{
+  "package": "trigger-rally",
+  "version": "0.6.6.1-11",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libGL.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libGLEW.so.2.3",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libGLU.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL2-2.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL2_image-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libalut.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopenal.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libphysfs.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtinyxml2.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

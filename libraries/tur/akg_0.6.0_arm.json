@@ -1,0 +1,15 @@
+{
+  "package": "akg",
+  "version": "0.6.0",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "liblzma.so.5",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

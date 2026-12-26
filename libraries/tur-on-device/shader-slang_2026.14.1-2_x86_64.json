@@ -1,0 +1,40 @@
+{
+  "package": "shader-slang",
+  "version": "2026.14.1-2",
+  "architecture": "x86_64",
+  "component": "tur-on-device",
+  "provides": [
+    "lib/libslang-compiler.so",
+    "lib/libslang-compiler.so.0.2026.14.1",
+    "lib/libslang-glsl-module-2026.14.1.so",
+    "lib/libslang-glslang-2026.14.1.so",
+    "lib/libslang-rt.so",
+    "lib/libslang-rt.so.0.2026.14.1"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-spawn.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libglslang.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "liblz4.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

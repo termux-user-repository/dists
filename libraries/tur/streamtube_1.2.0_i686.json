@@ -1,0 +1,27 @@
+{
+  "package": "streamtube",
+  "version": "1.2.0",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libxcb.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxkbcommon-x11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxkbcommon.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

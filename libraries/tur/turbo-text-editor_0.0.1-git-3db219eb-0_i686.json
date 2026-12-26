@@ -1,0 +1,27 @@
+{
+  "package": "turbo-text-editor",
+  "version": "0.0.1-git-3db219eb-0",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libncursesw.so.6",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

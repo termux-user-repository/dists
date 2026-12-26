@@ -1,0 +1,27 @@
+{
+  "package": "tarix",
+  "version": "1.0.9-p20181129-0",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libfuse.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libglib-2.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

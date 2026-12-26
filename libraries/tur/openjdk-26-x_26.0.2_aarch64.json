@@ -1,0 +1,112 @@
+{
+  "package": "openjdk-26-x",
+  "version": "26.0.2",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [
+    "lib/jvm/java-26-openjdk/lib/libawt_xawt.so",
+    "lib/jvm/java-26-openjdk/lib/libfontmanager.so",
+    "lib/jvm/java-26-openjdk/lib/libjawt.so",
+    "lib/jvm/java-26-openjdk/lib/libsplashscreen.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib/jvm/java-26-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXext.so",
+      "paths": [
+        "lib/jvm/java-26-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXi.so",
+      "paths": [
+        "lib/jvm/java-26-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXrender.so",
+      "paths": [
+        "lib/jvm/java-26-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXtst.so",
+      "paths": [
+        "lib/jvm/java-26-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-shmem.so",
+      "paths": [
+        "lib/jvm/java-26-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libawt.so",
+      "paths": [
+        "lib/jvm/java-26-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfreetype.so",
+      "paths": [
+        "lib/jvm/java-26-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgif.so.7",
+      "paths": [
+        "lib/jvm/java-26-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libiconv.so",
+      "paths": [
+        "lib/jvm/java-26-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libjava.so",
+      "paths": [
+        "lib/jvm/java-26-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libjpeg.so.8",
+      "paths": [
+        "lib/jvm/java-26-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libjvm.so",
+      "paths": [
+        "lib/jvm/java-26-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpng16.so",
+      "paths": [
+        "lib/jvm/java-26-openjdk/lib",
+        "lib"
+      ]
+    }
+  ]
+}

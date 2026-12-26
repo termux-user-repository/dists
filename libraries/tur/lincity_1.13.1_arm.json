@@ -1,0 +1,21 @@
+{
+  "package": "lincity",
+  "version": "1.13.1",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpng16.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

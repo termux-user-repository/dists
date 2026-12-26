@@ -1,0 +1,75 @@
+{
+  "package": "warmux",
+  "version": "11.04.1",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libSDL.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL_gfx.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL_image-1.2.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL_mixer-1.2.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL_net-1.2.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL_ttf-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcurl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpng16.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxml2.so.16",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

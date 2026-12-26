@@ -1,0 +1,15 @@
+{
+  "package": "bosh",
+  "version": "2024-03-21-2",
+  "architecture": "arm",
+  "component": "tur-on-device",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libacl.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

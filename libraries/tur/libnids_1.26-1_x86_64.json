@@ -1,0 +1,36 @@
+{
+  "package": "libnids",
+  "version": "1.26-1",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/libnids.so",
+    "lib/libnids.so.1.26"
+  ],
+  "libraries": [
+    {
+      "soname": "libglib-2.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgthread-2.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnet.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpcap.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

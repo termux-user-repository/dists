@@ -1,0 +1,17 @@
+{
+  "package": "python-tiktoken",
+  "version": "0.14.0",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "lib/python3.14/site-packages/tiktoken/_tiktoken.cpython-314-arm-linux-androideabi.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libpython3.14.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

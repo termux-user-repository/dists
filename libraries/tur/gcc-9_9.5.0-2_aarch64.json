@@ -1,0 +1,49 @@
+{
+  "package": "gcc-9",
+  "version": "9.5.0-2",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [
+    "libexec/gcc/aarch64-linux-android/9.5.0/liblto_plugin.so",
+    "libexec/gcc/aarch64-linux-android/9.5.0/liblto_plugin.so.0",
+    "libexec/gcc/aarch64-linux-android/9.5.0/liblto_plugin.so.0.0.0"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgmp.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libisl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libmpc.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libmpfr.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

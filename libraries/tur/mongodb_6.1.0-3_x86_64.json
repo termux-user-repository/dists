@@ -1,0 +1,57 @@
+{
+  "package": "mongodb",
+  "version": "6.1.0-3",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcrypto.so.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcurl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libssl.so.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libstemmer.so.3",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libyaml-cpp.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libzstd.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

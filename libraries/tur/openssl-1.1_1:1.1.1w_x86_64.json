@@ -1,0 +1,14 @@
+{
+  "package": "openssl-1.1",
+  "version": "1:1.1.1w",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/openssl-1.1/engines-1.1/capi.so",
+    "lib/openssl-1.1/libcrypto.so",
+    "lib/openssl-1.1/libcrypto.so.1.1",
+    "lib/openssl-1.1/libssl.so",
+    "lib/openssl-1.1/libssl.so.1.1"
+  ],
+  "libraries": []
+}

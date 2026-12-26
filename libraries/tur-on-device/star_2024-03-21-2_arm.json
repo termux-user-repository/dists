@@ -1,0 +1,27 @@
+{
+  "package": "star",
+  "version": "2024-03-21-2",
+  "architecture": "arm",
+  "component": "tur-on-device",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libacl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcap.so.2",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libiconv.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

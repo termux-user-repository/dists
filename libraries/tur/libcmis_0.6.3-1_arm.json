@@ -1,0 +1,36 @@
+{
+  "package": "libcmis",
+  "version": "0.6.3-1",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "lib/libcmis-0.6.so",
+    "lib/libcmis-c-0.6.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libboost_program_options.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcurl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxml2.so.16",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

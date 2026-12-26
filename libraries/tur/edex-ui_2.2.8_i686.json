@@ -1,0 +1,243 @@
+{
+  "package": "edex-ui",
+  "version": "2.2.8",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "lib/edex-ui/libEGL.so",
+    "lib/edex-ui/libGLESv2.so",
+    "lib/edex-ui/libffmpeg.so",
+    "lib/edex-ui/libvk_swiftshader.so",
+    "lib/edex-ui/libvulkan.so.1"
+  ],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXcomposite.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXdamage.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXext.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXfixes.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXrandr.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-shmem.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatk-1.0.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatk-bridge-2.0.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatspi.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcairo.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcups.so.2",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdbus-1.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdrm.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libexpat.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfontconfig.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfreetype.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgbm.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgdk-3.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgdk_pixbuf-2.0.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgio-2.0.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libglib-2.0.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgobject-2.0.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgtk-3.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnspr4.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnss3.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnssutil3.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpango-1.0.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsmime3.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxkbcommon.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxshmfence.so",
+      "paths": [
+        "lib/edex-ui",
+        "lib"
+      ]
+    }
+  ]
+}

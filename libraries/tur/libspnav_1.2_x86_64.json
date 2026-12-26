@@ -1,0 +1,19 @@
+{
+  "package": "libspnav",
+  "version": "1.2",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/libspnav.so",
+    "lib/libspnav.so.0",
+    "lib/libspnav.so.0.4"
+  ],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

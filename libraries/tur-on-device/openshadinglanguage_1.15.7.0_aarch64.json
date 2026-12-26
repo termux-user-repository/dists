@@ -1,0 +1,84 @@
+{
+  "package": "openshadinglanguage",
+  "version": "1.15.7.0",
+  "architecture": "aarch64",
+  "component": "tur-on-device",
+  "provides": [
+    "lib/liboslcomp.so",
+    "lib/liboslcomp.so.1.15",
+    "lib/liboslcomp.so.1.15.7",
+    "lib/liboslexec.so",
+    "lib/liboslexec.so.1.15",
+    "lib/liboslexec.so.1.15.7",
+    "lib/liboslnoise.so",
+    "lib/liboslnoise.so.1.15",
+    "lib/liboslnoise.so.1.15.7",
+    "lib/liboslquery.so",
+    "lib/liboslquery.so.1.15",
+    "lib/liboslquery.so.1.15.7",
+    "lib/osl.imageio.so",
+    "lib/python3.14/site-packages/oslquery/oslquery.cpython-314-aarch64-linux-android.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libLLVM.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libOpenImageIO.so.3.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libOpenImageIO_Util.so.3.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libQt6Core.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libQt6Gui.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libQt6Widgets.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libclang-cpp.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpugixml.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.14.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

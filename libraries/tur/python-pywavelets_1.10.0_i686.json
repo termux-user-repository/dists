@@ -1,0 +1,20 @@
+{
+  "package": "python-pywavelets",
+  "version": "1.10.0",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "lib/python3.14/site-packages/pywt/_extensions/_cwt.cpython-314-i686-linux-android.so",
+    "lib/python3.14/site-packages/pywt/_extensions/_dwt.cpython-314-i686-linux-android.so",
+    "lib/python3.14/site-packages/pywt/_extensions/_pywt.cpython-314-i686-linux-android.so",
+    "lib/python3.14/site-packages/pywt/_extensions/_swt.cpython-314-i686-linux-android.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libpython3.14.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

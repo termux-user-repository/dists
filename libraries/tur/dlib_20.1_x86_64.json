@@ -1,0 +1,71 @@
+{
+  "package": "dlib",
+  "version": "20.1",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/python3.14/site-packages/_dlib_pybind11.cpython-314-x86_64-linux-android.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgif.so.7",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libjpeg.so.8",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libjxl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libjxl_threads.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopenblas.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpng16.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.14.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwebp.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

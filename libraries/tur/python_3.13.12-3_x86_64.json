@@ -1,0 +1,178 @@
+{
+  "package": "python",
+  "version": "3.13.12-3",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/libpython3.13.so",
+    "lib/libpython3.so",
+    "lib/python3.13/lib-dynload/_asyncio.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_bisect.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_blake2.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_bz2.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_codecs_cn.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_codecs_hk.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_codecs_iso2022.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_codecs_jp.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_codecs_kr.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_codecs_tw.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_contextvars.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_csv.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_ctypes.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_ctypes_test.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_curses.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_curses_panel.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_datetime.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_dbm.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_decimal.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_elementtree.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_gdbm.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_hashlib.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_heapq.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_interpchannels.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_interpqueues.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_interpreters.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_json.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_lsprof.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_lzma.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_md5.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_multibytecodec.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_multiprocessing.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_opcode.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_pickle.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_posixshmem.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_posixsubprocess.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_queue.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_random.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_sha1.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_sha2.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_sha3.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_socket.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_sqlite3.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_ssl.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_statistics.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_struct.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_testbuffer.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_testcapi.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_testclinic.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_testclinic_limited.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_testexternalinspection.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_testimportmultiple.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_testinternalcapi.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_testlimitedcapi.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_testmultiphase.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_testsinglephase.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_xxtestfuzz.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/_zoneinfo.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/array.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/binascii.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/cmath.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/fcntl.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/grp.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/math.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/mmap.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/pyexpat.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/readline.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/resource.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/select.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/syslog.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/termios.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/unicodedata.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/xxlimited.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/xxlimited_35.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/xxsubtype.cpython-313-x86_64-linux-android.so",
+    "lib/python3.13/lib-dynload/zlib.cpython-313-x86_64-linux-android.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-posix-semaphore.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libbz2.so.1.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcrypto.so.3",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libexpat.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libffi.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgdbm.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgdbm_compat.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "liblzma.so.5",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libncursesw.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpanelw.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libreadline.so.8",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsqlite3.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libssl.so.3",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

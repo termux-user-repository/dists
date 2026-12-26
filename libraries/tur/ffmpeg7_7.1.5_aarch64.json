@@ -1,0 +1,230 @@
+{
+  "package": "ffmpeg7",
+  "version": "7.1.5",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [
+    "opt/ffmpeg7/lib/libavcodec.so",
+    "opt/ffmpeg7/lib/libavcodec.so.61",
+    "opt/ffmpeg7/lib/libavcodec.so.61.19.101",
+    "opt/ffmpeg7/lib/libavdevice.so",
+    "opt/ffmpeg7/lib/libavdevice.so.61",
+    "opt/ffmpeg7/lib/libavdevice.so.61.3.100",
+    "opt/ffmpeg7/lib/libavfilter.so",
+    "opt/ffmpeg7/lib/libavfilter.so.10",
+    "opt/ffmpeg7/lib/libavfilter.so.10.5.100",
+    "opt/ffmpeg7/lib/libavformat.so",
+    "opt/ffmpeg7/lib/libavformat.so.61",
+    "opt/ffmpeg7/lib/libavformat.so.61.7.103",
+    "opt/ffmpeg7/lib/libavutil.so",
+    "opt/ffmpeg7/lib/libavutil.so.59",
+    "opt/ffmpeg7/lib/libavutil.so.59.39.100",
+    "opt/ffmpeg7/lib/libpostproc.so",
+    "opt/ffmpeg7/lib/libpostproc.so.58",
+    "opt/ffmpeg7/lib/libpostproc.so.58.3.100",
+    "opt/ffmpeg7/lib/libswresample.so",
+    "opt/ffmpeg7/lib/libswresample.so.5",
+    "opt/ffmpeg7/lib/libswresample.so.5.3.100",
+    "opt/ffmpeg7/lib/libswscale.so",
+    "opt/ffmpeg7/lib/libswscale.so.8",
+    "opt/ffmpeg7/lib/libswscale.so.8.3.100"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-glob.so",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libaom.so",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libass.so",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libbluray.so.3",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libbz2.so.1.0",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdav1d.so",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfreetype.so",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgme.so",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgnutls.so",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libiconv.so",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "liblzma.so.5",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libmp3lame.so",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopus.so",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "librav1e.so",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsoxr.so",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtheoradec.so",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtheoraenc.so",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libvidstab.so",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libvorbis.so",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libvorbisenc.so",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libvpx.so.12",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwebp.so",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwebpmux.so",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libx264.so.164",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libx265.so",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxml2.so.16",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxvidcore.so.4",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "opt/ffmpeg7/lib",
+        "lib"
+      ]
+    }
+  ]
+}

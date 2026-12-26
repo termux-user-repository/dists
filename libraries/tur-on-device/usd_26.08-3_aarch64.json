@@ -1,0 +1,203 @@
+{
+  "package": "usd",
+  "version": "26.08-3",
+  "architecture": "aarch64",
+  "component": "tur-on-device",
+  "provides": [
+    "lib/libusd_ms.so",
+    "lib/python3.14/site-packages/pxr/Ar/_ar.so",
+    "lib/python3.14/site-packages/pxr/CameraUtil/_cameraUtil.so",
+    "lib/python3.14/site-packages/pxr/ExecIr/_execIr.so",
+    "lib/python3.14/site-packages/pxr/GeomUtil/_geomUtil.so",
+    "lib/python3.14/site-packages/pxr/Gf/_gf.so",
+    "lib/python3.14/site-packages/pxr/Glf/_glf.so",
+    "lib/python3.14/site-packages/pxr/Kind/_kind.so",
+    "lib/python3.14/site-packages/pxr/Pcp/_pcp.so",
+    "lib/python3.14/site-packages/pxr/Plug/_plug.so",
+    "lib/python3.14/site-packages/pxr/PxOsd/_pxOsd.so",
+    "lib/python3.14/site-packages/pxr/Sdf/_sdf.so",
+    "lib/python3.14/site-packages/pxr/Sdr/_sdr.so",
+    "lib/python3.14/site-packages/pxr/Tf/_tf.so",
+    "lib/python3.14/site-packages/pxr/Trace/_trace.so",
+    "lib/python3.14/site-packages/pxr/Ts/_ts.so",
+    "lib/python3.14/site-packages/pxr/Usd/_usd.so",
+    "lib/python3.14/site-packages/pxr/UsdAbc/_usdAbc.so",
+    "lib/python3.14/site-packages/pxr/UsdAppUtils/_usdAppUtils.so",
+    "lib/python3.14/site-packages/pxr/UsdBakeMtlx/_usdBakeMtlx.so",
+    "lib/python3.14/site-packages/pxr/UsdDraco/_usdDraco.so",
+    "lib/python3.14/site-packages/pxr/UsdGeom/_usdGeom.so",
+    "lib/python3.14/site-packages/pxr/UsdHydra/_usdHydra.so",
+    "lib/python3.14/site-packages/pxr/UsdImagingGL/_usdImagingGL.so",
+    "lib/python3.14/site-packages/pxr/UsdLod/_usdLod.so",
+    "lib/python3.14/site-packages/pxr/UsdLux/_usdLux.so",
+    "lib/python3.14/site-packages/pxr/UsdMedia/_usdMedia.so",
+    "lib/python3.14/site-packages/pxr/UsdMtlx/_usdMtlx.so",
+    "lib/python3.14/site-packages/pxr/UsdPhysics/_usdPhysics.so",
+    "lib/python3.14/site-packages/pxr/UsdProc/_usdProc.so",
+    "lib/python3.14/site-packages/pxr/UsdProfiles/_usdProfiles.so",
+    "lib/python3.14/site-packages/pxr/UsdRender/_usdRender.so",
+    "lib/python3.14/site-packages/pxr/UsdRi/_usdRi.so",
+    "lib/python3.14/site-packages/pxr/UsdSemantics/_usdSemantics.so",
+    "lib/python3.14/site-packages/pxr/UsdShade/_usdShade.so",
+    "lib/python3.14/site-packages/pxr/UsdSkel/_usdSkel.so",
+    "lib/python3.14/site-packages/pxr/UsdUI/_usdUI.so",
+    "lib/python3.14/site-packages/pxr/UsdUtils/_usdUtils.so",
+    "lib/python3.14/site-packages/pxr/UsdValidation/_usdValidation.so",
+    "lib/python3.14/site-packages/pxr/UsdVol/_usdVol.so",
+    "lib/python3.14/site-packages/pxr/Usdviewq/_usdviewq.so",
+    "lib/python3.14/site-packages/pxr/Vt/_vt.so",
+    "lib/python3.14/site-packages/pxr/Work/_work.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libAlembic.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libGL.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libImath-3_2.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libMaterialXCore.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libMaterialXFormat.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libMaterialXGenGlsl.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libMaterialXGenHw.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libMaterialXGenShader.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libMaterialXRender.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libMaterialXRenderGlsl.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libOpenColorIO.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libOpenImageIO.so.3.2",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libOpenImageIO_Util.so.3.2",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libPtex.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-glob.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdraco.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libembree4.so.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopenvdb.so.14.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libosdCPU.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libosdGPU.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "liboslquery.so.1.15",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.14.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtbb.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

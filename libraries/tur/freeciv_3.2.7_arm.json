@@ -1,0 +1,150 @@
+{
+  "package": "freeciv",
+  "version": "3.2.7",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "lib/libfreeciv-srv.so",
+    "lib/libfreeciv.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libSDL2-2.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL2_gfx-1.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL2_image-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL2_mixer-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL2_ttf-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libbz2.so.1.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcairo.so.2",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcurl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgdk-3.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgdk_pixbuf-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libglib-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgobject-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgtk-3.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libiconv.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libicuuc.so.79",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "liblua5.4.so.5.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "liblzma.so.5",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpango-1.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpangocairo-1.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libreadline.so.8",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsqlite3.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libzstd.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "package": "freedroidrpg",
+  "version": "1.0",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libGL.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libGLEW.so.2.2",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL_gfx.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL_image-1.2.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL_mixer-1.2.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpng16.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

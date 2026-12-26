@@ -1,0 +1,17 @@
+{
+  "package": "libnsl",
+  "version": "2.0.1-1",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "lib/libnsl.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libtirpc.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

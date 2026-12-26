@@ -1,0 +1,51 @@
+{
+  "package": "pingus",
+  "version": "0.8.0-2026.10.29-0",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libGL.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL2-2.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL2_image-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libmodplug.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopenal.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsigc-2.0.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

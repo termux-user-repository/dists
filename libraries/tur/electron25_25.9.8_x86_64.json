@@ -1,0 +1,214 @@
+{
+  "package": "electron25",
+  "version": "25.9.8",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/electron25/libEGL.so",
+    "lib/electron25/libGLESv2.so",
+    "lib/electron25/libffmpeg.so",
+    "lib/electron25/libvk_swiftshader.so",
+    "lib/electron25/libvulkan.so.1"
+  ],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXcomposite.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXdamage.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXext.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXfixes.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXrandr.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-shmem.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatk-1.0.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatk-bridge-2.0.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatspi.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcairo.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcups.so.2",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdbus-1.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdrm.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libexpat.so.1",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfontconfig.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgbm.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgio-2.0.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libglib-2.0.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgobject-2.0.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgtk-3.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnspr4.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnss3.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnssutil3.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpango-1.0.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsmime3.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxkbcommon.so",
+      "paths": [
+        "lib/electron25",
+        "lib"
+      ]
+    }
+  ]
+}

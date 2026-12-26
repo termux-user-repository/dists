@@ -1,0 +1,35 @@
+{
+  "package": "libpagemaker",
+  "version": "0.0.4-3",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/libpagemaker-0.0.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "librevenge-0.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "librevenge-generators-0.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "librevenge-stream-0.0.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

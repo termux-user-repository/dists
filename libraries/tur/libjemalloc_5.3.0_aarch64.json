@@ -1,0 +1,18 @@
+{
+  "package": "libjemalloc",
+  "version": "5.3.0",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [
+    "lib/libjemalloc.so",
+    "lib/libjemalloc.so.2"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

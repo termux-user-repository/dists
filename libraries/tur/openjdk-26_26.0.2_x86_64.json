@@ -1,0 +1,85 @@
+{
+  "package": "openjdk-26",
+  "version": "26.0.2",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/jvm/java-26-openjdk/lib/libattach.so",
+    "lib/jvm/java-26-openjdk/lib/libawt.so",
+    "lib/jvm/java-26-openjdk/lib/libawt_headless.so",
+    "lib/jvm/java-26-openjdk/lib/libdt_socket.so",
+    "lib/jvm/java-26-openjdk/lib/libextnet.so",
+    "lib/jvm/java-26-openjdk/lib/libinstrument.so",
+    "lib/jvm/java-26-openjdk/lib/libj2gss.so",
+    "lib/jvm/java-26-openjdk/lib/libj2pcsc.so",
+    "lib/jvm/java-26-openjdk/lib/libj2pkcs11.so",
+    "lib/jvm/java-26-openjdk/lib/libjaas.so",
+    "lib/jvm/java-26-openjdk/lib/libjava.so",
+    "lib/jvm/java-26-openjdk/lib/libjavajpeg.so",
+    "lib/jvm/java-26-openjdk/lib/libjdwp.so",
+    "lib/jvm/java-26-openjdk/lib/libjimage.so",
+    "lib/jvm/java-26-openjdk/lib/libjli.so",
+    "lib/jvm/java-26-openjdk/lib/libjsig.so",
+    "lib/jvm/java-26-openjdk/lib/libjsound.so",
+    "lib/jvm/java-26-openjdk/lib/libjsvml.so",
+    "lib/jvm/java-26-openjdk/lib/liblcms.so",
+    "lib/jvm/java-26-openjdk/lib/libmanagement.so",
+    "lib/jvm/java-26-openjdk/lib/libmanagement_agent.so",
+    "lib/jvm/java-26-openjdk/lib/libmanagement_ext.so",
+    "lib/jvm/java-26-openjdk/lib/libmlib_image.so",
+    "lib/jvm/java-26-openjdk/lib/libnet.so",
+    "lib/jvm/java-26-openjdk/lib/libnio.so",
+    "lib/jvm/java-26-openjdk/lib/libprefs.so",
+    "lib/jvm/java-26-openjdk/lib/librmi.so",
+    "lib/jvm/java-26-openjdk/lib/libsctp.so",
+    "lib/jvm/java-26-openjdk/lib/libsyslookup.so",
+    "lib/jvm/java-26-openjdk/lib/libverify.so",
+    "lib/jvm/java-26-openjdk/lib/libzip.so",
+    "lib/jvm/java-26-openjdk/lib/server/libjsig.so",
+    "lib/jvm/java-26-openjdk/lib/server/libjvm.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-spawn.so",
+      "paths": [
+        "lib/jvm/java-26-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libasound.so",
+      "paths": [
+        "lib/jvm/java-26-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libiconv.so",
+      "paths": [
+        "lib/jvm/java-26-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libjpeg.so.8",
+      "paths": [
+        "lib/jvm/java-26-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "liblcms2.so",
+      "paths": [
+        "lib/jvm/java-26-openjdk/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib/jvm/java-26-openjdk/lib",
+        "lib"
+      ]
+    }
+  ]
+}

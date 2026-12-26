@@ -1,0 +1,33 @@
+{
+  "package": "youtube-tui",
+  "version": "0.9.4-1",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libcrypto.so.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libmpv.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsixel.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libssl.so.4",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

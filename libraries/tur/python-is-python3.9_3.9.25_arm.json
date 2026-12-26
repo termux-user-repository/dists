@@ -1,0 +1,23 @@
+{
+  "package": "python-is-python3.9",
+  "version": "3.9.25",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "lib/libpython3.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.9.so.1.0",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

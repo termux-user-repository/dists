@@ -1,0 +1,75 @@
+{
+  "package": "zaz",
+  "version": "1.0.0",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libGL.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL_image-1.2.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libftgl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libogg.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtheoradec.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtheoraenc.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libvorbis.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libvorbisenc.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libvorbisfile.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

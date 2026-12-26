@@ -1,0 +1,184 @@
+{
+  "package": "mfac-mesa",
+  "version": "27.0.0-devel-20261129-r2-0",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "opt/mfac-mesa/lib/dri/apple_dri.so",
+    "opt/mfac-mesa/lib/dri/armada-drm_dri.so",
+    "opt/mfac-mesa/lib/dri/exynos_dri.so",
+    "opt/mfac-mesa/lib/dri/gm12u320_dri.so",
+    "opt/mfac-mesa/lib/dri/hdlcd_dri.so",
+    "opt/mfac-mesa/lib/dri/hx8357d_dri.so",
+    "opt/mfac-mesa/lib/dri/ili9163_dri.so",
+    "opt/mfac-mesa/lib/dri/ili9225_dri.so",
+    "opt/mfac-mesa/lib/dri/ili9341_dri.so",
+    "opt/mfac-mesa/lib/dri/ili9486_dri.so",
+    "opt/mfac-mesa/lib/dri/imx-dcss_dri.so",
+    "opt/mfac-mesa/lib/dri/imx-drm_dri.so",
+    "opt/mfac-mesa/lib/dri/imx-lcdif_dri.so",
+    "opt/mfac-mesa/lib/dri/ingenic-drm_dri.so",
+    "opt/mfac-mesa/lib/dri/kirin_dri.so",
+    "opt/mfac-mesa/lib/dri/kms_swrast_dri.so",
+    "opt/mfac-mesa/lib/dri/komeda_dri.so",
+    "opt/mfac-mesa/lib/dri/libdril_dri.so",
+    "opt/mfac-mesa/lib/dri/mali-dp_dri.so",
+    "opt/mfac-mesa/lib/dri/mcde_dri.so",
+    "opt/mfac-mesa/lib/dri/mediatek_dri.so",
+    "opt/mfac-mesa/lib/dri/meson_dri.so",
+    "opt/mfac-mesa/lib/dri/mi0283qt_dri.so",
+    "opt/mfac-mesa/lib/dri/mxsfb-drm_dri.so",
+    "opt/mfac-mesa/lib/dri/panel-mipi-dbi_dri.so",
+    "opt/mfac-mesa/lib/dri/pl111_dri.so",
+    "opt/mfac-mesa/lib/dri/rcar-du_dri.so",
+    "opt/mfac-mesa/lib/dri/repaper_dri.so",
+    "opt/mfac-mesa/lib/dri/rockchip_dri.so",
+    "opt/mfac-mesa/lib/dri/rzg2l-du_dri.so",
+    "opt/mfac-mesa/lib/dri/ssd130x_dri.so",
+    "opt/mfac-mesa/lib/dri/st7586_dri.so",
+    "opt/mfac-mesa/lib/dri/st7735r_dri.so",
+    "opt/mfac-mesa/lib/dri/sti_dri.so",
+    "opt/mfac-mesa/lib/dri/stm_dri.so",
+    "opt/mfac-mesa/lib/dri/sun4i-drm_dri.so",
+    "opt/mfac-mesa/lib/dri/swrast_dri.so",
+    "opt/mfac-mesa/lib/dri/termuxva_drv_video.so",
+    "opt/mfac-mesa/lib/dri/udl_dri.so",
+    "opt/mfac-mesa/lib/dri/verisilicon_dri.so",
+    "opt/mfac-mesa/lib/dri/virtio_gpu_dri.so",
+    "opt/mfac-mesa/lib/dri/virtio_gpu_drv_video.so",
+    "opt/mfac-mesa/lib/dri/vkms_dri.so",
+    "opt/mfac-mesa/lib/dri/zink_dri.so",
+    "opt/mfac-mesa/lib/dri/zink_drv_video.so",
+    "opt/mfac-mesa/lib/dri/zynqmp-dpsub_dri.so",
+    "opt/mfac-mesa/lib/gbm/dri_gbm.so",
+    "opt/mfac-mesa/lib/libEGL_mfac.so",
+    "opt/mfac-mesa/lib/libEGL_mfac.so.0",
+    "opt/mfac-mesa/lib/libGLX_mfac.so",
+    "opt/mfac-mesa/lib/libGLX_mfac.so.0",
+    "opt/mfac-mesa/lib/libgallium-27.0.0-devel.so",
+    "opt/mfac-mesa/lib/libgbm.so",
+    "opt/mfac-mesa/lib/libtva_drm_shim_wayland.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libLLVM.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libX11-xcb.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXext.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXxf86vm.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-shmem.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdrm.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwayland-client.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb-dri3.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb-glx.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb-present.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb-randr.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb-shm.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb-sync.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb-xfixes.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxshmfence.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libzstd.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

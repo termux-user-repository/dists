@@ -1,0 +1,86 @@
+{
+  "package": "wine-stable",
+  "version": "11.0-2",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "opt/wine-stable/lib/wine/arm-unix/avicap32.so",
+    "opt/wine-stable/lib/wine/arm-unix/bcrypt.so",
+    "opt/wine-stable/lib/wine/arm-unix/crypt32.so",
+    "opt/wine-stable/lib/wine/arm-unix/ctapi32.so",
+    "opt/wine-stable/lib/wine/arm-unix/dnsapi.so",
+    "opt/wine-stable/lib/wine/arm-unix/dwrite.so",
+    "opt/wine-stable/lib/wine/arm-unix/kerberos.so",
+    "opt/wine-stable/lib/wine/arm-unix/localspl.so",
+    "opt/wine-stable/lib/wine/arm-unix/mountmgr.so",
+    "opt/wine-stable/lib/wine/arm-unix/msv1_0.so",
+    "opt/wine-stable/lib/wine/arm-unix/netapi32.so",
+    "opt/wine-stable/lib/wine/arm-unix/nsiproxy.so",
+    "opt/wine-stable/lib/wine/arm-unix/ntdll.so",
+    "opt/wine-stable/lib/wine/arm-unix/odbc32.so",
+    "opt/wine-stable/lib/wine/arm-unix/opengl32.so",
+    "opt/wine-stable/lib/wine/arm-unix/qcap.so",
+    "opt/wine-stable/lib/wine/arm-unix/secur32.so",
+    "opt/wine-stable/lib/wine/arm-unix/win32u.so",
+    "opt/wine-stable/lib/wine/arm-unix/winebth.so",
+    "opt/wine-stable/lib/wine/arm-unix/winebus.so",
+    "opt/wine-stable/lib/wine/arm-unix/winedmo.so",
+    "opt/wine-stable/lib/wine/arm-unix/wineps.so",
+    "opt/wine-stable/lib/wine/arm-unix/winepulse.so",
+    "opt/wine-stable/lib/wine/arm-unix/winevulkan.so",
+    "opt/wine-stable/lib/wine/arm-unix/winewayland.so",
+    "opt/wine-stable/lib/wine/arm-unix/winex11.so",
+    "opt/wine-stable/lib/wine/arm-unix/winspool.so",
+    "opt/wine-stable/lib/wine/arm-unix/ws2_32.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXext.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-spawn.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpulse.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwayland-client.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwayland-egl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxkbcommon.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxkbregistry.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

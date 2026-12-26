@@ -1,0 +1,181 @@
+{
+  "package": "ruby-2",
+  "version": "2.7.6-1",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/libruby.so.2.7",
+    "lib/libruby.so.2.7.6",
+    "lib/ruby/2.7.0/x86_64-linux-android/bigdecimal.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/cgi/escape.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/continuation.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/coverage.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/date_core.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/dbm.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/digest.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/digest/bubblebabble.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/digest/md5.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/digest/rmd160.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/digest/sha1.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/digest/sha2.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/big5.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/cesu_8.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/cp949.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/emacs_mule.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/encdb.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/euc_jp.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/euc_kr.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/euc_tw.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/gb18030.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/gb2312.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/gbk.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/iso_8859_1.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/iso_8859_10.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/iso_8859_11.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/iso_8859_13.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/iso_8859_14.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/iso_8859_15.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/iso_8859_16.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/iso_8859_2.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/iso_8859_3.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/iso_8859_4.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/iso_8859_5.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/iso_8859_6.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/iso_8859_7.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/iso_8859_8.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/iso_8859_9.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/koi8_r.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/koi8_u.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/shift_jis.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/trans/big5.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/trans/cesu_8.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/trans/chinese.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/trans/ebcdic.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/trans/emoji.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/trans/emoji_iso2022_kddi.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/trans/emoji_sjis_docomo.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/trans/emoji_sjis_kddi.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/trans/emoji_sjis_softbank.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/trans/escape.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/trans/gb18030.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/trans/gbk.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/trans/iso2022.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/trans/japanese.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/trans/japanese_euc.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/trans/japanese_sjis.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/trans/korean.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/trans/single_byte.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/trans/transdb.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/trans/utf8_mac.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/trans/utf_16_32.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/utf_16be.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/utf_16le.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/utf_32be.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/utf_32le.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/windows_1250.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/windows_1251.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/windows_1252.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/windows_1253.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/windows_1254.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/windows_1257.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/enc/windows_31j.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/etc.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/fcntl.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/fiber.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/fiddle.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/io/console.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/io/nonblock.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/io/wait.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/json/ext/generator.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/json/ext/parser.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/monitor.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/nkf.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/objspace.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/openssl.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/pathname.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/psych.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/pty.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/racc/cparse.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/rbconfig/sizeof.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/readline.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/ripper.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/sdbm.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/socket.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/stringio.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/strscan.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/syslog.so",
+    "lib/ruby/2.7.0/x86_64-linux-android/zlib.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib",
+        "lib/openssl-1.1"
+      ]
+    },
+    {
+      "soname": "libcrypto.so.1.1",
+      "paths": [
+        "lib",
+        "lib/openssl-1.1"
+      ]
+    },
+    {
+      "soname": "libffi.so",
+      "paths": [
+        "lib",
+        "lib/openssl-1.1"
+      ]
+    },
+    {
+      "soname": "libgdbm.so",
+      "paths": [
+        "lib",
+        "lib/openssl-1.1"
+      ]
+    },
+    {
+      "soname": "libgdbm_compat.so",
+      "paths": [
+        "lib",
+        "lib/openssl-1.1"
+      ]
+    },
+    {
+      "soname": "libgmp.so",
+      "paths": [
+        "lib",
+        "lib/openssl-1.1"
+      ]
+    },
+    {
+      "soname": "libreadline.so.8",
+      "paths": [
+        "lib",
+        "lib/openssl-1.1"
+      ]
+    },
+    {
+      "soname": "libssl.so.1.1",
+      "paths": [
+        "lib",
+        "lib/openssl-1.1"
+      ]
+    },
+    {
+      "soname": "libyaml-0.so",
+      "paths": [
+        "lib",
+        "lib/openssl-1.1"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib",
+        "lib/openssl-1.1"
+      ]
+    }
+  ]
+}

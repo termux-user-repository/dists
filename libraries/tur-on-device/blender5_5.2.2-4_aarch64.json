@@ -1,0 +1,359 @@
+{
+  "package": "blender5",
+  "version": "5.2.2-4",
+  "architecture": "aarch64",
+  "component": "tur-on-device",
+  "provides": [
+    "lib/blender/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_draco_bridge.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libAlembic.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libIex-3_5.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libImath-3_2.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libMaterialXCore.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libMaterialXFormat.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libOpenColorIO.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libOpenEXR-3_5.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libOpenImageDenoise.so.2",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libOpenImageIO.so.3.2",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libOpenImageIO_Util.so.3.2",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXfixes.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXi.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-execinfo.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-posix-semaphore.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libavcodec.so.63",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libavdevice.so.63",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libavformat.so.63",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libavutil.so.61",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libceres.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdraco.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libembree4.so.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libepoxy.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfftw3.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfftw3f.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfftw3f_threads.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfmt.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfreetype.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgmp.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libhpdf.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libjpeg.so.8",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopenal.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopenjp2.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopenpgl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopenvdb.so.14.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopenxr_loader.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libosdCPU.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libosdGPU.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "liboslcomp.so.1.15",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "liboslexec.so.1.15",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "liboslquery.so.1.15",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpng16.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpotrace.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpugixml.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpulse.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.14.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "librubberband.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libshaderc_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsndfile.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libspnav.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libswscale.so.10",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtbb.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libusd_ms.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libvulkan.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwebp.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libzstd.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

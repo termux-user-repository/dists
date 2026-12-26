@@ -1,0 +1,28 @@
+{
+  "package": "fdpp",
+  "version": "1.11",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/libfdldr.so",
+    "lib/libfdldr.so.35",
+    "lib/libfdldr.so.35.10",
+    "lib/libfdpp.so",
+    "lib/libfdpp.so.35",
+    "lib/libfdpp.so.35.10"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libelf.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

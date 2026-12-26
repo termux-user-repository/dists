@@ -1,0 +1,23 @@
+{
+  "package": "python-is-python3.13",
+  "version": "3.13.18",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "lib/libpython3.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.13.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

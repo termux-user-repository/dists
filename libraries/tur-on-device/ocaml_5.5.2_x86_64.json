@@ -1,0 +1,30 @@
+{
+  "package": "ocaml",
+  "version": "5.5.2",
+  "architecture": "x86_64",
+  "component": "tur-on-device",
+  "provides": [
+    "lib/libasmrun-x86_64-pc-linux-android-a100.so",
+    "lib/libasmrun_shared.so",
+    "lib/libcamlrun-x86_64-pc-linux-android-a100.so",
+    "lib/libcamlrun_shared.so",
+    "lib/stublibs/dllcamlruntime_eventsbyt-x86_64-pc-linux-android-a100.so",
+    "lib/stublibs/dllcamlstrbyt-x86_64-pc-linux-android-a100.so",
+    "lib/stublibs/dllthreads-x86_64-pc-linux-android-a100.so",
+    "lib/stublibs/dllunixbyt-x86_64-pc-linux-android-a100.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-shmem.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libzstd.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "package": "nodejs-20",
+  "version": "20.20.2",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "opt/nodejs-20/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcares.so",
+      "paths": [
+        "opt/nodejs-20/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcrypto.so.3",
+      "paths": [
+        "opt/nodejs-20/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libssl.so.3",
+      "paths": [
+        "opt/nodejs-20/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "opt/nodejs-20/lib",
+        "lib"
+      ]
+    }
+  ]
+}

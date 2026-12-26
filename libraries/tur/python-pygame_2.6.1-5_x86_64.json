@@ -1,0 +1,102 @@
+{
+  "package": "python-pygame",
+  "version": "2.6.1-5",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/python3.14/site-packages/pygame/_camera.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/_freetype.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/_sdl2/audio.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/_sdl2/controller.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/_sdl2/mixer.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/_sdl2/sdl2.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/_sdl2/touch.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/_sdl2/video.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/_sprite.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/base.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/bufferproxy.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/color.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/constants.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/display.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/draw.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/event.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/font.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/gfxdraw.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/image.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/imageext.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/joystick.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/key.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/mask.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/math.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/mixer.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/mixer_music.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/mouse.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/newbuffer.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/pixelarray.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/pixelcopy.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/pypm.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/rect.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/rwobject.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/scrap.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/surface.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/surflock.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/time.cpython-314-x86_64-linux-android.so",
+    "lib/python3.14/site-packages/pygame/transform.cpython-314-x86_64-linux-android.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libSDL2-2.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL2_image-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL2_mixer-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL2_ttf-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfreetype.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpng16.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libportmidi.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.14.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

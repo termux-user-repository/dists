@@ -1,0 +1,82 @@
+{
+  "package": "php7-pgsql",
+  "version": "7.4.33-5",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/php/pdo_pgsql.so",
+    "lib/php/pgsql.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-glob.so",
+      "paths": [
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libapr-1.so",
+      "paths": [
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libaprutil-1.so",
+      "paths": [
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcrypt.so",
+      "paths": [
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libexpat.so.1",
+      "paths": [
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libiconv.so",
+      "paths": [
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpcre2-8.so",
+      "paths": [
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpq.so",
+      "paths": [
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libuuid.so",
+      "paths": [
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    }
+  ]
+}

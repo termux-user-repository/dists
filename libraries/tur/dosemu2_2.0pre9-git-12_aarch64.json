@@ -1,0 +1,142 @@
+{
+  "package": "dosemu2",
+  "version": "2.0pre9-git-12",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [
+    "lib/dosemu/libplugin_XKmaps.so",
+    "lib/dosemu/libplugin_dj64.so",
+    "lib/dosemu/libplugin_fdpp.so",
+    "lib/dosemu/libplugin_fluidsynth.so",
+    "lib/dosemu/libplugin_json.so",
+    "lib/dosemu/libplugin_ladspa.so",
+    "lib/dosemu/libplugin_libao.so",
+    "lib/dosemu/libplugin_msdos.so",
+    "lib/dosemu/libplugin_sdl.so",
+    "lib/dosemu/libplugin_searpc.so",
+    "lib/dosemu/libplugin_slirp.so",
+    "lib/dosemu/libplugin_term.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libSDL3.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL3_ttf.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-glob.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-posix-semaphore.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libao.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdjdev64.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdjstub64.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfdldr.so.35",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfdpp.so.35",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfluidsynth.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfontconfig.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libglib-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgobject-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libjansson.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libjson-c.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libreadline.so.8",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsearpc.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libslang.so.2",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libslirp.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "package": "wine-stable",
+  "version": "11.0-2",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "opt/wine-stable/lib/wine/x86_64-unix/avicap32.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/bcrypt.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/crypt32.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/ctapi32.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/dnsapi.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/dwrite.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/kerberos.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/localspl.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/mountmgr.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/msv1_0.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/netapi32.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/nsiproxy.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/ntdll.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/odbc32.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/opengl32.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/qcap.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/secur32.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/win32u.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/winebth.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/winebus.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/winedmo.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/wineps.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/winepulse.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/winevulkan.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/winewayland.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/winex11.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/winspool.so",
+    "opt/wine-stable/lib/wine/x86_64-unix/ws2_32.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXext.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-spawn.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpulse.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwayland-client.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwayland-egl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxkbcommon.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxkbregistry.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

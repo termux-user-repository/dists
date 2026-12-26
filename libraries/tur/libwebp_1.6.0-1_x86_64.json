@@ -1,0 +1,39 @@
+{
+  "package": "libwebp",
+  "version": "1.6.0-1",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/libsharpyuv.so",
+    "lib/libwebp.so",
+    "lib/libwebpdecoder.so",
+    "lib/libwebpdemux.so",
+    "lib/libwebpmux.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libgif.so.7",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libjpeg.so.8",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpng16.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtiff.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

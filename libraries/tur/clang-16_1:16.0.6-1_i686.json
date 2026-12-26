@@ -1,0 +1,33 @@
+{
+  "package": "clang-16",
+  "version": "1:16.0.6-1",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "opt/libllvm-16/lib/libclang-cpp.so",
+    "opt/libllvm-16/lib/libclang.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libLLVM-16.so",
+      "paths": [
+        "opt/libllvm-16/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "opt/libllvm-16/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libncursesw.so.6",
+      "paths": [
+        "opt/libllvm-16/lib",
+        "lib"
+      ]
+    }
+  ]
+}

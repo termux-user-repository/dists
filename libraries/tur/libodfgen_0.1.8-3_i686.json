@@ -1,0 +1,29 @@
+{
+  "package": "libodfgen",
+  "version": "0.1.8-3",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "lib/libodfgen-0.1.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "librevenge-0.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxml2.so.16",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "package": "openimageio",
+  "version": "2.5.6.0-5",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/libOpenImageIO.so",
+    "lib/libOpenImageIO_Util.so",
+    "lib/python3.12/site-packages/OpenImageIO/OpenImageIO.cpython-312-x86_64-linux-gnu.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libIex-3_2.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libImath-3_1.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libOpenColorIO.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libOpenEXR-3_2.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libOpenEXRCore-3_2.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libOpenGL.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libPtex.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libQt6Core.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libQt6Gui.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libQt6OpenGLWidgets.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libQt6Widgets.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libavcodec.so.61",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libavformat.so.61",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libavutil.so.59",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libboost_thread.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdcmdata.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdcmimage.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdcmimgle.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfreetype.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgif.so.7",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libheif.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libjpeg.so.8",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "liboflog.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libofstd.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopencv_core.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopencv_imgproc.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopencv_videoio.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopenjp2.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopenvdb.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpng16.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libraw_r.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libswscale.so.8",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtbb.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtiff.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwebp.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwebpdemux.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

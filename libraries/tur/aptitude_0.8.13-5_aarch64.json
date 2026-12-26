@@ -1,0 +1,57 @@
+{
+  "package": "aptitude",
+  "version": "0.8.13-5",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libapt-pkg.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libboost_iostreams.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcwidget.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libncursesw.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsigc-2.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsqlite3.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxapian.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

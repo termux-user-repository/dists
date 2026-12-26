@@ -1,0 +1,63 @@
+{
+  "package": "python-h5py",
+  "version": "3.16.0",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "lib/python3.14/site-packages/h5py/_conv.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/_errors.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/_npystrings.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/_objects.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/_proxy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/_selector.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/defs.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/h5.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/h5a.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/h5ac.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/h5d.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/h5ds.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/h5f.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/h5fd.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/h5g.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/h5i.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/h5l.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/h5o.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/h5p.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/h5pl.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/h5r.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/h5s.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/h5t.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/h5z.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/h5py/utils.cpython-314-arm-linux-androideabi.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib",
+        "data/data/com.termux/files/usr/lib"
+      ]
+    },
+    {
+      "soname": "libhdf5.so",
+      "paths": [
+        "lib",
+        "data/data/com.termux/files/usr/lib"
+      ]
+    },
+    {
+      "soname": "libhdf5_hl.so",
+      "paths": [
+        "lib",
+        "data/data/com.termux/files/usr/lib"
+      ]
+    },
+    {
+      "soname": "libpython3.14.so",
+      "paths": [
+        "lib",
+        "data/data/com.termux/files/usr/lib"
+      ]
+    }
+  ]
+}

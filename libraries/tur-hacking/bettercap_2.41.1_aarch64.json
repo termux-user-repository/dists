@@ -1,0 +1,21 @@
+{
+  "package": "bettercap",
+  "version": "2.41.1",
+  "architecture": "aarch64",
+  "component": "tur-hacking",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libpcap.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libusb-1.0.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

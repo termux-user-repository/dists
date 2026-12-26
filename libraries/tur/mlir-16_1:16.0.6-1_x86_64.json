@@ -1,0 +1,36 @@
+{
+  "package": "mlir-16",
+  "version": "1:16.0.6-1",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "opt/libllvm-16/lib/libMLIR.so",
+    "opt/libllvm-16/lib/libmlir_async_runtime.so",
+    "opt/libllvm-16/lib/libmlir_c_runner_utils.so",
+    "opt/libllvm-16/lib/libmlir_float16_utils.so",
+    "opt/libllvm-16/lib/libmlir_runner_utils.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libLLVM-16.so",
+      "paths": [
+        "opt/libllvm-16/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "opt/libllvm-16/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libncursesw.so.6",
+      "paths": [
+        "opt/libllvm-16/lib",
+        "lib"
+      ]
+    }
+  ]
+}

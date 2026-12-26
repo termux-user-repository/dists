@@ -1,0 +1,18 @@
+{
+  "package": "realesrgan-ncnn-vulkan",
+  "version": "0.2.0",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "opt/realesrgan-ncnn-vulkan/libvulkan.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libwebp.so",
+      "paths": [
+        "opt/realesrgan-ncnn-vulkan",
+        "lib"
+      ]
+    }
+  ]
+}

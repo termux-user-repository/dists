@@ -1,0 +1,194 @@
+{
+  "package": "libcef-for-brow6el",
+  "version": "143.0.14+gdd46a37+chromium-143.0.7499.193-0",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "opt/libcef-for-brow6el/Release/libEGL.so",
+    "opt/libcef-for-brow6el/Release/libGLESv2.so",
+    "opt/libcef-for-brow6el/Release/libcef.so",
+    "opt/libcef-for-brow6el/Release/libffmpeg.so",
+    "opt/libcef-for-brow6el/Release/libvk_swiftshader.so",
+    "opt/libcef-for-brow6el/Release/libvulkan.so.1"
+  ],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXcomposite.so",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXdamage.so",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXext.so",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXfixes.so",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXrandr.so",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-shmem.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatk-1.0.so.0",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatk-bridge-2.0.so.0",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatspi.so.0",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcairo.so.2",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcups.so.2",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdbus-1.so",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libexpat.so.1",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfontconfig.so",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgbm.so",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgio-2.0.so.0",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libglib-2.0.so.0",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgobject-2.0.so.0",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnspr4.so",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnss3.so",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnssutil3.so",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpango-1.0.so.0",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsmime3.so",
+      "paths": [
+        "opt/libcef-for-brow6el/Release",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

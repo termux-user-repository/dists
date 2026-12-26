@@ -1,0 +1,221 @@
+{
+  "package": "electron24",
+  "version": "24.8.8",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [
+    "lib/electron24/libEGL.so",
+    "lib/electron24/libGLESv2.so",
+    "lib/electron24/libffmpeg.so",
+    "lib/electron24/libvk_swiftshader.so",
+    "lib/electron24/libvulkan.so.1"
+  ],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXcomposite.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXdamage.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXext.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXfixes.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXrandr.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-shmem.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatk-1.0.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatk-bridge-2.0.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatspi.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcairo.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcups.so.2",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdbus-1.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdrm.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libexpat.so.1",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfontconfig.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfreetype.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgbm.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgio-2.0.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libglib-2.0.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgobject-2.0.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgtk-3.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnspr4.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnss3.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnssutil3.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpango-1.0.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsmime3.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxkbcommon.so",
+      "paths": [
+        "lib/electron24",
+        "lib"
+      ]
+    }
+  ]
+}

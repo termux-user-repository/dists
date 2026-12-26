@@ -1,0 +1,116 @@
+{
+  "package": "python2-scipy",
+  "version": "1.2.3-2",
+  "architecture": "x86_64",
+  "component": "tur-on-device",
+  "provides": [
+    "lib/python2.7/site-packages/scipy/_lib/_ccallback_c.so",
+    "lib/python2.7/site-packages/scipy/_lib/_fpumode.so",
+    "lib/python2.7/site-packages/scipy/_lib/_test_ccallback.so",
+    "lib/python2.7/site-packages/scipy/_lib/messagestream.so",
+    "lib/python2.7/site-packages/scipy/cluster/_hierarchy.so",
+    "lib/python2.7/site-packages/scipy/cluster/_optimal_leaf_ordering.so",
+    "lib/python2.7/site-packages/scipy/cluster/_vq.so",
+    "lib/python2.7/site-packages/scipy/fftpack/_fftpack.so",
+    "lib/python2.7/site-packages/scipy/fftpack/convolve.so",
+    "lib/python2.7/site-packages/scipy/integrate/_dop.so",
+    "lib/python2.7/site-packages/scipy/integrate/_odepack.so",
+    "lib/python2.7/site-packages/scipy/integrate/_quadpack.so",
+    "lib/python2.7/site-packages/scipy/integrate/_test_multivariate.so",
+    "lib/python2.7/site-packages/scipy/integrate/_test_odeint_banded.so",
+    "lib/python2.7/site-packages/scipy/integrate/lsoda.so",
+    "lib/python2.7/site-packages/scipy/integrate/vode.so",
+    "lib/python2.7/site-packages/scipy/interpolate/_bspl.so",
+    "lib/python2.7/site-packages/scipy/interpolate/_fitpack.so",
+    "lib/python2.7/site-packages/scipy/interpolate/_interpolate.so",
+    "lib/python2.7/site-packages/scipy/interpolate/_ppoly.so",
+    "lib/python2.7/site-packages/scipy/interpolate/dfitpack.so",
+    "lib/python2.7/site-packages/scipy/interpolate/interpnd.so",
+    "lib/python2.7/site-packages/scipy/io/_test_fortran.so",
+    "lib/python2.7/site-packages/scipy/io/matlab/mio5_utils.so",
+    "lib/python2.7/site-packages/scipy/io/matlab/mio_utils.so",
+    "lib/python2.7/site-packages/scipy/io/matlab/streams.so",
+    "lib/python2.7/site-packages/scipy/linalg/_decomp_update.so",
+    "lib/python2.7/site-packages/scipy/linalg/_fblas.so",
+    "lib/python2.7/site-packages/scipy/linalg/_flapack.so",
+    "lib/python2.7/site-packages/scipy/linalg/_flinalg.so",
+    "lib/python2.7/site-packages/scipy/linalg/_interpolative.so",
+    "lib/python2.7/site-packages/scipy/linalg/_solve_toeplitz.so",
+    "lib/python2.7/site-packages/scipy/linalg/cython_blas.so",
+    "lib/python2.7/site-packages/scipy/linalg/cython_lapack.so",
+    "lib/python2.7/site-packages/scipy/ndimage/_ctest.so",
+    "lib/python2.7/site-packages/scipy/ndimage/_ctest_oldapi.so",
+    "lib/python2.7/site-packages/scipy/ndimage/_cytest.so",
+    "lib/python2.7/site-packages/scipy/ndimage/_nd_image.so",
+    "lib/python2.7/site-packages/scipy/ndimage/_ni_label.so",
+    "lib/python2.7/site-packages/scipy/odr/__odrpack.so",
+    "lib/python2.7/site-packages/scipy/optimize/_cobyla.so",
+    "lib/python2.7/site-packages/scipy/optimize/_group_columns.so",
+    "lib/python2.7/site-packages/scipy/optimize/_lbfgsb.so",
+    "lib/python2.7/site-packages/scipy/optimize/_lsq/givens_elimination.so",
+    "lib/python2.7/site-packages/scipy/optimize/_minpack.so",
+    "lib/python2.7/site-packages/scipy/optimize/_nnls.so",
+    "lib/python2.7/site-packages/scipy/optimize/_slsqp.so",
+    "lib/python2.7/site-packages/scipy/optimize/_trlib/_trlib.so",
+    "lib/python2.7/site-packages/scipy/optimize/_zeros.so",
+    "lib/python2.7/site-packages/scipy/optimize/minpack2.so",
+    "lib/python2.7/site-packages/scipy/optimize/moduleTNC.so",
+    "lib/python2.7/site-packages/scipy/signal/_max_len_seq_inner.so",
+    "lib/python2.7/site-packages/scipy/signal/_peak_finding_utils.so",
+    "lib/python2.7/site-packages/scipy/signal/_spectral.so",
+    "lib/python2.7/site-packages/scipy/signal/_upfirdn_apply.so",
+    "lib/python2.7/site-packages/scipy/signal/sigtools.so",
+    "lib/python2.7/site-packages/scipy/signal/spline.so",
+    "lib/python2.7/site-packages/scipy/sparse/_csparsetools.so",
+    "lib/python2.7/site-packages/scipy/sparse/_sparsetools.so",
+    "lib/python2.7/site-packages/scipy/sparse/csgraph/_min_spanning_tree.so",
+    "lib/python2.7/site-packages/scipy/sparse/csgraph/_reordering.so",
+    "lib/python2.7/site-packages/scipy/sparse/csgraph/_shortest_path.so",
+    "lib/python2.7/site-packages/scipy/sparse/csgraph/_tools.so",
+    "lib/python2.7/site-packages/scipy/sparse/csgraph/_traversal.so",
+    "lib/python2.7/site-packages/scipy/sparse/linalg/dsolve/_superlu.so",
+    "lib/python2.7/site-packages/scipy/sparse/linalg/eigen/arpack/_arpack.so",
+    "lib/python2.7/site-packages/scipy/sparse/linalg/isolve/_iterative.so",
+    "lib/python2.7/site-packages/scipy/spatial/_distance_wrap.so",
+    "lib/python2.7/site-packages/scipy/spatial/_hausdorff.so",
+    "lib/python2.7/site-packages/scipy/spatial/_voronoi.so",
+    "lib/python2.7/site-packages/scipy/spatial/ckdtree.so",
+    "lib/python2.7/site-packages/scipy/spatial/qhull.so",
+    "lib/python2.7/site-packages/scipy/special/_comb.so",
+    "lib/python2.7/site-packages/scipy/special/_ellip_harm_2.so",
+    "lib/python2.7/site-packages/scipy/special/_test_round.so",
+    "lib/python2.7/site-packages/scipy/special/_ufuncs.so",
+    "lib/python2.7/site-packages/scipy/special/_ufuncs_cxx.so",
+    "lib/python2.7/site-packages/scipy/special/cython_special.so",
+    "lib/python2.7/site-packages/scipy/special/specfun.so",
+    "lib/python2.7/site-packages/scipy/stats/_stats.so",
+    "lib/python2.7/site-packages/scipy/stats/mvn.so",
+    "lib/python2.7/site-packages/scipy/stats/statlib.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopenblas.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython2.7.so.1.0",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

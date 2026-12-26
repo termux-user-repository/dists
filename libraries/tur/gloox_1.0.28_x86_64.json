@@ -1,0 +1,29 @@
+{
+  "package": "gloox",
+  "version": "1.0.28",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/libgloox.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgnutls.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

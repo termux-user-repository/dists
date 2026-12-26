@@ -1,0 +1,29 @@
+{
+  "package": "python-fitsio",
+  "version": "1.4.2",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "lib/python3.14/site-packages/fitsio/_fitsio_wrap.cpython-314-i686-linux-android.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcfitsio.so.10",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.14.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

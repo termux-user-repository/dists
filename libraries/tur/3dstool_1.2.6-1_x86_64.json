@@ -1,0 +1,33 @@
+{
+  "package": "3dstool",
+  "version": "1.2.6-1",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcapstone.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcrypto.so.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcurl.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

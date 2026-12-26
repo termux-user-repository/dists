@@ -1,0 +1,39 @@
+{
+  "package": "skyseg-ncnn",
+  "version": "0.1.0",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libncnn.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopencv_core.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopencv_imgcodecs.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopencv_imgproc.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "package": "hangover-wine",
+  "version": "10.0-1",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [
+    "opt/hangover-wine/lib/wine/aarch64-unix/avicap32.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/bcrypt.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/crypt32.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/ctapi32.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/dnsapi.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/dwrite.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/kerberos.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/localspl.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/mountmgr.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/msv1_0.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/netapi32.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/nsiproxy.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/ntdll.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/odbc32.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/opengl32.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/qcap.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/secur32.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/win32u.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/winebth.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/winebus.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/winedmo.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/wineps.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/winepulse.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/winevulkan.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/winewayland.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/winex11.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/winspool.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/wowarmhw.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/ws2_32.so",
+    "opt/hangover-wine/lib/wine/aarch64-unix/xtajit.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXext.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-spawn.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpulse.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwayland-client.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwayland-egl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxkbcommon.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxkbregistry.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

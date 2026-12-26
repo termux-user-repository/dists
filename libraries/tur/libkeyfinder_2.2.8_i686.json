@@ -1,0 +1,23 @@
+{
+  "package": "libkeyfinder",
+  "version": "2.2.8",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "lib/libkeyfinder.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfftw3.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "package": "rustc-cranelift-codegen-aarch64-linux-android",
+  "version": "1.100.0-2026.08.24-nightly-2",
+  "architecture": "aarch64",
+  "component": "tur-nightly",
+  "provides": [
+    "opt/rust-nightly/lib/rustlib/aarch64-linux-android/codegen-backends/librustc_codegen_cranelift-1.100.0-nightly.so"
+  ],
+  "libraries": [
+    {
+      "soname": "librustc_driver-90ddbc1523017074.so",
+      "paths": [
+        "opt/rust-nightly/lib/rustlib/aarch64-linux-android/lib",
+        "opt/rust-nightly/lib",
+        "lib"
+      ]
+    }
+  ]
+}

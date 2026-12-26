@@ -1,0 +1,70 @@
+{
+  "package": "aircrack-ng",
+  "version": "3:1.7-4",
+  "architecture": "aarch64",
+  "component": "tur-hacking",
+  "provides": [
+    "lib/libaircrack-ce-wpa-1.7.0.so",
+    "lib/libaircrack-ce-wpa-arm-neon-1.7.0.so",
+    "lib/libaircrack-ce-wpa-arm-neon.so",
+    "lib/libaircrack-ce-wpa.so",
+    "lib/libaircrack-osdep-1.7.0.so",
+    "lib/libaircrack-osdep.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcrypto.so.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnl-3.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnl-genl-3.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpcap.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpcre.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsqlite3.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libssl.so.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

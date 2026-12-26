@@ -1,0 +1,41 @@
+{
+  "package": "classic-flang",
+  "version": "20230520-1",
+  "architecture": "aarch64",
+  "component": "tur-on-device",
+  "provides": [
+    "lib/libflang.so",
+    "lib/libflangrti.so",
+    "lib/libompstub.so",
+    "lib/libpgmath.so",
+    "opt/classic-flang/lib/libflang.so",
+    "opt/classic-flang/lib/libflangrti.so",
+    "opt/classic-flang/lib/libompstub.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libLLVM-15.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-complex-math.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-execinfo.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

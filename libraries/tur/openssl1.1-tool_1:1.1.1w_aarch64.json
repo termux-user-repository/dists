@@ -1,0 +1,23 @@
+{
+  "package": "openssl1.1-tool",
+  "version": "1:1.1.1w",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libcrypto.so.1.1",
+      "paths": [
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libssl.so.1.1",
+      "paths": [
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    }
+  ]
+}

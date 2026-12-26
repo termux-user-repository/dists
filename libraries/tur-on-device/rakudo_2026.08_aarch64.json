@@ -1,0 +1,18 @@
+{
+  "package": "rakudo",
+  "version": "2026.08",
+  "architecture": "aarch64",
+  "component": "tur-on-device",
+  "provides": [
+    "raku/runtime/dynext/libperl6_ops_moar.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libmoar.so",
+      "paths": [
+        "lib",
+        "//data/data/com.termux/files/usr/lib"
+      ]
+    }
+  ]
+}

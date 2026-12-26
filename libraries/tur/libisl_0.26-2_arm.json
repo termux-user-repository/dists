@@ -1,0 +1,17 @@
+{
+  "package": "libisl",
+  "version": "0.26-2",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "lib/libisl.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libgmp.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

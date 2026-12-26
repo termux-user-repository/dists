@@ -1,0 +1,35 @@
+{
+  "package": "python3.7-tkinter",
+  "version": "3.7.17",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "lib/python3.7/lib-dynload/_tkinter.cpython-37m.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.7m.so.1.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtcl8.6.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtk8.6.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

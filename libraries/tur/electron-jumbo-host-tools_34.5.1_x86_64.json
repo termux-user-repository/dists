@@ -1,0 +1,23 @@
+{
+  "package": "electron-jumbo-host-tools",
+  "version": "34.5.1",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "opt/electron-jumbo-host-tools/libvk_swiftshader.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-shmem.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

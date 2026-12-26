@@ -1,0 +1,23 @@
+{
+  "package": "python-is-python3.10",
+  "version": "3.10.22",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "lib/libpython3.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.10.so.1.0",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

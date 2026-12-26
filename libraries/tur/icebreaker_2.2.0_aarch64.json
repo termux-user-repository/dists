@@ -1,0 +1,21 @@
+{
+  "package": "icebreaker",
+  "version": "2.2.0",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libSDL.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL_mixer-1.2.so.0",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

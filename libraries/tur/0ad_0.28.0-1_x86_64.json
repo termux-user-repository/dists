@@ -1,0 +1,163 @@
+{
+  "package": "0ad",
+  "version": "0.28.0-1",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/0ad/libCollada.so",
+    "lib/0ad/libmozjs128-release.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libSDL2-2.0.so",
+      "paths": [
+        "lib",
+        "lib/0ad",
+        "bin"
+      ]
+    },
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib",
+        "lib/0ad",
+        "bin"
+      ]
+    },
+    {
+      "soname": "libandroid-execinfo.so",
+      "paths": [
+        "lib",
+        "lib/0ad",
+        "bin"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcurl.so",
+      "paths": [
+        "lib",
+        "lib/0ad",
+        "bin"
+      ]
+    },
+    {
+      "soname": "libenet.so",
+      "paths": [
+        "lib",
+        "lib/0ad",
+        "bin"
+      ]
+    },
+    {
+      "soname": "libfmt.so",
+      "paths": [
+        "lib",
+        "lib/0ad",
+        "bin"
+      ]
+    },
+    {
+      "soname": "libfreetype.so",
+      "paths": [
+        "lib",
+        "lib/0ad",
+        "bin"
+      ]
+    },
+    {
+      "soname": "libgloox.so",
+      "paths": [
+        "lib",
+        "lib/0ad",
+        "bin"
+      ]
+    },
+    {
+      "soname": "libiconv.so",
+      "paths": [
+        "lib",
+        "lib/0ad",
+        "bin"
+      ]
+    },
+    {
+      "soname": "libicui18n.so.78",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libicuuc.so.78",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libminiupnpc.so",
+      "paths": [
+        "lib",
+        "lib/0ad",
+        "bin"
+      ]
+    },
+    {
+      "soname": "libopenal.so",
+      "paths": [
+        "lib",
+        "lib/0ad",
+        "bin"
+      ]
+    },
+    {
+      "soname": "libpng16.so",
+      "paths": [
+        "lib",
+        "lib/0ad",
+        "bin"
+      ]
+    },
+    {
+      "soname": "libsodium.so",
+      "paths": [
+        "lib",
+        "lib/0ad",
+        "bin"
+      ]
+    },
+    {
+      "soname": "libvorbis.so",
+      "paths": [
+        "lib",
+        "lib/0ad",
+        "bin"
+      ]
+    },
+    {
+      "soname": "libvorbisfile.so",
+      "paths": [
+        "lib",
+        "lib/0ad",
+        "bin"
+      ]
+    },
+    {
+      "soname": "libxml2.so.16",
+      "paths": [
+        "lib",
+        "lib/0ad"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

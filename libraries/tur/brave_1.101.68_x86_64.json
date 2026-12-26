@@ -1,0 +1,203 @@
+{
+  "package": "brave",
+  "version": "1.101.68",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/brave/libEGL.so",
+    "lib/brave/libGLESv2.so",
+    "lib/brave/libVkICD_mock_icd.so",
+    "lib/brave/libffmpeg.so",
+    "lib/brave/libvk_swiftshader.so",
+    "lib/brave/libvulkan.so.1"
+  ],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXcomposite.so",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXdamage.so",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXext.so",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXfixes.so",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXrandr.so",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-shmem.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatk-1.0.so.0",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatk-bridge-2.0.so.0",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatspi.so.0",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcairo.so.2",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcups.so.2",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdbus-1.so",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libexpat.so.1",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfontconfig.so",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgbm.so",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgio-2.0.so.0",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libglib-2.0.so.0",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgobject-2.0.so.0",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnspr4.so",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnss3.so",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnssutil3.so",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpango-1.0.so.0",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsmime3.so",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb.so",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxkbcommon.so",
+      "paths": [
+        "lib/brave",
+        "lib"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "package": "go-moreutils",
+  "version": "0.0.20240130",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libmagic.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

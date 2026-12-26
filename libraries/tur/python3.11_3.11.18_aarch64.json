@@ -1,0 +1,182 @@
+{
+  "package": "python3.11",
+  "version": "3.11.18",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [
+    "lib/libpython3.11.so",
+    "lib/libpython3.11.so.1.0",
+    "lib/python3.11/lib-dynload/_asyncio.cpython-311.so",
+    "lib/python3.11/lib-dynload/_bisect.cpython-311.so",
+    "lib/python3.11/lib-dynload/_blake2.cpython-311.so",
+    "lib/python3.11/lib-dynload/_bz2.cpython-311.so",
+    "lib/python3.11/lib-dynload/_codecs_cn.cpython-311.so",
+    "lib/python3.11/lib-dynload/_codecs_hk.cpython-311.so",
+    "lib/python3.11/lib-dynload/_codecs_iso2022.cpython-311.so",
+    "lib/python3.11/lib-dynload/_codecs_jp.cpython-311.so",
+    "lib/python3.11/lib-dynload/_codecs_kr.cpython-311.so",
+    "lib/python3.11/lib-dynload/_codecs_tw.cpython-311.so",
+    "lib/python3.11/lib-dynload/_contextvars.cpython-311.so",
+    "lib/python3.11/lib-dynload/_crypt.cpython-311.so",
+    "lib/python3.11/lib-dynload/_csv.cpython-311.so",
+    "lib/python3.11/lib-dynload/_ctypes.cpython-311.so",
+    "lib/python3.11/lib-dynload/_ctypes_test.cpython-311.so",
+    "lib/python3.11/lib-dynload/_curses.cpython-311.so",
+    "lib/python3.11/lib-dynload/_curses_panel.cpython-311.so",
+    "lib/python3.11/lib-dynload/_datetime.cpython-311.so",
+    "lib/python3.11/lib-dynload/_dbm.cpython-311.so",
+    "lib/python3.11/lib-dynload/_decimal.cpython-311.so",
+    "lib/python3.11/lib-dynload/_elementtree.cpython-311.so",
+    "lib/python3.11/lib-dynload/_gdbm.cpython-311.so",
+    "lib/python3.11/lib-dynload/_hashlib.cpython-311.so",
+    "lib/python3.11/lib-dynload/_heapq.cpython-311.so",
+    "lib/python3.11/lib-dynload/_json.cpython-311.so",
+    "lib/python3.11/lib-dynload/_lsprof.cpython-311.so",
+    "lib/python3.11/lib-dynload/_lzma.cpython-311.so",
+    "lib/python3.11/lib-dynload/_md5.cpython-311.so",
+    "lib/python3.11/lib-dynload/_multibytecodec.cpython-311.so",
+    "lib/python3.11/lib-dynload/_multiprocessing.cpython-311.so",
+    "lib/python3.11/lib-dynload/_opcode.cpython-311.so",
+    "lib/python3.11/lib-dynload/_pickle.cpython-311.so",
+    "lib/python3.11/lib-dynload/_posixshmem.cpython-311.so",
+    "lib/python3.11/lib-dynload/_posixsubprocess.cpython-311.so",
+    "lib/python3.11/lib-dynload/_queue.cpython-311.so",
+    "lib/python3.11/lib-dynload/_random.cpython-311.so",
+    "lib/python3.11/lib-dynload/_sha1.cpython-311.so",
+    "lib/python3.11/lib-dynload/_sha256.cpython-311.so",
+    "lib/python3.11/lib-dynload/_sha3.cpython-311.so",
+    "lib/python3.11/lib-dynload/_sha512.cpython-311.so",
+    "lib/python3.11/lib-dynload/_socket.cpython-311.so",
+    "lib/python3.11/lib-dynload/_sqlite3.cpython-311.so",
+    "lib/python3.11/lib-dynload/_ssl.cpython-311.so",
+    "lib/python3.11/lib-dynload/_statistics.cpython-311.so",
+    "lib/python3.11/lib-dynload/_struct.cpython-311.so",
+    "lib/python3.11/lib-dynload/_testbuffer.cpython-311.so",
+    "lib/python3.11/lib-dynload/_testcapi.cpython-311.so",
+    "lib/python3.11/lib-dynload/_testclinic.cpython-311.so",
+    "lib/python3.11/lib-dynload/_testimportmultiple.cpython-311.so",
+    "lib/python3.11/lib-dynload/_testinternalcapi.cpython-311.so",
+    "lib/python3.11/lib-dynload/_testmultiphase.cpython-311.so",
+    "lib/python3.11/lib-dynload/_typing.cpython-311.so",
+    "lib/python3.11/lib-dynload/_xxsubinterpreters.cpython-311.so",
+    "lib/python3.11/lib-dynload/_xxtestfuzz.cpython-311.so",
+    "lib/python3.11/lib-dynload/_zoneinfo.cpython-311.so",
+    "lib/python3.11/lib-dynload/array.cpython-311.so",
+    "lib/python3.11/lib-dynload/audioop.cpython-311.so",
+    "lib/python3.11/lib-dynload/binascii.cpython-311.so",
+    "lib/python3.11/lib-dynload/cmath.cpython-311.so",
+    "lib/python3.11/lib-dynload/fcntl.cpython-311.so",
+    "lib/python3.11/lib-dynload/grp.cpython-311.so",
+    "lib/python3.11/lib-dynload/math.cpython-311.so",
+    "lib/python3.11/lib-dynload/mmap.cpython-311.so",
+    "lib/python3.11/lib-dynload/ossaudiodev.cpython-311.so",
+    "lib/python3.11/lib-dynload/pyexpat.cpython-311.so",
+    "lib/python3.11/lib-dynload/readline.cpython-311.so",
+    "lib/python3.11/lib-dynload/resource.cpython-311.so",
+    "lib/python3.11/lib-dynload/select.cpython-311.so",
+    "lib/python3.11/lib-dynload/syslog.cpython-311.so",
+    "lib/python3.11/lib-dynload/termios.cpython-311.so",
+    "lib/python3.11/lib-dynload/unicodedata.cpython-311.so",
+    "lib/python3.11/lib-dynload/xxlimited.cpython-311.so",
+    "lib/python3.11/lib-dynload/xxlimited_35.cpython-311.so",
+    "lib/python3.11/lib-dynload/zlib.cpython-311.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-posix-semaphore.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libbz2.so.1.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcrypt.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcrypto.so.3",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libexpat.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libffi.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgdbm.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgdbm_compat.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "liblzma.so.5",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libncursesw.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpanelw.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libreadline.so.8",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsqlite3.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libssl.so.3",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

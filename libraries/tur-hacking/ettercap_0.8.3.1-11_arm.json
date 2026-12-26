@@ -1,0 +1,118 @@
+{
+  "package": "ettercap",
+  "version": "0.8.3.1-11",
+  "architecture": "arm",
+  "component": "tur-hacking",
+  "provides": [
+    "lib/ettercap/ec_arp_cop.so",
+    "lib/ettercap/ec_autoadd.so",
+    "lib/ettercap/ec_chk_poison.so",
+    "lib/ettercap/ec_dns_spoof.so",
+    "lib/ettercap/ec_dos_attack.so",
+    "lib/ettercap/ec_dummy.so",
+    "lib/ettercap/ec_find_conn.so",
+    "lib/ettercap/ec_find_ettercap.so",
+    "lib/ettercap/ec_find_ip.so",
+    "lib/ettercap/ec_finger.so",
+    "lib/ettercap/ec_finger_submit.so",
+    "lib/ettercap/ec_fraggle_attack.so",
+    "lib/ettercap/ec_gre_relay.so",
+    "lib/ettercap/ec_gw_discover.so",
+    "lib/ettercap/ec_isolate.so",
+    "lib/ettercap/ec_krb5_downgrade.so",
+    "lib/ettercap/ec_link_type.so",
+    "lib/ettercap/ec_mdns_spoof.so",
+    "lib/ettercap/ec_nbns_spoof.so",
+    "lib/ettercap/ec_pptp_chapms1.so",
+    "lib/ettercap/ec_pptp_clear.so",
+    "lib/ettercap/ec_pptp_pap.so",
+    "lib/ettercap/ec_pptp_reneg.so",
+    "lib/ettercap/ec_rand_flood.so",
+    "lib/ettercap/ec_remote_browser.so",
+    "lib/ettercap/ec_reply_arp.so",
+    "lib/ettercap/ec_repoison_arp.so",
+    "lib/ettercap/ec_scan_poisoner.so",
+    "lib/ettercap/ec_search_promisc.so",
+    "lib/ettercap/ec_smb_clear.so",
+    "lib/ettercap/ec_smb_down.so",
+    "lib/ettercap/ec_smurf_attack.so",
+    "lib/ettercap/ec_sslstrip.so",
+    "lib/ettercap/ec_stp_mangler.so",
+    "lib/libettercap-ui.so",
+    "lib/libettercap.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libcrypto.so.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcurl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libformw.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libiconv.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libmenuw.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libncursesw.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnet.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpanelw.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpcap.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpcre.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libssl.so.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

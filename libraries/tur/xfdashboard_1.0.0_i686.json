@@ -1,0 +1,248 @@
+{
+  "package": "xfdashboard",
+  "version": "1.0.0",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "lib/libxfdashboard.so",
+    "lib/xfdashboard/plugins/autopin-windows.so",
+    "lib/xfdashboard/plugins/clock-view.so",
+    "lib/xfdashboard/plugins/gnome-shell-search-provider.so",
+    "lib/xfdashboard/plugins/hot-corner.so",
+    "lib/xfdashboard/plugins/middle-click-window-close.so",
+    "lib/xfdashboard/plugins/recently-used-search-provider.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libXcomposite.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libXdamage.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libXext.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libXfixes.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libXi.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libXinerama.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libXrandr.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libatk-1.0.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libcairo-gobject.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libcairo.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libclutter-1.0.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libcogl-pango.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libcogl-path.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libcogl.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libgarcon-1.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libgdk-3.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libgdk_pixbuf-2.0.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libgio-2.0.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libglib-2.0.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libgmodule-2.0.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libgobject-2.0.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libgthread-2.0.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libgtk-3.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libharfbuzz.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libjson-glib-1.0.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libpango-1.0.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libpangocairo-1.0.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libwnck-3.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libxfce4ui-2.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libxfce4util.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libxfconf-0.so",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib",
+        "/home/builder/.termux-build/_cache/android-r26b-api-24-v1/lib"
+      ]
+    }
+  ]
+}

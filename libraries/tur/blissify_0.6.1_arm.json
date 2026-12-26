@@ -1,0 +1,45 @@
+{
+  "package": "blissify",
+  "version": "0.6.1",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libavcodec.so.62",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libavdevice.so.62",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libavformat.so.62",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libavutil.so.60",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsqlite3.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libswresample.so.6",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

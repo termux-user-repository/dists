@@ -1,0 +1,40 @@
+{
+  "package": "libllvm-13",
+  "version": "13.0.1-2",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [
+    "lib/libLLVM-13.so",
+    "opt/libllvm-13/lib/libLLVM-13.0.1.so",
+    "opt/libllvm-13/lib/libLLVM-13.so",
+    "opt/libllvm-13/lib/libLLVM.so",
+    "opt/libllvm-13/lib/libLTO.so",
+    "opt/libllvm-13/lib/libRemarks.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libffi.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libncursesw.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

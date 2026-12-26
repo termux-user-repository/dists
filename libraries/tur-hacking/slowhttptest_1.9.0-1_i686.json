@@ -1,0 +1,21 @@
+{
+  "package": "slowhttptest",
+  "version": "1.9.0-1",
+  "architecture": "i686",
+  "component": "tur-hacking",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libssl.so.4",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "package": "s-nail",
+  "version": "14.9.24-2",
+  "architecture": "x86_64",
+  "component": "tur-on-device",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libcrypto.so.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libiconv.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libidn2.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libncursesw.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libssl.so.4",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

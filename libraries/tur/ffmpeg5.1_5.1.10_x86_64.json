@@ -1,0 +1,230 @@
+{
+  "package": "ffmpeg5.1",
+  "version": "5.1.10",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "opt/ffmpeg5.1/lib/libavcodec.so",
+    "opt/ffmpeg5.1/lib/libavcodec.so.59",
+    "opt/ffmpeg5.1/lib/libavcodec.so.59.37.100",
+    "opt/ffmpeg5.1/lib/libavdevice.so",
+    "opt/ffmpeg5.1/lib/libavdevice.so.59",
+    "opt/ffmpeg5.1/lib/libavdevice.so.59.7.100",
+    "opt/ffmpeg5.1/lib/libavfilter.so",
+    "opt/ffmpeg5.1/lib/libavfilter.so.8",
+    "opt/ffmpeg5.1/lib/libavfilter.so.8.44.100",
+    "opt/ffmpeg5.1/lib/libavformat.so",
+    "opt/ffmpeg5.1/lib/libavformat.so.59",
+    "opt/ffmpeg5.1/lib/libavformat.so.59.27.100",
+    "opt/ffmpeg5.1/lib/libavutil.so",
+    "opt/ffmpeg5.1/lib/libavutil.so.57",
+    "opt/ffmpeg5.1/lib/libavutil.so.57.28.100",
+    "opt/ffmpeg5.1/lib/libpostproc.so",
+    "opt/ffmpeg5.1/lib/libpostproc.so.56",
+    "opt/ffmpeg5.1/lib/libpostproc.so.56.6.100",
+    "opt/ffmpeg5.1/lib/libswresample.so",
+    "opt/ffmpeg5.1/lib/libswresample.so.4",
+    "opt/ffmpeg5.1/lib/libswresample.so.4.7.100",
+    "opt/ffmpeg5.1/lib/libswscale.so",
+    "opt/ffmpeg5.1/lib/libswscale.so.6",
+    "opt/ffmpeg5.1/lib/libswscale.so.6.7.100"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-glob.so",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libaom.so",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libass.so",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libbluray.so.3",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libbz2.so.1.0",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdav1d.so",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfreetype.so",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgme.so",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgnutls.so",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libiconv.so",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "liblzma.so.5",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libmp3lame.so",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopus.so",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "librav1e.so",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsoxr.so",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtheoradec.so",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtheoraenc.so",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libvidstab.so",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libvorbis.so",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libvorbisenc.so",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libvpx.so.12",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwebp.so",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwebpmux.so",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libx264.so.164",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libx265.so",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxml2.so.16",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxvidcore.so.4",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "opt/ffmpeg5.1/lib",
+        "lib"
+      ]
+    }
+  ]
+}

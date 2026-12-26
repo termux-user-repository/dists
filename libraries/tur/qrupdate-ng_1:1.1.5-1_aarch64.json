@@ -1,0 +1,19 @@
+{
+  "package": "qrupdate-ng",
+  "version": "1:1.1.5-1",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [
+    "lib/libqrupdate.so",
+    "lib/libqrupdate.so.1",
+    "lib/libqrupdate.so.1.1.5"
+  ],
+  "libraries": [
+    {
+      "soname": "libopenblas.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

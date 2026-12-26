@@ -1,0 +1,23 @@
+{
+  "package": "libxml2-python",
+  "version": "2.13.4-1",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "lib/python3.12/site-packages/libxml2mod.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libpython3.12.so.1.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxml2.so.2",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

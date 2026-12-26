@@ -1,0 +1,140 @@
+{
+  "package": "mesa-zink",
+  "version": "22.0.5-5",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "lib/dri/kms_swrast_dri.so",
+    "lib/dri/swrast_dri.so",
+    "lib/dri/virtio_gpu_dri.so",
+    "lib/dri/zink_dri.so",
+    "lib/libEGL_mesa.so",
+    "lib/libEGL_mesa.so.0",
+    "lib/libGLX_mesa.so",
+    "lib/libGLX_mesa.so.0",
+    "lib/libgbm.so",
+    "lib/libglapi.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libX11-xcb.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXext.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXfixes.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXxf86vm.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-shmem.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdrm.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libncursesw.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb-dri2.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb-dri3.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb-glx.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb-present.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb-shm.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb-sync.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb-xfixes.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxshmfence.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libzstd.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

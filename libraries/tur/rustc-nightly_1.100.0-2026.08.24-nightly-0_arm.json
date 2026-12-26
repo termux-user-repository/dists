@@ -1,0 +1,88 @@
+{
+  "package": "rustc-nightly",
+  "version": "1.100.0-2026.08.24-nightly-0",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "opt/rust-nightly/lib/libdarling_macro-2b7649391500c38d.so",
+    "opt/rust-nightly/lib/libderive_setters-93663f217f748339.so",
+    "opt/rust-nightly/lib/libderive_where-6358a7b65e661d8d.so",
+    "opt/rust-nightly/lib/libdisplaydoc-9dc7de7f869d4431.so",
+    "opt/rust-nightly/lib/libproc_macro_hack-746abc24d3efb7f1.so",
+    "opt/rust-nightly/lib/libref_cast_impl-5231b78449eec219.so",
+    "opt/rust-nightly/lib/librustc_driver-2dcf30108c329905.so",
+    "opt/rust-nightly/lib/librustc_index_macros-d3ef43c12889df1e.so",
+    "opt/rust-nightly/lib/librustc_macros-f2781d2cbbf724cf.so",
+    "opt/rust-nightly/lib/librustc_type_ir_macros-44268cd14f52ad4a.so",
+    "opt/rust-nightly/lib/libschemars_derive-128c522b7341c98f.so",
+    "opt/rust-nightly/lib/libserde_derive-38840ba3db59e062.so",
+    "opt/rust-nightly/lib/libstd-91899710d0e284f7.so",
+    "opt/rust-nightly/lib/libthiserror_impl-de30394b053df7c0.so",
+    "opt/rust-nightly/lib/libtracing_attributes-0f65edec861e11bc.so",
+    "opt/rust-nightly/lib/libunic_langid_macros_impl-7dbd6bde24d15e18.so",
+    "opt/rust-nightly/lib/libyoke_derive-6614b2ee6d41eca5.so",
+    "opt/rust-nightly/lib/libzerofrom_derive-0dd353d770f52d08.so",
+    "opt/rust-nightly/lib/libzerovec_derive-6b8a680e48d676c4.so",
+    "opt/rust-nightly/lib/rustlib/armv7-linux-androideabi/lib/libdarling_macro-2b7649391500c38d.so",
+    "opt/rust-nightly/lib/rustlib/armv7-linux-androideabi/lib/libderive_setters-93663f217f748339.so",
+    "opt/rust-nightly/lib/rustlib/armv7-linux-androideabi/lib/libderive_where-6358a7b65e661d8d.so",
+    "opt/rust-nightly/lib/rustlib/armv7-linux-androideabi/lib/libdisplaydoc-9dc7de7f869d4431.so",
+    "opt/rust-nightly/lib/rustlib/armv7-linux-androideabi/lib/libproc_macro_hack-746abc24d3efb7f1.so",
+    "opt/rust-nightly/lib/rustlib/armv7-linux-androideabi/lib/libref_cast_impl-5231b78449eec219.so",
+    "opt/rust-nightly/lib/rustlib/armv7-linux-androideabi/lib/librustc_driver-2dcf30108c329905.so",
+    "opt/rust-nightly/lib/rustlib/armv7-linux-androideabi/lib/librustc_index_macros-d3ef43c12889df1e.so",
+    "opt/rust-nightly/lib/rustlib/armv7-linux-androideabi/lib/librustc_macros-f2781d2cbbf724cf.so",
+    "opt/rust-nightly/lib/rustlib/armv7-linux-androideabi/lib/librustc_type_ir_macros-44268cd14f52ad4a.so",
+    "opt/rust-nightly/lib/rustlib/armv7-linux-androideabi/lib/libschemars_derive-128c522b7341c98f.so",
+    "opt/rust-nightly/lib/rustlib/armv7-linux-androideabi/lib/libserde_derive-38840ba3db59e062.so",
+    "opt/rust-nightly/lib/rustlib/armv7-linux-androideabi/lib/libthiserror_impl-de30394b053df7c0.so",
+    "opt/rust-nightly/lib/rustlib/armv7-linux-androideabi/lib/libtracing_attributes-0f65edec861e11bc.so",
+    "opt/rust-nightly/lib/rustlib/armv7-linux-androideabi/lib/libunic_langid_macros_impl-7dbd6bde24d15e18.so",
+    "opt/rust-nightly/lib/rustlib/armv7-linux-androideabi/lib/libyoke_derive-6614b2ee6d41eca5.so",
+    "opt/rust-nightly/lib/rustlib/armv7-linux-androideabi/lib/libzerofrom_derive-0dd353d770f52d08.so",
+    "opt/rust-nightly/lib/rustlib/armv7-linux-androideabi/lib/libzerovec_derive-6b8a680e48d676c4.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libLLVM.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-execinfo.so",
+      "paths": [
+        "opt/rust-nightly/lib/rustlib/armv7-linux-androideabi/lib",
+        "opt/rust-nightly/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcrypto.so.3",
+      "paths": [
+        "opt/rust-nightly/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libssl.so.3",
+      "paths": [
+        "opt/rust-nightly/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "opt/rust-nightly/lib",
+        "lib"
+      ]
+    }
+  ]
+}

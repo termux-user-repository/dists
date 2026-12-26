@@ -1,0 +1,49 @@
+{
+  "package": "openvdb",
+  "version": "13.0.0-1",
+  "architecture": "aarch64",
+  "component": "tur-on-device",
+  "provides": [
+    "lib/libopenvdb.so",
+    "lib/libopenvdb.so.13.0",
+    "lib/libopenvdb.so.13.0.0"
+  ],
+  "libraries": [
+    {
+      "soname": "libImath-3_2.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libblosc.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libboost_iostreams.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtbb.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

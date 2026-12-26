@@ -1,0 +1,89 @@
+{
+  "package": "openslide",
+  "version": "4.0.1",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [
+    "lib/libopenslide.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libcairo.so.2",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdicom.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgio-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libglib-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgobject-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libjpeg.so.8",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopenjp2.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpng16.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsqlite3.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtiff.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxml2.so.16",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libzstd.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

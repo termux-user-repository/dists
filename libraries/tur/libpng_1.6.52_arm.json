@@ -1,0 +1,18 @@
+{
+  "package": "libpng",
+  "version": "1.6.52",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "lib/libpng.so",
+    "lib/libpng16.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

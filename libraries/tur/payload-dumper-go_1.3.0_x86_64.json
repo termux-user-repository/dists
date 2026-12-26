@@ -1,0 +1,15 @@
+{
+  "package": "payload-dumper-go",
+  "version": "1.3.0",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "liblzma.so.5",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

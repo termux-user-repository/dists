@@ -1,0 +1,70 @@
+{
+  "package": "astrometry.net",
+  "version": "0.97-3",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "lib/libastrometry.so",
+    "lib/python/astrometry/libkd/spherematch_c.cpython-314-i686-linux-android.so",
+    "lib/python/astrometry/plot/_plotstuff_c.cpython-314-i686-linux-android.so",
+    "lib/python/astrometry/sdss/_cutils.cpython-314-i686-linux-android.so",
+    "lib/python/astrometry/solver/_solver.cpython-314-i686-linux-android.so",
+    "lib/python/astrometry/util/_util.cpython-314-i686-linux-android.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-glob.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcairo.so.2",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcfitsio.so.10",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libjpeg.so.8",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnetpbm.so.11",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpng16.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.14.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwcs.so.8",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

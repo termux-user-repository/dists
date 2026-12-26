@@ -1,0 +1,19 @@
+{
+  "package": "openalut",
+  "version": "1.1.0-1",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "lib/libalut.so",
+    "lib/libalut.so.0",
+    "lib/libalut.so.0.1.0"
+  ],
+  "libraries": [
+    {
+      "soname": "libopenal.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "package": "fastcompmgr",
+  "version": "0.6.1",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXcomposite.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXdamage.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXfixes.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXrender.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

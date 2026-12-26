@@ -1,0 +1,35 @@
+{
+  "package": "python3.11-tkinter",
+  "version": "3.11.18",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/python3.11/lib-dynload/_tkinter.cpython-311.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.11.so.1.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtcl8.6.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtk8.6.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "package": "libicu69",
+  "version": "69.1-1",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "lib/libicudata69.so",
+    "lib/libicudata69.so.69",
+    "lib/libicudata69.so.69.1",
+    "lib/libicui18n69.so",
+    "lib/libicui18n69.so.69",
+    "lib/libicui18n69.so.69.1",
+    "lib/libicuio69.so",
+    "lib/libicuio69.so.69",
+    "lib/libicuio69.so.69.1",
+    "lib/libicuuc69.so",
+    "lib/libicuuc69.so.69",
+    "lib/libicuuc69.so.69.1",
+    "opt/libicu69/lib/libicudata69.so",
+    "opt/libicu69/lib/libicudata69.so.69",
+    "opt/libicu69/lib/libicudata69.so.69.1",
+    "opt/libicu69/lib/libicui18n69.so",
+    "opt/libicu69/lib/libicui18n69.so.69",
+    "opt/libicu69/lib/libicui18n69.so.69.1",
+    "opt/libicu69/lib/libicuio69.so",
+    "opt/libicu69/lib/libicuio69.so.69",
+    "opt/libicu69/lib/libicuio69.so.69.1",
+    "opt/libicu69/lib/libicuuc69.so",
+    "opt/libicu69/lib/libicuuc69.so.69",
+    "opt/libicu69/lib/libicuuc69.so.69.1"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

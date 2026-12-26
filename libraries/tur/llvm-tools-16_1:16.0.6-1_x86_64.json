@@ -1,0 +1,37 @@
+{
+  "package": "llvm-tools-16",
+  "version": "1:16.0.6-1",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "data/data/com.termux/files/usr/opt/libllvm-16/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libncursesw.so.6",
+      "paths": [
+        "data/data/com.termux/files/usr/opt/libllvm-16/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "data/data/com.termux/files/usr/opt/libllvm-16/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libzstd.so.1",
+      "paths": [
+        "data/data/com.termux/files/usr/opt/libllvm-16/lib",
+        "lib"
+      ]
+    }
+  ]
+}

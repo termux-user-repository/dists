@@ -1,0 +1,39 @@
+{
+  "package": "lemonbar-xft",
+  "version": "1.3",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libX11-xcb.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXft.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb-randr.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

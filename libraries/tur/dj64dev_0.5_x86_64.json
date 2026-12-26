@@ -1,0 +1,25 @@
+{
+  "package": "dj64dev",
+  "version": "0.5",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "i386-pc-dj64/lib64/libdj64.so",
+    "i386-pc-dj64/lib64/libdj64.so.0",
+    "i386-pc-dj64/lib64/libdj64.so.0.2",
+    "lib/libdjdev64.so",
+    "lib/libdjdev64.so.0",
+    "lib/libdjdev64.so.0.2",
+    "lib/libdjstub64.so",
+    "lib/libdjstub64.so.0",
+    "lib/libdjstub64.so.0.2"
+  ],
+  "libraries": [
+    {
+      "soname": "libelf.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

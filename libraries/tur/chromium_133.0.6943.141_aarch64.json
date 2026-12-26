@@ -1,0 +1,209 @@
+{
+  "package": "chromium",
+  "version": "133.0.6943.141",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [
+    "lib/chromium/libEGL.so",
+    "lib/chromium/libGLESv2.so",
+    "lib/chromium/libVkICD_mock_icd.so",
+    "lib/chromium/libVkLayer_khronos_validation.so",
+    "lib/chromium/libffmpeg.so",
+    "lib/chromium/libvk_swiftshader.so",
+    "lib/chromium/libvulkan.so.1"
+  ],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXcomposite.so",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXdamage.so",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXext.so",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXfixes.so",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXrandr.so",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-shmem.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatk-1.0.so.0",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatk-bridge-2.0.so.0",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatspi.so.0",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcairo.so.2",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcups.so.2",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdbus-1.so",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libexpat.so.1",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libffi.so",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfontconfig.so",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgbm.so",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgio-2.0.so.0",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libglib-2.0.so.0",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgobject-2.0.so.0",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnspr4.so",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnss3.so",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnssutil3.so",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpango-1.0.so.0",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsmime3.so",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxkbcommon.so",
+      "paths": [
+        "lib/chromium",
+        "lib"
+      ]
+    }
+  ]
+}

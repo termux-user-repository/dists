@@ -1,0 +1,82 @@
+{
+  "package": "python-scikit-image",
+  "version": "0.26.0-4",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "lib/python3.14/site-packages/skimage/_shared/fast_exp.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/_shared/geometry.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/_shared/interpolation.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/_shared/transform.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/draw/_draw.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/feature/_canny_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/feature/_cascade.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/feature/_haar.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/feature/_hessian_det_appx.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/feature/_hoghistogram.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/feature/_sift.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/feature/_texture.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/feature/brief_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/feature/censure_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/feature/corner_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/feature/orb_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/filters/_multiotsu.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/filters/rank/bilateral_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/filters/rank/core_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/filters/rank/core_cy_3d.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/filters/rank/generic_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/filters/rank/percentile_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/graph/_mcp.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/graph/_ncut_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/graph/_spath.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/graph/heap.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/measure/_ccomp.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/measure/_find_contours_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/measure/_marching_cubes_lewiner_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/measure/_moments_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/measure/_pnpoly.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/morphology/_convex_hull.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/morphology/_extrema_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/morphology/_flood_fill_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/morphology/_grayreconstruct.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/morphology/_max_tree.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/morphology/_misc_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/morphology/_skeletonize_lee_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/morphology/_skeletonize_various_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/restoration/_denoise_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/restoration/_inpaint.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/restoration/_nl_means_denoising.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/restoration/_rolling_ball_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/restoration/_unwrap_1d.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/restoration/_unwrap_2d.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/restoration/_unwrap_3d.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/segmentation/_felzenszwalb_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/segmentation/_quickshift_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/segmentation/_slic.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/segmentation/_watershed_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/transform/_hough_transform.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/transform/_radon_transform.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/transform/_warps_cy.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/skimage/util/_remap.cpython-314-arm-linux-androideabi.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-complex-math.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.14.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

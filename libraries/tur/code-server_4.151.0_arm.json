@@ -1,0 +1,17 @@
+{
+  "package": "code-server",
+  "version": "4.151.0",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "lib/code-server/lib/vscode/extensions/microsoft-authentication/dist/libmsalruntime.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

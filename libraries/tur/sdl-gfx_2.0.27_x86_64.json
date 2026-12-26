@@ -1,0 +1,17 @@
+{
+  "package": "sdl-gfx",
+  "version": "2.0.27",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/libSDL_gfx.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libSDL.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

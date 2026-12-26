@@ -1,0 +1,23 @@
+{
+  "package": "python-is-python3.7",
+  "version": "3.7.17",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [
+    "lib/libpython3.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.7m.so.1.0",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

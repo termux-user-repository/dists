@@ -1,0 +1,21 @@
+{
+  "package": "doukutsu-rs",
+  "version": "1.0.0",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libSDL2-2.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libasound.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

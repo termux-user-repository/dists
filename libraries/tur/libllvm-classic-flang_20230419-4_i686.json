@@ -1,0 +1,57 @@
+{
+  "package": "libllvm-classic-flang",
+  "version": "20230419-4",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "lib/libLLVM-15.so",
+    "opt/classic-flang/lib/clang/15.0.3/lib/linux/libclang_rt.asan-i686-android.so",
+    "opt/classic-flang/lib/clang/15.0.3/lib/linux/libclang_rt.ubsan_minimal-i686-android.so",
+    "opt/classic-flang/lib/clang/15.0.3/lib/linux/libclang_rt.ubsan_standalone-i686-android.so",
+    "opt/classic-flang/lib/libLLVM-15.0.3.so",
+    "opt/classic-flang/lib/libLLVM-15.so",
+    "opt/classic-flang/lib/libLLVM.so",
+    "opt/classic-flang/lib/libLTO.so",
+    "opt/classic-flang/lib/libRemarks.so",
+    "opt/classic-flang/lib/libarcher.so",
+    "opt/classic-flang/lib/libclang-cpp.so",
+    "opt/classic-flang/lib/libclang.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "opt/classic-flang/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libffi.so",
+      "paths": [
+        "opt/classic-flang/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libncursesw.so.6",
+      "paths": [
+        "opt/classic-flang/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "opt/classic-flang/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libzstd.so.1",
+      "paths": [
+        "opt/classic-flang/lib",
+        "lib"
+      ]
+    }
+  ]
+}

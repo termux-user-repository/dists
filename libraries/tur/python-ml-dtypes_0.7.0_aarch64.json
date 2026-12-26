@@ -1,0 +1,23 @@
+{
+  "package": "python-ml-dtypes",
+  "version": "0.7.0",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [
+    "lib/python3.14/site-packages/ml_dtypes/_ml_dtypes_ext.cpython-314-aarch64-linux-android.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.14.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

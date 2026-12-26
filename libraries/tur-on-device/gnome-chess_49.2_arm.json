@@ -1,0 +1,63 @@
+{
+  "package": "gnome-chess",
+  "version": "49.2",
+  "architecture": "arm",
+  "component": "tur-on-device",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libadwaita-1.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcairo.so.2",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgio-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libglib-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgobject-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgtk-4.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpango-1.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpangocairo-1.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "librsvg-2.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

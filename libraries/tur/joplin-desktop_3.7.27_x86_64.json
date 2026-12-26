@@ -1,0 +1,77 @@
+{
+  "package": "joplin-desktop",
+  "version": "3.7.27",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "opt/joplin-desktop/resources/app.asar.unpacked/node_modules/onnxruntime-node/bin/napi-v6/linux/x64/libonnxruntime.so.1"
+  ],
+  "libraries": [
+    {
+      "soname": "ld-linux-x86-64.so.2",
+      "paths": [
+        "opt/joplin-desktop/resources/app.asar.unpacked/node_modules/onnxruntime-node/bin/napi-v6/linux/x64"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc.so.6",
+      "paths": [
+        "opt/joplin-desktop/resources/app.asar.unpacked/node_modules/onnxruntime-node/bin/napi-v6/linux/x64"
+      ]
+    },
+    {
+      "soname": "libdl.so.2",
+      "paths": [
+        "opt/joplin-desktop/resources/app.asar.unpacked/node_modules/onnxruntime-node/bin/napi-v6/linux/x64"
+      ]
+    },
+    {
+      "soname": "libgcc_s.so.1",
+      "paths": [
+        "opt/joplin-desktop/resources/app.asar.unpacked/node_modules/onnxruntime-node/bin/napi-v6/linux/x64"
+      ]
+    },
+    {
+      "soname": "libglib-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libm.so.6",
+      "paths": [
+        "opt/joplin-desktop/resources/app.asar.unpacked/node_modules/onnxruntime-node/bin/napi-v6/linux/x64"
+      ]
+    },
+    {
+      "soname": "libpthread.so.0",
+      "paths": [
+        "opt/joplin-desktop/resources/app.asar.unpacked/node_modules/onnxruntime-node/bin/napi-v6/linux/x64"
+      ]
+    },
+    {
+      "soname": "librt.so.1",
+      "paths": [
+        "opt/joplin-desktop/resources/app.asar.unpacked/node_modules/onnxruntime-node/bin/napi-v6/linux/x64"
+      ]
+    },
+    {
+      "soname": "libsecret-1.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libstdc++.so.6",
+      "paths": [
+        "opt/joplin-desktop/resources/app.asar.unpacked/node_modules/onnxruntime-node/bin/napi-v6/linux/x64"
+      ]
+    }
+  ]
+}

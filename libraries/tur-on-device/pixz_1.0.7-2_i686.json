@@ -1,0 +1,21 @@
+{
+  "package": "pixz",
+  "version": "1.0.7-2",
+  "architecture": "i686",
+  "component": "tur-on-device",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libarchive.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "liblzma.so.5",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "package": "octave",
+  "version": "1:9.2.0-1",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/octave/9.2.0/liboctave.so",
+    "lib/octave/9.2.0/liboctinterp.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libGraphicsMagick++.so",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libGraphicsMagick.so",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libamd.so.3",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libarpack.so.2",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libbz2.so.1.0",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libcamd.so.3",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libccolamd.so.3",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libcholmod.so.5",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libcolamd.so.3",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libcrypto.so.4",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libcurl.so",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libcxsparse.so.4",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libfftw3.so",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libfftw3_threads.so",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libfftw3f.so",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libfftw3f_threads.so",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libfontconfig.so",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libfreetype.so",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libglpk.so.40",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libhdf5.so",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libiconv.so",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libklu.so.2",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libopenblas.so",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libpcre2-8.so",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libportaudio.so.2",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libqhull_r.so",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libqrupdate.so.1",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libreadline.so.8",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libsndfile.so",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libspqr.so.4",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libsuitesparseconfig.so.7",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libsundials_core.so.7",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libsundials_ida.so.7",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libsundials_nvecserial.so.7",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libsundials_sunlinsolklu.so.5",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libumfpack.so.6",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib",
+        "lib/octave/9.2.0"
+      ]
+    }
+  ]
+}

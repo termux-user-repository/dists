@@ -1,0 +1,35 @@
+{
+  "package": "libcwidget",
+  "version": "0.5.18-4",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "lib/libcwidget.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libiconv.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libncursesw.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsigc-2.0.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

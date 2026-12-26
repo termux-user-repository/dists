@@ -1,0 +1,19 @@
+{
+  "package": "qqwing",
+  "version": "1.3.4-1",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "lib/libqqwing.so",
+    "lib/libqqwing.so.2",
+    "lib/libqqwing.so.2.1.0"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

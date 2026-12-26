@@ -1,0 +1,42 @@
+{
+  "package": "libraw",
+  "version": "0.21.1-1",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "lib/libraw.so",
+    "lib/libraw_r.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libjasper.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libjpeg.so.8",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "liblcms2.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

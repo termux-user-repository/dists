@@ -1,0 +1,51 @@
+{
+  "package": "extremetuxracer",
+  "version": "0.8.4",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libGLU.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libOpenGL.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsfml-audio.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsfml-graphics.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsfml-system.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsfml-window.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

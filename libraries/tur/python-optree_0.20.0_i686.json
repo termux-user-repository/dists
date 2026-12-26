@@ -1,0 +1,23 @@
+{
+  "package": "python-optree",
+  "version": "0.20.0",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "lib/python3.14/site-packages/optree/_C.cpython-314-i686-linux-android.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.14.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

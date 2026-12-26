@@ -1,0 +1,57 @@
+{
+  "package": "marsshooter",
+  "version": "0.7.6-2021.10.17-0",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libGL.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfribidi.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsfml-audio.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsfml-graphics.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsfml-system.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsfml-window.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtag.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

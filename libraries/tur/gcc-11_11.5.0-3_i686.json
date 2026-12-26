@@ -1,0 +1,53 @@
+{
+  "package": "gcc-11",
+  "version": "11.5.0-3",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "libexec/gcc/i686-linux-android/11.5.0/liblto_plugin.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgmp.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libisl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libmpc.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libmpfr.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libzstd.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

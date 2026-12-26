@@ -1,0 +1,45 @@
+{
+  "package": "keyfinder-cli",
+  "version": "1.1.5",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libavcodec.so.62",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libavformat.so.62",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libavutil.so.60",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libkeyfinder.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libswresample.so.6",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

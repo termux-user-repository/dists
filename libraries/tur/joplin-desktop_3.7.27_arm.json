@@ -1,0 +1,30 @@
+{
+  "package": "joplin-desktop",
+  "version": "3.7.27",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "opt/joplin-desktop/resources/app.asar.unpacked/node_modules/onnxruntime-node/bin/napi-v6/linux/arm64/libonnxruntime.so.1",
+    "opt/joplin-desktop/resources/app.asar.unpacked/node_modules/onnxruntime-node/bin/napi-v6/linux/x64/libonnxruntime.so.1"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libglib-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsecret-1.so.0",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

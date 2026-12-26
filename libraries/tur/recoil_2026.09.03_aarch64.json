@@ -1,0 +1,94 @@
+{
+  "package": "recoil",
+  "version": "2026.09.03",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [
+    "lib/libunitsync.so",
+    "share/games/spring/AI/Interfaces/C/0.1/libAIInterface.so",
+    "share/games/spring/AI/Skirmish/BARb/stable/libSkirmishAI.so",
+    "share/games/spring/AI/Skirmish/CircuitAI/stable/libSkirmishAI.so",
+    "share/games/spring/AI/Skirmish/CppTestAI/0.1/libSkirmishAI.so",
+    "share/games/spring/AI/Skirmish/NullAI/0.1/libSkirmishAI.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libIL.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libSDL2-2.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXcursor.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-execinfo.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-wordexp.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcurl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfontconfig.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfreetype.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopenal.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libvorbisfile.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

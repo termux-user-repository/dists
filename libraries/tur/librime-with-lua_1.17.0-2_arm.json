@@ -1,0 +1,53 @@
+{
+  "package": "librime-with-lua",
+  "version": "1.17.0-2",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "lib/librime.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libglog.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libleveldb.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "liblua5.4.so.5.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libmarisa.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopencc.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libyaml-cpp.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

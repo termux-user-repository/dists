@@ -1,0 +1,19 @@
+{
+  "package": "liblangtag",
+  "version": "0.6.7-1",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "lib/liblangtag.so",
+    "lib/liblangtag/liblangtag-ext-ldml-t.so",
+    "lib/liblangtag/liblangtag-ext-ldml-u.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libxml2.so.16",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

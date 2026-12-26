@@ -1,0 +1,27 @@
+{
+  "package": "github-desktop",
+  "version": "4.0.2.0",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libglib-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsecret-1.so.0",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

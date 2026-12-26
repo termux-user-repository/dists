@@ -1,0 +1,46 @@
+{
+  "package": "glib",
+  "version": "2.80.5-1",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/libgio-2.0.so",
+    "lib/libgirepository-2.0.so",
+    "lib/libglib-2.0.so",
+    "lib/libgmodule-2.0.so",
+    "lib/libgobject-2.0.so",
+    "lib/libgthread-2.0.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libffi.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libiconv.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpcre2-8.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

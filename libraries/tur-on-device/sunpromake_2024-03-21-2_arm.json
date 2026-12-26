@@ -1,0 +1,24 @@
+{
+  "package": "sunpromake",
+  "version": "2024-03-21-2",
+  "architecture": "arm",
+  "component": "tur-on-device",
+  "provides": [
+    "lib/libmakestate.so",
+    "lib/libmakestate.so.1.0"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-shmem.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

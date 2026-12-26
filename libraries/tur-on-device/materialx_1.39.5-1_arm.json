@@ -1,0 +1,108 @@
+{
+  "package": "materialx",
+  "version": "1.39.5-1",
+  "architecture": "arm",
+  "component": "tur-on-device",
+  "provides": [
+    "lib/libMaterialXCore.so",
+    "lib/libMaterialXCore.so.1",
+    "lib/libMaterialXCore.so.1.39.5",
+    "lib/libMaterialXFormat.so",
+    "lib/libMaterialXFormat.so.1",
+    "lib/libMaterialXFormat.so.1.39.5",
+    "lib/libMaterialXGenGlsl.so",
+    "lib/libMaterialXGenGlsl.so.1",
+    "lib/libMaterialXGenGlsl.so.1.39.5",
+    "lib/libMaterialXGenHw.so",
+    "lib/libMaterialXGenHw.so.1",
+    "lib/libMaterialXGenHw.so.1.39.5",
+    "lib/libMaterialXGenMdl.so",
+    "lib/libMaterialXGenMdl.so.1",
+    "lib/libMaterialXGenMdl.so.1.39.5",
+    "lib/libMaterialXGenMsl.so",
+    "lib/libMaterialXGenMsl.so.1",
+    "lib/libMaterialXGenMsl.so.1.39.5",
+    "lib/libMaterialXGenOsl.so",
+    "lib/libMaterialXGenOsl.so.1",
+    "lib/libMaterialXGenOsl.so.1.39.5",
+    "lib/libMaterialXGenShader.so",
+    "lib/libMaterialXGenShader.so.1",
+    "lib/libMaterialXGenShader.so.1.39.5",
+    "lib/libMaterialXGenSlang.so",
+    "lib/libMaterialXGenSlang.so.1",
+    "lib/libMaterialXGenSlang.so.1.39.5",
+    "lib/libMaterialXRender.so",
+    "lib/libMaterialXRender.so.1",
+    "lib/libMaterialXRender.so.1.39.5",
+    "lib/libMaterialXRenderGlsl.so",
+    "lib/libMaterialXRenderGlsl.so.1",
+    "lib/libMaterialXRenderGlsl.so.1.39.5",
+    "lib/libMaterialXRenderHw.so",
+    "lib/libMaterialXRenderHw.so.1",
+    "lib/libMaterialXRenderHw.so.1.39.5",
+    "lib/libMaterialXRenderOsl.so",
+    "lib/libMaterialXRenderOsl.so.1",
+    "lib/libMaterialXRenderOsl.so.1.39.5",
+    "lib/python3.14/site-packages/MaterialX/PyMaterialXCore.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/MaterialX/PyMaterialXFormat.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/MaterialX/PyMaterialXGenGlsl.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/MaterialX/PyMaterialXGenMdl.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/MaterialX/PyMaterialXGenMsl.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/MaterialX/PyMaterialXGenOsl.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/MaterialX/PyMaterialXGenShader.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/MaterialX/PyMaterialXGenSlang.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/MaterialX/PyMaterialXRender.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/MaterialX/PyMaterialXRenderGlsl.cpython-314-arm-linux-androideabi.so",
+    "lib/python3.14/site-packages/MaterialX/PyMaterialXRenderOsl.cpython-314-arm-linux-androideabi.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libGLX.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libOpenColorIO.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libOpenImageIO.so.3.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libOpenImageIO_Util.so.3.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXt.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.14.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

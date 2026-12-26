@@ -1,0 +1,25 @@
+{
+  "package": "rife-ncnn-vulkan-tntwise",
+  "version": "20250613",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "opt/rife-ncnn-vulkan-tntwise/libvulkan.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "opt/rife-ncnn-vulkan-tntwise",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwebp.so",
+      "paths": [
+        "opt/rife-ncnn-vulkan-tntwise",
+        "lib"
+      ]
+    }
+  ]
+}

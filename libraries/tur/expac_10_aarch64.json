@@ -1,0 +1,21 @@
+{
+  "package": "expac",
+  "version": "10",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libalpm.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-glob.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

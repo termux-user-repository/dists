@@ -1,0 +1,23 @@
+{
+  "package": "libcef-host-tools-for-brow6el",
+  "version": "143.0.14+gdd46a37+chromium-143.0.7499.193-0",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [
+    "opt/libcef-host-tools-for-brow6el/libvk_swiftshader.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-shmem.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

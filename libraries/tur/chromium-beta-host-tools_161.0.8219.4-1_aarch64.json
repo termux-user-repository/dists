@@ -1,0 +1,17 @@
+{
+  "package": "chromium-beta-host-tools",
+  "version": "161.0.8219.4-1",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [
+    "opt/chromium-beta-host-tools/libvk_swiftshader.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-shmem.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

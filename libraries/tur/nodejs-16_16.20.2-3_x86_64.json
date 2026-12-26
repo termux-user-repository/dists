@@ -1,0 +1,49 @@
+{
+  "package": "nodejs-16",
+  "version": "16.20.2-3",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "opt/nodejs-16/lib",
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcares.so",
+      "paths": [
+        "opt/nodejs-16/lib",
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcrypto.so.1.1",
+      "paths": [
+        "opt/nodejs-16/lib",
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libssl.so.1.1",
+      "paths": [
+        "opt/nodejs-16/lib",
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "opt/nodejs-16/lib",
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    }
+  ]
+}

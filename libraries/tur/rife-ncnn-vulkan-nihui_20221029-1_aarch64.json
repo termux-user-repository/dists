@@ -1,0 +1,25 @@
+{
+  "package": "rife-ncnn-vulkan-nihui",
+  "version": "20221029-1",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [
+    "opt/rife-ncnn-vulkan-nihui/libvulkan.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "opt/rife-ncnn-vulkan-nihui",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwebp.so",
+      "paths": [
+        "opt/rife-ncnn-vulkan-nihui",
+        "lib"
+      ]
+    }
+  ]
+}

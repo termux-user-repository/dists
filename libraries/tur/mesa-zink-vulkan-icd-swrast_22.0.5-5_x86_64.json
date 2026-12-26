@@ -1,0 +1,95 @@
+{
+  "package": "mesa-zink-vulkan-icd-swrast",
+  "version": "22.0.5-5",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/libvulkan_lvp.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libX11-xcb.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-shmem.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdrm.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libncursesw.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb-dri3.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb-present.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb-randr.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb-shm.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb-sync.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxshmfence.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libzstd.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

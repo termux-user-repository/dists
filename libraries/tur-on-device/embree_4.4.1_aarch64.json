@@ -1,0 +1,24 @@
+{
+  "package": "embree",
+  "version": "4.4.1",
+  "architecture": "aarch64",
+  "component": "tur-on-device",
+  "provides": [
+    "lib/libembree4.so",
+    "lib/libembree4.so.4"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtbb.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

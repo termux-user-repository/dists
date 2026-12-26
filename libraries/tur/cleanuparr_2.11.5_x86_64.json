@@ -1,0 +1,17 @@
+{
+  "package": "cleanuparr",
+  "version": "2.11.5",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/cleanuparr/libMono.Unix.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libc.so.6",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "package": "libmongocrypt",
+  "version": "1:1.13.2-2",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/libkms_message.so",
+    "lib/libmongocrypt.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libbson-1.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcrypto.so.4",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

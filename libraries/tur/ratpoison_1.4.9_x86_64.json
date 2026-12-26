@@ -1,0 +1,33 @@
+{
+  "package": "ratpoison",
+  "version": "1.4.9",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXft.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXrandr.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXtst.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

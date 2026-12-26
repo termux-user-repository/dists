@@ -1,0 +1,41 @@
+{
+  "package": "libwpg",
+  "version": "0.3.4-2",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "lib/libwpg-0.3.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "librevenge-0.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "librevenge-generators-0.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "librevenge-stream-0.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwpd-0.10.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

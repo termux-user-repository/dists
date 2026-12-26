@@ -1,0 +1,35 @@
+{
+  "package": "python3.8-tkinter",
+  "version": "3.8.20",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/python3.8/lib-dynload/_tkinter.cpython-38.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.8.so.1.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtcl8.6.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtk8.6.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

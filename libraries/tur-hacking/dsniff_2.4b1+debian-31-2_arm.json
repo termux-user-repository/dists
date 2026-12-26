@@ -1,0 +1,51 @@
+{
+  "package": "dsniff",
+  "version": "2.4b1+debian-31-2",
+  "architecture": "arm",
+  "component": "tur-hacking",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libcrypto.so.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdb-18.1.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnet.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnids.so.1.26",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpcap.so.1",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libssl.so.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtirpc.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

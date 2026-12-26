@@ -1,0 +1,69 @@
+{
+  "package": "xpenguins",
+  "version": "3.2.1",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXext.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXpm.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-glob.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcairo.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgdk-3.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgdk_pixbuf-2.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libglib-2.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgobject-2.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgtk-3.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

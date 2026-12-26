@@ -1,0 +1,32 @@
+{
+  "package": "moarvm",
+  "version": "2026.08",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "lib/libmoar.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libffi.so",
+      "paths": [
+        "//data/data/com.termux/files/usr/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libuv.so",
+      "paths": [
+        "//data/data/com.termux/files/usr/lib",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libzstd.so.1",
+      "paths": [
+        "//data/data/com.termux/files/usr/lib",
+        "lib"
+      ]
+    }
+  ]
+}

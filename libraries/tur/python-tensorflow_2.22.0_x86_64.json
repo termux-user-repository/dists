@@ -1,0 +1,147 @@
+{
+  "package": "python-tensorflow",
+  "version": "2.22.0",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/python3.14/site-packages/tensorflow/compiler/mlir/lite/python/_pywrap_converter_api.so",
+    "lib/python3.14/site-packages/tensorflow/compiler/mlir/quantization/tensorflow/python/pywrap_function_lib.so",
+    "lib/python3.14/site-packages/tensorflow/compiler/mlir/quantization/tensorflow/python/pywrap_quantize_model.so",
+    "lib/python3.14/site-packages/tensorflow/compiler/mlir/stablehlo/stablehlo_extension.so",
+    "lib/python3.14/site-packages/tensorflow/compiler/mlir/tensorflow_to_stablehlo/python/pywrap_tensorflow_to_stablehlo.so",
+    "lib/python3.14/site-packages/tensorflow/compiler/tf2tensorrt/_pywrap_py_utils.so",
+    "lib/python3.14/site-packages/tensorflow/compiler/tf2xla/ops/_xla_ops.so",
+    "lib/python3.14/site-packages/tensorflow/libtensorflow_cc.so.2",
+    "lib/python3.14/site-packages/tensorflow/libtensorflow_framework.so.2",
+    "lib/python3.14/site-packages/tensorflow/lite/experimental/microfrontend/python/ops/_audio_microfrontend_op.so",
+    "lib/python3.14/site-packages/tensorflow/lite/python/_pywrap_analyzer_wrapper.so",
+    "lib/python3.14/site-packages/tensorflow/lite/python/_pywrap_modify_model_interface.so",
+    "lib/python3.14/site-packages/tensorflow/lite/python/_pywrap_string_util.so",
+    "lib/python3.14/site-packages/tensorflow/lite/python/_pywrap_tensorflow_interpreter_wrapper.so",
+    "lib/python3.14/site-packages/tensorflow/lite/python/_pywrap_tensorflow_lite_calibration_wrapper.so",
+    "lib/python3.14/site-packages/tensorflow/lite/python/_pywrap_tensorflow_lite_metrics_wrapper.so",
+    "lib/python3.14/site-packages/tensorflow/lite/python/format_converter_wrapper_pybind11.so",
+    "lib/python3.14/site-packages/tensorflow/lite/python/lib_pywrap_tflite_7_shared_object.so",
+    "lib/python3.14/site-packages/tensorflow/lite/python/libpywrap_tflite_common.so",
+    "lib/python3.14/site-packages/tensorflow/lite/python/pywrap_genai_ops.so",
+    "lib/python3.14/site-packages/tensorflow/python/_pywrap_dtensor_device.so",
+    "lib/python3.14/site-packages/tensorflow/python/_pywrap_mlir.so",
+    "lib/python3.14/site-packages/tensorflow/python/_pywrap_parallel_device.so",
+    "lib/python3.14/site-packages/tensorflow/python/_pywrap_py_exception_registry.so",
+    "lib/python3.14/site-packages/tensorflow/python/_pywrap_quantize_training.so",
+    "lib/python3.14/site-packages/tensorflow/python/_pywrap_sanitizers.so",
+    "lib/python3.14/site-packages/tensorflow/python/_pywrap_tensorflow_internal.so",
+    "lib/python3.14/site-packages/tensorflow/python/_pywrap_tfcompile.so",
+    "lib/python3.14/site-packages/tensorflow/python/_pywrap_tfe.so",
+    "lib/python3.14/site-packages/tensorflow/python/_pywrap_toco_api.so",
+    "lib/python3.14/site-packages/tensorflow/python/autograph/impl/testing/pybind_for_testing.so",
+    "lib/python3.14/site-packages/tensorflow/python/client/_pywrap_debug_events_writer.so",
+    "lib/python3.14/site-packages/tensorflow/python/client/_pywrap_device_lib.so",
+    "lib/python3.14/site-packages/tensorflow/python/client/_pywrap_events_writer.so",
+    "lib/python3.14/site-packages/tensorflow/python/client/_pywrap_tf_session.so",
+    "lib/python3.14/site-packages/tensorflow/python/data/experimental/service/_pywrap_server_lib.so",
+    "lib/python3.14/site-packages/tensorflow/python/data/experimental/service/_pywrap_snapshot_utils.so",
+    "lib/python3.14/site-packages/tensorflow/python/data/experimental/service/_pywrap_utils_exp.so",
+    "lib/python3.14/site-packages/tensorflow/python/flags_pybind.so",
+    "lib/python3.14/site-packages/tensorflow/python/framework/_dtypes.so",
+    "lib/python3.14/site-packages/tensorflow/python/framework/_op_def_library_pybind.so",
+    "lib/python3.14/site-packages/tensorflow/python/framework/_op_def_registry.so",
+    "lib/python3.14/site-packages/tensorflow/python/framework/_proto_comparators.so",
+    "lib/python3.14/site-packages/tensorflow/python/framework/_python_memory_checker_helper.so",
+    "lib/python3.14/site-packages/tensorflow/python/framework/_pywrap_python_api_dispatcher.so",
+    "lib/python3.14/site-packages/tensorflow/python/framework/_pywrap_python_op_gen.so",
+    "lib/python3.14/site-packages/tensorflow/python/framework/_test_metrics_util.so",
+    "lib/python3.14/site-packages/tensorflow/python/framework/lib_native_proto_caster.so",
+    "lib/python3.14/site-packages/tensorflow/python/grappler/_pywrap_tf_cluster.so",
+    "lib/python3.14/site-packages/tensorflow/python/grappler/_pywrap_tf_item.so",
+    "lib/python3.14/site-packages/tensorflow/python/grappler/_pywrap_tf_optimizer.so",
+    "lib/python3.14/site-packages/tensorflow/python/lib/core/_pywrap_py_func.so",
+    "lib/python3.14/site-packages/tensorflow/python/lib/io/_pywrap_file_io.so",
+    "lib/python3.14/site-packages/tensorflow/python/lib/io/_pywrap_record_io.so",
+    "lib/python3.14/site-packages/tensorflow/python/lib_pywrap_tensorflow_common.so",
+    "lib/python3.14/site-packages/tensorflow/python/platform/_pywrap_cpu_feature_guard.so",
+    "lib/python3.14/site-packages/tensorflow/python/platform/_pywrap_stacktrace_handler.so",
+    "lib/python3.14/site-packages/tensorflow/python/platform/_pywrap_tf2.so",
+    "lib/python3.14/site-packages/tensorflow/python/profiler/internal/_pywrap_profiler.so",
+    "lib/python3.14/site-packages/tensorflow/python/profiler/internal/_pywrap_profiler_plugin.so",
+    "lib/python3.14/site-packages/tensorflow/python/profiler/internal/_pywrap_traceme.so",
+    "lib/python3.14/site-packages/tensorflow/python/saved_model/pywrap_saved_model.so",
+    "lib/python3.14/site-packages/tensorflow/python/tpu/_pywrap_sparse_core_layout.so",
+    "lib/python3.14/site-packages/tensorflow/python/tpu/_pywrap_tpu_embedding.so",
+    "lib/python3.14/site-packages/tensorflow/python/util/_pywrap_checkpoint_reader.so",
+    "lib/python3.14/site-packages/tensorflow/python/util/_pywrap_determinism.so",
+    "lib/python3.14/site-packages/tensorflow/python/util/_pywrap_kernel_registry.so",
+    "lib/python3.14/site-packages/tensorflow/python/util/_pywrap_nest.so",
+    "lib/python3.14/site-packages/tensorflow/python/util/_pywrap_stat_summarizer.so",
+    "lib/python3.14/site-packages/tensorflow/python/util/_pywrap_tensor_float_32_execution.so",
+    "lib/python3.14/site-packages/tensorflow/python/util/_pywrap_tfprof.so",
+    "lib/python3.14/site-packages/tensorflow/python/util/_pywrap_transform_graph.so",
+    "lib/python3.14/site-packages/tensorflow/python/util/_pywrap_util_port.so",
+    "lib/python3.14/site-packages/tensorflow/python/util/_pywrap_utils.so",
+    "lib/python3.14/site-packages/tensorflow/python/util/_tf_stack.so",
+    "lib/python3.14/site-packages/tensorflow/python/util/fast_module_type.so",
+    "lib/python3.14/site-packages/tensorflow/python/util/pywrap_xla_ops.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcurl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libicudata.so.79",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libicui18n.so.79",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libicuuc.so.79",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libjpeg.so.8",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpng16.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.14.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsqlite3.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libz.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "package": "shiboken6",
+  "version": "6.11.2-1",
+  "architecture": "arm",
+  "component": "tur-on-device",
+  "provides": [
+    "lib/libshiboken6.cpython-314-arm-linux-androideabi.so",
+    "lib/libshiboken6.cpython-314-arm-linux-androideabi.so.6.11",
+    "lib/libshiboken6.cpython-314-arm-linux-androideabi.so.6.11.2",
+    "lib/python3.14/site-packages/shiboken6/Shiboken.cpython-314-arm-linux-androideabi.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libQt6Core.so.6",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libclang.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.14.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxml2.so.16",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxslt.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

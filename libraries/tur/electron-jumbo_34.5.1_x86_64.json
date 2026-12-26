@@ -1,0 +1,200 @@
+{
+  "package": "electron-jumbo",
+  "version": "34.5.1",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/electron-jumbo/libEGL.so",
+    "lib/electron-jumbo/libGLESv2.so",
+    "lib/electron-jumbo/libffmpeg.so",
+    "lib/electron-jumbo/libvk_swiftshader.so",
+    "lib/electron-jumbo/libvulkan.so.1"
+  ],
+  "libraries": [
+    {
+      "soname": "libX11.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXcomposite.so",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXdamage.so",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXext.so",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXfixes.so",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libXrandr.so",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-shmem.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatk-1.0.so.0",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatk-bridge-2.0.so.0",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libatspi.so.0",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcairo.so.2",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcups.so.2",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdbus-1.so",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libexpat.so.1",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libfontconfig.so",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgbm.so",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgio-2.0.so.0",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libglib-2.0.so.0",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgobject-2.0.so.0",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgtk-3.so.0",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnspr4.so",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnss3.so",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libnssutil3.so",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpango-1.0.so.0",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsmime3.so",
+      "paths": [
+        "lib/electron-jumbo",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxcb.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

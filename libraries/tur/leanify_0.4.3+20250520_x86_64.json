@@ -1,0 +1,21 @@
+{
+  "package": "leanify",
+  "version": "0.4.3+20250520",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libiconv.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

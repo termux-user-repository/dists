@@ -1,0 +1,41 @@
+{
+  "package": "gobject-introspection",
+  "version": "1.80.1-1",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "lib/libgirepository-1.0.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libffi.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgio-2.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libglib-2.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgmodule-2.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgobject-2.0.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}
