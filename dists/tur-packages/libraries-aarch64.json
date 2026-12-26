@@ -7050,9 +7050,9 @@
       "libraries": []
     },
     "gnome-chess": {
-      "version": "49.2",
+      "version": "50.1",
       "architecture": "aarch64",
-      "component": "tur-on-device",
+      "component": "tur",
       "provides": [],
       "libraries": [
         {
@@ -7086,7 +7086,7 @@
           ]
         },
         {
-          "soname": "libgtk-4.so",
+          "soname": "libgtk-4.so.1",
           "paths": [
             "lib"
           ]
@@ -7112,9 +7112,9 @@
       ]
     },
     "gnome-mahjongg": {
-      "version": "48.1",
+      "version": "51.2",
       "architecture": "aarch64",
-      "component": "tur-on-device",
+      "component": "tur",
       "provides": [],
       "libraries": [
         {
@@ -7125,12 +7125,6 @@
         },
         {
           "soname": "libcairo.so.2",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libgdk_pixbuf-2.0.so.0",
           "paths": [
             "lib"
           ]
@@ -7160,7 +7154,13 @@
           ]
         },
         {
-          "soname": "libgtk-4.so",
+          "soname": "libgtk-4.so.1",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "librsvg-2.so",
           "paths": [
             "lib"
           ]
@@ -7168,9 +7168,9 @@
       ]
     },
     "gnome-sudoku": {
-      "version": "49.0",
+      "version": "51.0.1",
       "architecture": "aarch64",
-      "component": "tur-on-device",
+      "component": "tur",
       "provides": [],
       "libraries": [
         {
@@ -7216,7 +7216,7 @@
           ]
         },
         {
-          "soname": "libgtk-4.so",
+          "soname": "libgtk-4.so.1",
           "paths": [
             "lib"
           ]
@@ -7426,9 +7426,9 @@
       "libraries": []
     },
     "gwc": {
-      "version": "0.22-06r3-0",
+      "version": "0.22-06r3-1",
       "architecture": "aarch64",
-      "component": "tur-on-device",
+      "component": "tur",
       "provides": [],
       "libraries": [
         {
@@ -17849,61 +17849,57 @@
       ]
     },
     "python-pandas": {
-      "version": "2.0.1",
+      "version": "3.0.6",
       "architecture": "aarch64",
-      "component": "tur-on-device",
+      "component": "tur",
       "provides": [
-        "lib/python3.11/site-packages/pandas/_libs/algos.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/arrays.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/groupby.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/hashing.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/hashtable.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/index.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/indexing.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/internals.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/interval.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/join.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/json.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/lib.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/missing.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/ops.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/ops_dispatch.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/parsers.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/properties.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/reduction.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/reshape.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/sparse.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/testing.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/tslib.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/tslibs/base.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/tslibs/ccalendar.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/tslibs/conversion.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/tslibs/dtypes.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/tslibs/fields.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/tslibs/nattype.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/tslibs/np_datetime.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/tslibs/offsets.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/tslibs/parsing.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/tslibs/period.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/tslibs/strptime.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/tslibs/timedeltas.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/tslibs/timestamps.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/tslibs/timezones.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/tslibs/tzconversion.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/tslibs/vectorized.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/window/aggregations.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/window/indexers.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/_libs/writers.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/io/sas/_byteswap.cpython-311.so",
-        "lib/python3.11/site-packages/pandas/io/sas/_sas.cpython-311.so"
+        "lib/python3.14/site-packages/pandas/_libs/_cyutility.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/algos.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/arrays.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/byteswap.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/groupby.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/hashing.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/hashtable.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/index.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/indexing.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/internals.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/interval.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/join.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/json.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/lib.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/missing.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/ops.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/ops_dispatch.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/pandas_datetime.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/pandas_parser.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/parsers.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/properties.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/reshape.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/sas.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/sparse.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/testing.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/tslib.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/tslibs/base.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/tslibs/ccalendar.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/tslibs/conversion.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/tslibs/dtypes.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/tslibs/fields.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/tslibs/nattype.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/tslibs/np_datetime.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/tslibs/offsets.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/tslibs/parsing.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/tslibs/period.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/tslibs/strptime.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/tslibs/timedeltas.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/tslibs/timestamps.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/tslibs/timezones.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/tslibs/tzconversion.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/tslibs/vectorized.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/window/aggregations.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/window/indexers.cpython-314-aarch64-linux-android.so",
+        "lib/python3.14/site-packages/pandas/_libs/writers.cpython-314-aarch64-linux-android.so"
       ],
       "libraries": [
-        {
-          "soname": "libandroid-support.so",
-          "paths": [
-            "lib"
-          ]
-        },
         {
           "soname": "libc++_shared.so",
           "paths": [
@@ -17911,7 +17907,7 @@
           ]
         },
         {
-          "soname": "libpython3.11.so.1.0",
+          "soname": "libpython3.14.so",
           "paths": [
             "lib"
           ]

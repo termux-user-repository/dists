@@ -398,6 +398,18 @@ def cmd_prune(args: argparse.Namespace) -> int:
     return 0
 
 
+def dpkg_version_gt(ver_a: str, ver_b: str) -> bool:
+    if ver_a == ver_b:
+        return False
+    proc = subprocess.run(
+        ["dpkg", "--compare-versions", ver_a, "gt", ver_b],
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+        check=False,
+    )
+    return proc.returncode == 0
+
+
 def cmd_build_index(args: argparse.Namespace) -> int:
     libs_dir = Path(args.libraries_dir)
     dists_suite_dir = Path(args.dists_suite_dir)
@@ -417,11 +429,20 @@ def cmd_build_index(args: argparse.Namespace) -> int:
                 entry = json.loads(json_file.read_text(encoding="utf-8"))
                 pkg_name = entry["package"]
                 if pkg_name in packages:
-                    print(
-                        f"WARNING: duplicate package '{pkg_name}' for arch '{arch}' "
-                        f"in components '{packages[pkg_name]['component']}' and '{comp}'",
-                        file=sys.stderr,
-                    )
+                    existing = packages[pkg_name]
+                    if dpkg_version_gt(entry["version"], existing["version"]):
+                        print(
+                            f"INFO: duplicate package '{pkg_name}' ({arch}): "
+                            f"keeping {comp} {entry['version']} over {existing['component']} {existing['version']}",
+                            file=sys.stderr,
+                        )
+                    else:
+                        print(
+                            f"INFO: duplicate package '{pkg_name}' ({arch}): "
+                            f"keeping {existing['component']} {existing['version']} over {comp} {entry['version']}",
+                            file=sys.stderr,
+                        )
+                        continue
                 packages[pkg_name] = {
                     "version": entry["version"],
                     "architecture": entry["architecture"],
