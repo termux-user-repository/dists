@@ -1,0 +1,42 @@
+{
+  "package": "qt5-qtgraphicaleffects",
+  "version": "5.15.19",
+  "architecture": "arm",
+  "component": "tur",
+  "provides": [
+    "lib/qt/qml/QtGraphicalEffects/libqtgraphicaleffectsplugin.so",
+    "lib/qt/qml/QtGraphicalEffects/private/libqtgraphicaleffectsprivate.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libQt5Core.so.5",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libQt5Gui.so.5",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libQt5Qml.so.5",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libQt5Quick.so.5",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

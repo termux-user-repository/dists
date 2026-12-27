@@ -21188,6 +21188,155 @@
         }
       ]
     },
+    "qt5-qtgraphicaleffects": {
+      "version": "5.15.19",
+      "architecture": "aarch64",
+      "component": "tur",
+      "provides": [
+        "lib/qt/qml/QtGraphicalEffects/libqtgraphicaleffectsplugin.so",
+        "lib/qt/qml/QtGraphicalEffects/private/libqtgraphicaleffectsprivate.so"
+      ],
+      "libraries": [
+        {
+          "soname": "libQt5Core.so.5",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libQt5Gui.so.5",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libQt5Qml.so.5",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libQt5Quick.so.5",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libc++_shared.so",
+          "paths": [
+            "lib"
+          ]
+        }
+      ]
+    },
+    "qt5-qtquickcontrols": {
+      "version": "5.15.19",
+      "architecture": "aarch64",
+      "component": "tur",
+      "provides": [
+        "lib/qt/qml/QtQuick/Controls/Styles/Flat/libqtquickextrasflatplugin.so",
+        "lib/qt/qml/QtQuick/Dialogs/Private/libdialogsprivateplugin.so"
+      ],
+      "libraries": [
+        {
+          "soname": "libQt5Core.so.5",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libQt5Gui.so.5",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libQt5Qml.so.5",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libQt5Quick.so.5",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libc++_shared.so",
+          "paths": [
+            "lib"
+          ]
+        }
+      ]
+    },
+    "qt5-qtquickcontrols2": {
+      "version": "5.15.19",
+      "architecture": "aarch64",
+      "component": "tur",
+      "provides": [
+        "lib/libQt5QuickControls2.so",
+        "lib/libQt5QuickControls2.so.5",
+        "lib/libQt5QuickControls2.so.5.15",
+        "lib/libQt5QuickControls2.so.5.15.19",
+        "lib/libQt5QuickTemplates2.so",
+        "lib/libQt5QuickTemplates2.so.5",
+        "lib/libQt5QuickTemplates2.so.5.15",
+        "lib/libQt5QuickTemplates2.so.5.15.19",
+        "lib/qt/qml/Qt/labs/calendar/libqtlabscalendarplugin.so",
+        "lib/qt/qml/Qt/labs/platform/libqtlabsplatformplugin.so",
+        "lib/qt/qml/QtQuick/Controls.2/Fusion/libqtquickcontrols2fusionstyleplugin.so",
+        "lib/qt/qml/QtQuick/Controls.2/Imagine/libqtquickcontrols2imaginestyleplugin.so",
+        "lib/qt/qml/QtQuick/Controls.2/Material/libqqc2materialstyleplugin.so",
+        "lib/qt/qml/QtQuick/Controls.2/Universal/libqtquickcontrols2universalstyleplugin.so",
+        "lib/qt/qml/QtQuick/Controls.2/libqtquickcontrols2plugin.so",
+        "lib/qt/qml/QtQuick/Templates.2/libqtquicktemplates2plugin.so"
+      ],
+      "libraries": [
+        {
+          "soname": "libQt5Core.so.5",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libQt5Gui.so.5",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libQt5Qml.so.5",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libQt5QmlModels.so.5",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libQt5Quick.so.5",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libQt5Widgets.so.5",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libc++_shared.so",
+          "paths": [
+            "lib"
+          ]
+        }
+      ]
+    },
     "quakespasm": {
       "version": "0.97.1",
       "architecture": "aarch64",
