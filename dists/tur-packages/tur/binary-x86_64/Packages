@@ -692,6 +692,21 @@ SHA256: aae3be4ff7e7a0045ae75b718b404a3af86a0eda9002f55b9cbf58b6d964cd85
 Homepage: https://curl.se/docs/caextract.html
 Description: Common CA certificates
 
+Package: cadcraft
+Version: 0.22.1
+Architecture: x86_64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 150372
+Depends: libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, vulkan-loader-generic
+Recommends: hicolor-icon-theme, vulkan-icd
+Filename: pool/tur/cadcraft_0.22.1_x86_64.deb
+Size: 42369708
+MD5sum: e27a9e68391a5144fec1240bcd05da88
+SHA1: a8d3ef3cf20756767a184df326066eb0f74b6342
+SHA256: a0fe2c36813801d50a3ee33d3ce042599d3e24bbf8c0e5e4d34a5c7b0a759b12
+Homepage: https://getartcraft.com/apps/cadcraft
+Description: An open-source, clean-room 2D and 3D CAD application in pure Rust
+
 Package: catspeak
 Version: 1.2.3
 Architecture: x86_64
