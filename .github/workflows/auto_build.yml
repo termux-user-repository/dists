@@ -11,28 +11,48 @@ concurrency:
   group: build_dists
   cancel-in-progress: false
 
+permissions: {} # none
+
 jobs:
   Updating_dist:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
+      - name: Generate GitHub App token for termux-user-repository
+        id: tur-app-token
+        uses: actions/create-github-app-token@v2
+        with:
+          app-id: ${{ secrets.TUR_RELEASE_BOT_APP_ID || '6414113' }}
+          private-key: ${{ secrets.TUR_RELEASE_BOT_PRIVATE_KEY }}
+          owner: termux-user-repository
+          repositories: tur, dists
+          permission-contents: write
+
+      - name: Generate GitHub App token for tur-dists
+        id: tur-dists-app-token
+        uses: actions/create-github-app-token@v2
+        with:
+          app-id: ${{ secrets.TUR_DISTS_RELEASE_BOT_APP_ID || '6418329' }}
+          private-key: ${{ secrets.TUR_DISTS_RELEASE_BOT_PRIVATE_KEY }}
+          owner: tur-dists
+
       - name: Check out repository code
         uses: actions/checkout@v4
         with:
           ref: master
-          token: ${{ secrets.GH_TOKEN }}
+          token: ${{ steps.tur-app-token.outputs.token }}
 
       - name: Configure git identity
         run: |
-          git config user.name 'Krishna Kanhaiya'
-          git config user.email 'kcubeterm@gmail.com'
+          git config user.name 'tur-ci-release-bot[bot]'
+          git config user.email '374144759+tur-ci-release-bot[bot]@users.noreply.github.com'
 
       - name: updating and signing releases file
         env:
-            SEC_PASS: ${{ secrets.SEC_PASS }}
-            SEC_KEY: ${{ secrets.SEC_KEY }}
-            GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          SEC_PASS: ${{ secrets.SEC_PASS }}
+          SEC_KEY: ${{ secrets.SEC_KEY }}
+          GH_TOKEN: ${{ steps.tur-app-token.outputs.token }}
+          TUR_DISTS_GH_TOKEN: ${{ steps.tur-dists-app-token.outputs.token }}
         run: |
-            echo "Jai ho"
-            bash ./scripts/trigger.sh
-            
+          echo "Jai ho"
+          bash ./scripts/trigger.sh

@@ -9,12 +9,16 @@ tag="0.1"
 dists_owner="tur-dists"
 dists_template_repo="tur-dists/package-template"
 
+gh_dists() {
+    GH_TOKEN="${TUR_DISTS_GH_TOKEN:-${GH_TOKEN:-}}" gh "$@"
+}
+
 repo_ready() {
     local full_repo="$1"
     local readme_name=""
 
-    if gh repo view "$full_repo" >/dev/null 2>&1; then
-        readme_name=$(gh api "repos/$full_repo/contents/README.md" --jq '.name' 2>/dev/null || true)
+    if gh_dists repo view "$full_repo" >/dev/null 2>&1; then
+        readme_name=$(gh_dists api "repos/$full_repo/contents/README.md" --jq '.name' 2>/dev/null || true)
         [[ "$readme_name" == "README.md" ]] && return 0
     fi
     return 1
@@ -39,12 +43,12 @@ ensure_dists_repo_exists() {
     local package_name="$1"
     local full_repo="$dists_owner/$package_name"
 	sleep 1
-    if gh repo view "$full_repo" >/dev/null 2>&1; then
+    if gh_dists repo view "$full_repo" >/dev/null 2>&1; then
         return
     fi
     echo "creating repo from template: $full_repo"
 	sleep 1
-    gh repo create "$full_repo" --template "$dists_template_repo" --public
+    gh_dists repo create "$full_repo" --template "$dists_template_repo" --public
     wait_for_repo_ready "$full_repo"
 }
 
@@ -58,11 +62,11 @@ create_release_if_missing() {
     local tag_name="$2"
     local output
 
-    if gh release view -R "$repo_name" "$tag_name" >/dev/null 2>&1; then
+    if gh_dists release view -R "$repo_name" "$tag_name" >/dev/null 2>&1; then
         return 0
     fi
 
-    if output=$(gh release create -R "$repo_name" "$tag_name" -n "$tag_name" 2>&1); then
+    if output=$(gh_dists release create -R "$repo_name" "$tag_name" -n "$tag_name" 2>&1); then
         return 0
     fi
 
@@ -98,7 +102,7 @@ upload_deb_to_dists_repo() {
 	sleep 1
     local attempt max_attempts=3 delay=2
     for attempt in $(seq 1 "$max_attempts"); do
-        if gh release upload -R "github.com/$dists_owner/$package_name" "$release_version" "$deb_name" --clobber; then
+        if gh_dists release upload -R "github.com/$dists_owner/$package_name" "$release_version" "$deb_name" --clobber; then
             return 0
         fi
         if [[ "$attempt" -lt "$max_attempts" ]]; then
