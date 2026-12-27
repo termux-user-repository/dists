@@ -8322,6 +8322,21 @@ SHA256: b3f92807d77baabd714ba415cb0a4f6b3f6227c078efe85f6662148ccf92b892
 Homepage: https://termux.dev/
 Description: Basic system tools for Termux
 
+Package: texturecraft
+Version: 0.7.4
+Architecture: arm
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 80324
+Depends: libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, vulkan-loader-generic
+Recommends: hicolor-icon-theme, vulkan-icd, xdg-utils
+Filename: pool/tur/texturecraft_0.7.4_arm.deb
+Size: 33757548
+MD5sum: a15c4950b7c0208dca57893ea43fca2f
+SHA1: 6b2aaff7ac4d2a4867a69f19e00c590445508de7
+SHA256: 2eaa1c6f9b5e1117b916c7fe481f6af8833f9959ea484ec1e30a4c00a29fe5f9
+Homepage: https://getartcraft.com/apps/texturecraft
+Description: An open-source 3D texture painter in pure Rust
+
 Package: tgstream
 Version: 0.2.0
 Architecture: arm
