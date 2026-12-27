@@ -69,6 +69,46 @@ SHA256: 3fefd9ea12a74187faf7948d7f6f1ccae16694bdae35c39cf744667206dee4bc
 Homepage: https://wiki.gnome.org/Apps(2f)Sudoku.html
 Description: GNOME Sudoku game
 
+Package: gprbuild-bootstrap
+Version: 25.0.0
+Architecture: arm
+Maintainer: @termux-user-repository
+Installed-Size: 68072
+Filename: pool/tur-on-device/gprbuild-bootstrap_25.0.0_arm.deb
+Size: 16862080
+MD5sum: 131ec429f6158c9dcc1ad33a3469f752
+SHA1: deda771607f6e32f83caa32b1935461de4b284d5
+SHA256: ac6565fdda4d7bfb346e80f86026742683f751a0df08d3187968730ff9172b7e
+Homepage: https://github.com/AdaCore/gprbuild
+Description: An advanced build system designed to help automate the construction of multi-language systems (Bootstrap Version)
+
+Package: gprbuild
+Version: 25.0.0
+Architecture: arm
+Maintainer: @termux-user-repository
+Installed-Size: 52236
+Depends: gcc-15, gcc-default-15, gnat, gprconfig-kb
+Filename: pool/tur-on-device/gprbuild_25.0.0_arm.deb
+Size: 7099284
+MD5sum: 02095054029fc204e21e353de62f77d8
+SHA1: 8b16e56c2a9375460aadd77fad576efba42b5b6e
+SHA256: f152b65e89bf208926bcc088ca3f64036e680eef41aee8d8bf79e60a9704593e
+Homepage: https://github.com/AdaCore/gprbuild
+Description: An advanced build system designed to help automate the construction of multi-language systems
+
+Package: gprconfig-kb
+Version: 25.0.0
+Architecture: arm
+Maintainer: @termux-user-repository
+Installed-Size: 492
+Filename: pool/tur-on-device/gprconfig-kb_25.0.0_arm.deb
+Size: 36048
+MD5sum: 41ce26ce815f3b9ddb6f14691de28da1
+SHA1: 0f63cb097d435202da95f6871e45622e36ff4fb1
+SHA256: 352ea43393e3e670fa08feacf01d474735bb2a6ccd1b543463382c9894ae4598
+Homepage: https://github.com/AdaCore/gprconfig_kb
+Description: GPR configuration knowledge base
+
 Package: gwc
 Version: 0.22-06r3-0
 Architecture: arm
@@ -110,6 +150,20 @@ SHA1: 673d5c955c2cb503357045163eea4545b78ec500
 SHA256: a6e62f5e98cccd2fbd78c1b03100e4d48b86a36a883083cbf3cf4a9b4a386ea2
 Homepage: https://julialang.org/
 Description: High-level, high-performance dynamic language for technical computing
+
+Package: libgpr
+Version: 25.0.0
+Architecture: arm
+Maintainer: @termux-user-repository
+Installed-Size: 46092
+Depends: xmlada
+Filename: pool/tur-on-device/libgpr_25.0.0_arm.deb
+Size: 7214968
+MD5sum: f2f26c1eefd2eafe195c849f197e7f85
+SHA1: 82a0c3742b36b81e947fc451c48e08f3e260c03c
+SHA256: 2062b1c012dd9bc7cb2ed75d8f016f3dd5358f1966ad0b88a056826f38b0ed6b
+Homepage: https://github.com/AdaCore/gprbuild
+Description: Ada library to handle GPRbuild project files
 
 Package: lpsolve
 Version: 5.5.2.11-1
@@ -515,4 +569,17 @@ SHA1: 85eec16dee04ca7fe72bb89b315bed82f101e579
 SHA256: 6b269ef02450ea0f2530475d16999357b298e9d90020bd7957692a3e4e118a6a
 Homepage: https://codeberg.org/schilytools/schilytools
 Description: Visual editor (easy to learn, fast, and lean)
+
+Package: xmlada
+Version: 25.0.0
+Architecture: arm
+Maintainer: @termux-user-repository
+Installed-Size: 44036
+Filename: pool/tur-on-device/xmlada_25.0.0_arm.deb
+Size: 2047528
+MD5sum: 7bea9be9cb5f5df99e03134553185a72
+SHA1: 44e393955b4aa544f6e853a8414deba6a8ededf0
+SHA256: 9361a6f1cf949abddc64c13565b22403f70cc3c8783657e772328a9e2b875169
+Homepage: https://github.com/AdaCore/xmlada
+Description: The XML/Ada toolkit
 
