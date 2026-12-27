@@ -1,0 +1,53 @@
+{
+  "package": "mistral-vibe",
+  "version": "3.2.7",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "lib/mistral-vibe/lib/python3.14/site-packages/_brotli.cpython-314-x86_64-linux-android.so",
+    "lib/mistral-vibe/lib/python3.14/site-packages/_cffi_backend.cpython-314-x86_64-linux-android.so",
+    "lib/mistral-vibe/lib/python3.14/site-packages/_miniaudio.abi3.so",
+    "lib/mistral-vibe/lib/python3.14/site-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+    "lib/mistral-vibe/lib/python3.14/site-packages/mistralai/vibe/harness/core/_native.abi3.so",
+    "lib/mistral-vibe/lib/python3.14/site-packages/mistralai_vibe_local_harness/_native.abi3.so",
+    "lib/mistral-vibe/lib/python3.14/site-packages/pydantic_core/_pydantic_core.cpython-314-x86_64-linux-android.so",
+    "lib/mistral-vibe/lib/python3.14/site-packages/rpds/rpds.cpython-314-x86_64-linux-android.so",
+    "lib/mistral-vibe/lib/python3.14/site-packages/setproctitle/_setproctitle.cpython-314-x86_64-linux-android.so",
+    "lib/mistral-vibe/lib/python3.14/site-packages/tree_sitter/_binding.cpython-314-x86_64-linux-android.so",
+    "lib/mistral-vibe/lib/python3.14/site-packages/tree_sitter_bash/_binding.abi3.so",
+    "lib/mistral-vibe/lib/python3.14/site-packages/uuid_utils/_uuid_utils.abi3.so",
+    "lib/mistral-vibe/lib/python3.14/site-packages/watchfiles/_rust_notify.abi3.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcrypto.so.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libffi.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpython3.14.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libssl.so.4",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}
