@@ -1804,6 +1804,21 @@ SHA256: 847d7cf9e8a7f51c226d2ed12299e502b5169cf359e74af92b5f124f6707c2b2
 Homepage: https://ffplayout.github.io
 Description: Rust and ffmpeg based playout
 
+Package: figcraft
+Version: 0.21.0
+Architecture: aarch64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 175064
+Depends: libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, vulkan-loader-generic
+Recommends: hicolor-icon-theme, pulseaudio, vulkan-icd, xdg-utils
+Filename: pool/tur/figcraft_0.21.0_aarch64.deb
+Size: 52180704
+MD5sum: 578fb792a699207ea9f2c61979be0c37
+SHA1: d02f9d3245603ece6af8032b77cf2d2d1e97969f
+SHA256: 3f1ae2de169bfba48c59dc170cdc52c3106a02d87cc61159be2f97d8ffc74cb6
+Homepage: https://getartcraft.com/apps/figcraft
+Description: An open-source interface design and prototyping tool in pure Rust
+
 Package: filebrowser
 Version: 2.63.23
 Architecture: aarch64
