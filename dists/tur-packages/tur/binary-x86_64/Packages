@@ -8414,6 +8414,21 @@ SHA256: e7d052175bfe1f07a1041c1a38decfe9f38172f02e0eb6ee39ec9d47ed6ea44e
 Homepage: https://sortix.org/rw/
 Description: A lightweight dd(1) alternative that doesn't resemble IBM JCL
 
+Package: soundcraft
+Version: 0.21.0
+Architecture: x86_64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 67860
+Depends: alsa-lib, libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, vulkan-loader-generic
+Recommends: alsa-plugins, hicolor-icon-theme, pulseaudio, vulkan-icd, xdg-utils
+Filename: pool/tur/soundcraft_0.21.0_x86_64.deb
+Size: 19593460
+MD5sum: 7428945eb2a99b9128568a3d0fd4bca1
+SHA1: 8d5da6f01185a139e385e94c6e24eb0797ad7d21
+SHA256: f971ddc45eb89fc6ceec803c900873bbb89a24c5c565ce2a6718a0871f1aa98e
+Homepage: https://getartcraft.com/apps/soundcraft
+Description: An open-source digital audio workstation in pure Rust
+
 Package: sqawk
 Version: 0.24.0
 Architecture: all

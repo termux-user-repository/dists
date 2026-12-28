@@ -4989,6 +4989,21 @@ SHA256: 543d201cba0888bb3ce10cba1fc020b64d6cb086059dc89930a60b39c1fd6e5d
 Homepage: https://nodejs.org/
 Description: Open Source, cross-platform JavaScript runtime environment
 
+Package: notecraft
+Version: 0.0.45
+Architecture: arm
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 197416
+Depends: libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, vulkan-loader-generic
+Recommends: hicolor-icon-theme, vulkan-icd, xdg-utils
+Filename: pool/tur/notecraft_0.0.45_arm.deb
+Size: 58628792
+MD5sum: 2ee87d0b997d807ee708331781b63d16
+SHA1: 163bd9ce29dd04bd1dbf85fd627453d3899ef75a
+SHA256: 8de552ebf34a9d65f0ae2036e96a5d8eec511e4a7634d0d59b1c00ad9bc38993
+Homepage: https://github.com/AlienTechSoftware/notecraft
+Description: An open-source note-taking and organization app
+
 Package: nstool
 Version: 1.9.2
 Architecture: arm
@@ -8059,6 +8074,21 @@ SHA1: f03d76a8dbc46344e6c089085e94a603ec06f062
 SHA256: 9e126e2efa36496550a7b346aab29841738688b2605e9d56bbb8bcac750d0eb4
 Homepage: https://sortix.org/rw/
 Description: A lightweight dd(1) alternative that doesn't resemble IBM JCL
+
+Package: soundcraft
+Version: 0.21.0
+Architecture: arm
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 43484
+Depends: alsa-lib, libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, vulkan-loader-generic
+Recommends: alsa-plugins, hicolor-icon-theme, pulseaudio, vulkan-icd, xdg-utils
+Filename: pool/tur/soundcraft_0.21.0_arm.deb
+Size: 17295744
+MD5sum: 511f53e1d4dc7066903e971f09ae7c50
+SHA1: c58e247cd7b5014d4fb414b7dc8024eb8f7dadaf
+SHA256: 74141554e5116896635cf6abc983a55593228ea7f5271f04a122e91872020f57
+Homepage: https://getartcraft.com/apps/soundcraft
+Description: An open-source digital audio workstation in pure Rust
 
 Package: sqawk
 Version: 0.24.0

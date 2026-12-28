@@ -12125,6 +12125,13 @@
         }
       ]
     },
+    "notecraft": {
+      "version": "0.0.45",
+      "architecture": "arm",
+      "component": "tur",
+      "provides": [],
+      "libraries": []
+    },
     "nqp": {
       "version": "2026.08",
       "architecture": "arm",
@@ -23187,6 +23194,20 @@
       "component": "tur",
       "provides": [],
       "libraries": []
+    },
+    "soundcraft": {
+      "version": "0.21.0",
+      "architecture": "arm",
+      "component": "tur",
+      "provides": [],
+      "libraries": [
+        {
+          "soname": "libasound.so",
+          "paths": [
+            "lib"
+          ]
+        }
+      ]
     },
     "star": {
       "version": "2024-03-21-2",

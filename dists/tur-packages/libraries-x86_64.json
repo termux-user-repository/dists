@@ -23199,6 +23199,20 @@
       "provides": [],
       "libraries": []
     },
+    "soundcraft": {
+      "version": "0.21.0",
+      "architecture": "x86_64",
+      "component": "tur",
+      "provides": [],
+      "libraries": [
+        {
+          "soname": "libasound.so",
+          "paths": [
+            "lib"
+          ]
+        }
+      ]
+    },
     "star": {
       "version": "2024-03-21-2",
       "architecture": "x86_64",
