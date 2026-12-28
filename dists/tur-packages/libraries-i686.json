@@ -8183,6 +8183,44 @@
         }
       ]
     },
+    "look": {
+      "version": "0.7.6",
+      "architecture": "i686",
+      "component": "tur",
+      "provides": [],
+      "libraries": [
+        {
+          "soname": "libasound.so",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libfontconfig.so",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libxcb.so",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libxkbcommon-x11.so",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libxkbcommon.so",
+          "paths": [
+            "lib"
+          ]
+        }
+      ]
+    },
     "lpsolve": {
       "version": "5.5.2.11-1",
       "architecture": "i686",
@@ -8190,6 +8228,13 @@
       "provides": [
         "lib/liblpsolve55.so"
       ],
+      "libraries": []
+    },
+    "mailcraft": {
+      "version": "0.19.0",
+      "architecture": "i686",
+      "component": "tur",
+      "provides": [],
       "libraries": []
     },
     "manaplus": {
@@ -9586,6 +9631,13 @@
           ]
         }
       ]
+    },
+    "notecraft": {
+      "version": "0.0.45",
+      "architecture": "i686",
+      "component": "tur",
+      "provides": [],
+      "libraries": []
     },
     "nqp": {
       "version": "2026.08",
@@ -21086,6 +21138,13 @@
           ]
         }
       ]
+    },
+    "solidcraft": {
+      "version": "0.75.0",
+      "architecture": "i686",
+      "component": "tur",
+      "provides": [],
+      "libraries": []
     },
     "solidity-language-server": {
       "version": "0.1.38",
