@@ -18943,12 +18943,16 @@
       ]
     },
     "qt5-qtquickcontrols": {
-      "version": "5.15.19",
+      "version": "5.15.19-1",
       "architecture": "i686",
       "component": "tur",
       "provides": [
         "lib/qt/qml/QtQuick/Controls/Styles/Flat/libqtquickextrasflatplugin.so",
-        "lib/qt/qml/QtQuick/Dialogs/Private/libdialogsprivateplugin.so"
+        "lib/qt/qml/QtQuick/Controls/libqtquickcontrolsplugin.so",
+        "lib/qt/qml/QtQuick/Dialogs/Private/libdialogsprivateplugin.so",
+        "lib/qt/qml/QtQuick/Dialogs/libdialogplugin.so",
+        "lib/qt/qml/QtQuick/Extras/libqtquickextrasplugin.so",
+        "lib/qt/qml/QtQuick/PrivateWidgets/libwidgetsplugin.so"
       ],
       "libraries": [
         {
@@ -18976,6 +18980,12 @@
           ]
         },
         {
+          "soname": "libQt5Widgets.so.5",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
           "soname": "libc++_shared.so",
           "paths": [
             "lib"
@@ -18984,7 +18994,7 @@
       ]
     },
     "qt5-qtquickcontrols2": {
-      "version": "5.15.19",
+      "version": "5.15.19-1",
       "architecture": "i686",
       "component": "tur",
       "provides": [

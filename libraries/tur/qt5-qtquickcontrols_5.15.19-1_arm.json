@@ -1,11 +1,15 @@
 {
   "package": "qt5-qtquickcontrols",
-  "version": "5.15.19",
-  "architecture": "aarch64",
+  "version": "5.15.19-1",
+  "architecture": "arm",
   "component": "tur",
   "provides": [
     "lib/qt/qml/QtQuick/Controls/Styles/Flat/libqtquickextrasflatplugin.so",
-    "lib/qt/qml/QtQuick/Dialogs/Private/libdialogsprivateplugin.so"
+    "lib/qt/qml/QtQuick/Controls/libqtquickcontrolsplugin.so",
+    "lib/qt/qml/QtQuick/Dialogs/Private/libdialogsprivateplugin.so",
+    "lib/qt/qml/QtQuick/Dialogs/libdialogplugin.so",
+    "lib/qt/qml/QtQuick/Extras/libqtquickextrasplugin.so",
+    "lib/qt/qml/QtQuick/PrivateWidgets/libwidgetsplugin.so"
   ],
   "libraries": [
     {
@@ -28,6 +32,12 @@
     },
     {
       "soname": "libQt5Quick.so.5",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libQt5Widgets.so.5",
       "paths": [
         "lib"
       ]
