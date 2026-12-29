@@ -8562,17 +8562,17 @@ Homepage: https://github.com/anza-xyz/agave
 Description: Solana CLI binaries package provides the essential tools to interact with the Solana blockchain, including solana-cli, spl-token, agave-validator etc.
 
 Package: solidcraft
-Version: 0.75.0
+Version: 0.76.0
 Architecture: aarch64
 Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
-Installed-Size: 512200
+Installed-Size: 518364
 Depends: libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, vulkan-loader-generic
 Recommends: hicolor-icon-theme, vulkan-icd, xdg-utils
-Filename: pool/tur/solidcraft_0.75.0_aarch64.deb
-Size: 142759076
-MD5sum: ccbd6e267d3645d31925cf542a826216
-SHA1: a7286e1f2c023146d94c243d7069e7ba8ae56054
-SHA256: 26fd32be650bfa13a6362c7590734f17e3c4b5c8b57b7ef8699ec3f858942d03
+Filename: pool/tur/solidcraft_0.76.0_aarch64.deb
+Size: 144327240
+MD5sum: 9aa76679a5de2aeaf0ffbfa24f147ca2
+SHA1: ed2561cc6041e82599c69cb103d69ed13dea4378
+SHA256: 22b87b4346dca9275d22337241adbfc9e63804bba4f2b58a32e986986f88ca69
 Homepage: https://solidcraft.io
 Description: An open-source parametric 3D CAD application built in pure Rust
 
@@ -8619,17 +8619,17 @@ Homepage: https://sortix.org/rw/
 Description: A lightweight dd(1) alternative that doesn't resemble IBM JCL
 
 Package: soundcraft
-Version: 0.21.0
+Version: 0.21.0-1
 Architecture: aarch64
 Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
 Installed-Size: 60152
-Depends: alsa-lib, libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, vulkan-loader-generic
-Recommends: alsa-plugins, hicolor-icon-theme, pulseaudio, vulkan-icd, xdg-utils
-Filename: pool/tur/soundcraft_0.21.0_aarch64.deb
-Size: 16889180
-MD5sum: 9ff851ef3edb4576e3037ed56333b9bb
-SHA1: 8c3a17fb235ed1592ff147865ad9269c6298c403
-SHA256: 8ae52ef7b244943a69863e98db4c5c17788e79d4e25170e6e89492f87742431e
+Depends: alsa-lib, alsa-plugins, libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, pulseaudio, vulkan-loader-generic
+Recommends: hicolor-icon-theme, vulkan-icd, xdg-utils
+Filename: pool/tur/soundcraft_0.21.0-1_aarch64.deb
+Size: 16889376
+MD5sum: 87a1651cbc9456405ca1eb7d80093f42
+SHA1: af638df2b4df2b8b83939b55958723bc8969f071
+SHA256: 5973a40d4c178eb8ebccb5da8eae8717bd8658d6a4002ec45a540596e1df5258
 Homepage: https://getartcraft.com/apps/soundcraft
 Description: An open-source digital audio workstation in pure Rust
 

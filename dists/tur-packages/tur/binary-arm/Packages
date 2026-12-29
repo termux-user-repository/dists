@@ -8108,17 +8108,17 @@ Homepage: https://github.com/pymumu/smartdns
 Description: A local DNS server to obtain the fastest website IP for the best Internet experience, support DoT, DoH
 
 Package: solidcraft
-Version: 0.75.0
+Version: 0.76.0
 Architecture: arm
 Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
-Installed-Size: 364832
+Installed-Size: 368844
 Depends: libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, vulkan-loader-generic
 Recommends: hicolor-icon-theme, vulkan-icd, xdg-utils
-Filename: pool/tur/solidcraft_0.75.0_arm.deb
-Size: 145318264
-MD5sum: 29a78e6ffcd76c006c127fe3171648ec
-SHA1: 4c643d5e578ae8e6034db520f0e3361a2c1dd3fe
-SHA256: e4568eb638d1cd7b125b1aa22c0f107f8e57f8ddbaf87102af5e7e4aff6606d2
+Filename: pool/tur/solidcraft_0.76.0_arm.deb
+Size: 146757692
+MD5sum: a13b26d3ff7f28b28a1da4fa2e69f25e
+SHA1: 3eb1d200501ff9da151d68a4743681f0efb3a73f
+SHA256: 05a341a73dbc72172b9d2d864bca3f854f40b60e97a7ddbb7b3d419b4b471619
 Homepage: https://solidcraft.io
 Description: An open-source parametric 3D CAD application built in pure Rust
 
@@ -8165,17 +8165,17 @@ Homepage: https://sortix.org/rw/
 Description: A lightweight dd(1) alternative that doesn't resemble IBM JCL
 
 Package: soundcraft
-Version: 0.21.0
+Version: 0.21.0-1
 Architecture: arm
 Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
 Installed-Size: 43484
-Depends: alsa-lib, libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, vulkan-loader-generic
-Recommends: alsa-plugins, hicolor-icon-theme, pulseaudio, vulkan-icd, xdg-utils
-Filename: pool/tur/soundcraft_0.21.0_arm.deb
-Size: 17295744
-MD5sum: 511f53e1d4dc7066903e971f09ae7c50
-SHA1: c58e247cd7b5014d4fb414b7dc8024eb8f7dadaf
-SHA256: 74141554e5116896635cf6abc983a55593228ea7f5271f04a122e91872020f57
+Depends: alsa-lib, alsa-plugins, libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, pulseaudio, vulkan-loader-generic
+Recommends: hicolor-icon-theme, vulkan-icd, xdg-utils
+Filename: pool/tur/soundcraft_0.21.0-1_arm.deb
+Size: 17293756
+MD5sum: 3baa4c288cae4bde9e80b3491d781e49
+SHA1: d095d5041a6c0c702cb06904acc488d5603bb5ba
+SHA256: 4ba8685731e3f6aaf560dc4726d2fd74d4dabfc67998e1a81b80869b2fee1c3a
 Homepage: https://getartcraft.com/apps/soundcraft
 Description: An open-source digital audio workstation in pure Rust
 
