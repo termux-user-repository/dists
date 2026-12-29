@@ -3063,6 +3063,20 @@ SHA256: 27762c572372d5f423d2a5d7e72e13f0f1421ef7bc8486a29584451d9e572736
 Homepage: https://github.com/evanpurkhiser/keyfinder-cli
 Description: Utility to estimate the key in digital music recordings
 
+Package: kind
+Version: 0.33.0
+Architecture: x86_64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 11912
+Recommends: docker-cli
+Filename: pool/tur/kind_0.33.0_x86_64.deb
+Size: 3538644
+MD5sum: ef174a0673b7aaa230f5f1f51f60ff58
+SHA1: 835118990f1f03afc5b31f121a8c70791b531f78
+SHA256: 2914c527c08254d5aef8824bb194b56a73f89879131933421be6879f004b4d5a
+Homepage: https://kind.sigs.k8s.io/
+Description: Tool for running local Kubernetes clusters using container nodes
+
 Package: komac
 Version: 2.17.2
 Architecture: x86_64
@@ -6235,6 +6249,21 @@ SHA1: ceb68c3b32a5612ef906a4c4f9fceccffb9f7a31
 SHA256: 7557514d61f15d9279b9b964807199cb6cc0bc89008fe1c8aab555f6423c167d
 Homepage: https://playit.gg
 Description: playit is a global proxy that allows anyone to host a server without port forwarding.
+
+Package: podman-desktop
+Version: 1.31.0
+Architecture: x86_64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 179348
+Depends: electron43
+Recommends: docker-cli, docker-compose, kind, kubectl
+Filename: pool/tur/podman-desktop_1.31.0_x86_64.deb
+Size: 30721028
+MD5sum: d6b8c2607f7e6f1c548b319bcfba4425
+SHA1: 434f72c0ce92683cb7b29e7af889438c48f56533
+SHA256: c79e038549ec478a6801f97be2fda4e40ce1ce6c699c6efbbf17df1ef3aee9d0
+Homepage: https://podman-desktop.io/
+Description: Desktop app for managing containers and Kubernetes
 
 Package: ppsspp
 Version: 1.20.4
