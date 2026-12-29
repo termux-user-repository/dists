@@ -120,6 +120,21 @@ SHA256: 0f52e5a391128fe5159e1a44097db919c52f566ef7de88767519b9d08d0acade
 Homepage: https://gitlab.gnome.org/GNOME/adwaita-icon-theme
 Description: GNOME standard icons
 
+Package: aeri
+Version: 0.5.1
+Architecture: aarch64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 48012
+Depends: alsa-lib, alsa-plugins, dbus, gdk-pixbuf, glib, gtk3, libc++, libcairo, libglvnd, libsoup3, libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, nodejs | nodejs-lts, openssl, pango, pulseaudio, python-yt-dlp, vulkan-loader-generic, webkit2gtk-4.1
+Recommends: hicolor-icon-theme, vulkan-icd, xdg-utils
+Filename: pool/tur/aeri_0.5.1_aarch64.deb
+Size: 15029296
+MD5sum: 13b5f1819c01351489638af5d4ae0ad0
+SHA1: b7794e016b66023d60e29ac67d6cf82f9f888457
+SHA256: 24d7cdb7662ea1e1f2e6b1403b41eebb4d8c387f7949f03e45ea243b271e9163
+Homepage: https://aerimusic.app
+Description: A native YouTube Music desktop client
+
 Package: afio
 Version: 2.5.2
 Architecture: aarch64
@@ -5732,6 +5747,21 @@ SHA1: 93d004e7b27115db68577bcfda3062952f44bb1f
 SHA256: 8cd2464abeb91510ed54b0a137ceb441ae486c1c41b72a4f97ce98b020ad7ebf
 Homepage: https://www.openclonk.org/
 Description: Multiplayer action game of strategy, tactics, and skill
+
+Package: opencode-desktop
+Version: 2.6.4
+Architecture: aarch64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 181412
+Depends: fontconfig, freetype, libx11, libxcb, libxkbcommon, opencode (>= 2.6.4), vulkan-loader-generic, xdg-utils
+Recommends: mesa-vulkan-icd-swrast
+Filename: pool/tur/opencode-desktop_2.6.4_aarch64.deb
+Size: 51986376
+MD5sum: 6b47cc0aa5428e02a2fb7621b516a2f9
+SHA1: c8edd2202427114cfda1e6068f46a97c74babeb2
+SHA256: d97abe393d3c1335242eb3d17473ce6ed61e9b9ad5a56dd330873f45163231f4
+Homepage: https://opencode.ai
+Description: The open source AI coding agent
 
 Package: openimageio
 Version: 2.5.6.0-5

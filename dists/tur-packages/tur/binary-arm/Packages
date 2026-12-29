@@ -120,6 +120,21 @@ SHA256: 0f52e5a391128fe5159e1a44097db919c52f566ef7de88767519b9d08d0acade
 Homepage: https://gitlab.gnome.org/GNOME/adwaita-icon-theme
 Description: GNOME standard icons
 
+Package: aeri
+Version: 0.5.1
+Architecture: arm
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 38496
+Depends: alsa-lib, alsa-plugins, dbus, gdk-pixbuf, glib, gtk3, libc++, libcairo, libglvnd, libsoup3, libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, nodejs | nodejs-lts, openssl, pango, pulseaudio, python-yt-dlp, vulkan-loader-generic, webkit2gtk-4.1
+Recommends: hicolor-icon-theme, vulkan-icd, xdg-utils
+Filename: pool/tur/aeri_0.5.1_arm.deb
+Size: 15902060
+MD5sum: 7ced80ddd47ee188b733364bcc875fbc
+SHA1: d3fe020043028eb6b7a5985133fce07a7411733b
+SHA256: dd417ffd50dc0cca3aeb41c27e839600413c58f1639d27403f641efd76474c0d
+Homepage: https://aerimusic.app
+Description: A native YouTube Music desktop client
+
 Package: afio
 Version: 2.5.2
 Architecture: arm
