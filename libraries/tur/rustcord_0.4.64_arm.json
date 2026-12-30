@@ -1,7 +1,7 @@
 {
-  "package": "serein",
-  "version": "1.0.0-nightly.20261229.149-0",
-  "architecture": "x86_64",
+  "package": "rustcord",
+  "version": "0.4.64",
+  "architecture": "arm",
   "component": "tur",
   "provides": [],
   "libraries": [
@@ -13,6 +13,18 @@
     },
     {
       "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdbus-1.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgdk-3.so.0",
       "paths": [
         "lib"
       ]
@@ -42,12 +54,6 @@
       ]
     },
     {
-      "soname": "libgstbase-1.0.so",
-      "paths": [
-        "lib"
-      ]
-    },
-    {
       "soname": "libgstreamer-1.0.so",
       "paths": [
         "lib"
@@ -60,7 +66,25 @@
       ]
     },
     {
-      "soname": "libpulse.so",
+      "soname": "libgtk-3.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libjavascriptcoregtk-4.1.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsoup-3.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwebkit2gtk-4.1.so",
       "paths": [
         "lib"
       ]
