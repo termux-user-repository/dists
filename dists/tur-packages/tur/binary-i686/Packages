@@ -1959,17 +1959,17 @@ Homepage: https://github.com/bestouff/genext2fs
 Description: Build ext2 filesystem image without mounting for copying files (like mkfs.fat + mcopy in one go)
 
 Package: geolibre
-Version: 3.16.0
+Version: 3.17.0
 Architecture: i686
 Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
-Installed-Size: 61608
+Installed-Size: 61668
 Depends: dbus, gdk-pixbuf, glib, gtk3, libcairo, libsoup3, openssl, webkit2gtk-4.1
 Recommends: python, uv
-Filename: pool/tur/geolibre_3.16.0_i686.deb
-Size: 51558532
-MD5sum: 8ade8505be04b0b208b2fe5c2ec0321e
-SHA1: f744465050df6b02f6c101576815bf7b181c972b
-SHA256: 274a65a446503650de0112ae7e2c2028f312b9bdffc394294544ab44c9fa77a9
+Filename: pool/tur/geolibre_3.17.0_i686.deb
+Size: 51580756
+MD5sum: 8b2fe21cb6c55ce5e4d3cb477d8ca2df
+SHA1: c85dd2df630787ccbb777df8dac853eeacb614c7
+SHA256: 8c198226f371d182f7eaccca3ba1987eda81766d13aeaae28bff081a6ed202c8
 Homepage: https://geolibre.app/
 Description: A lightweight, cloud-native desktop GIS for geospatial data
 
@@ -1986,6 +1986,19 @@ SHA1: c0050931e25a201c4360d1c37087f72abb0fd6e0
 SHA256: 8f772fb10da75c811b9964201a8ba47aec1c52d8ef1587a44ea974829988dc4c
 Homepage: https://github.com/dlvhdr/gh-dash
 Description: A rich terminal UI for GitHub that doesn't break your flow
+
+Package: gibo
+Version: 3.0.23
+Architecture: i686
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 9700
+Filename: pool/tur/gibo_3.0.23_i686.deb
+Size: 3238056
+MD5sum: 86cddc205ac1e70df2a85cfb75086eb3
+SHA1: 8809212a9a78af5fab18e243009fe9457228ef3a
+SHA256: 399145d2c3d2cc93a5191590274b81f292b7f0ce247d8c5265ef82495605d39d
+Homepage: https://github.com/simonwhitaker/gibo
+Description: Fast access to .gitignore boilerplates
 
 Package: gl-117
 Version: 1.3.2
@@ -5243,6 +5256,20 @@ SHA256: d1835f8793a484dfa408b69c91e8659b4b9005f43ef3c92b454b7dca8874dfbe
 Homepage: https://patchsplit.zitzhen.cn
 Description: A CLI tool for splitting patch files into per-commit patches
 
+Package: pawn
+Version: 4.1.7222.20250926
+Architecture: i686
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 1300
+Depends: libandroid-spawn
+Filename: pool/tur/pawn_4.1.7222.20250926_i686.deb
+Size: 256532
+MD5sum: 7b0471fcbdda3309ab504ecc27dace87
+SHA1: 235c814c55baed7b699326e5cd0d4d1a7731f946
+SHA256: 32d2ffcc463c1014c4dbe3293ebc6508d08b6ce143c03e6411e797926261a5d9
+Homepage: https://www.compuphase.com/pawn/
+Description: A simple, typeless, C-like embeddable scripting language
+
 Package: payload-dumper-go
 Version: 1.3.0
 Architecture: i686
@@ -5272,16 +5299,16 @@ Homepage: https://getartcraft.com/apps/pdfcraft
 Description: PDF reader, editor and toolkit; an open-source clean-room PDF application in pure Rust
 
 Package: photocraft
-Version: 0.24.6
+Version: 0.25.0
 Architecture: i686
 Maintainer: @termux-user-repository
-Installed-Size: 256900
+Installed-Size: 340880
 Depends: libx11, libxcb, libxcursor, libxi, libxrandr, libxkbcommon, vulkan-loader-android, hicolor-icon-theme
-Filename: pool/tur/photocraft_0.24.6_i686.deb
-Size: 72131856
-MD5sum: 837fe46e12f3110b339cbc1fd3534b15
-SHA1: 0e483f1afcdd2815c507453e078d6a2e66659959
-SHA256: 35f680ee56577ab1d8c69719e0522037c464c3accdd524279038b42acb8dfc99
+Filename: pool/tur/photocraft_0.25.0_i686.deb
+Size: 95864024
+MD5sum: 9a03d29e8aeac6a770a5d7faff965b98
+SHA1: 39f1732052f5a7520286d4deb4c1918e033d7ed9
+SHA256: 1277b984e46268fb3546209e135685a0e7a22ce4dfec2618a5dbaf9add99f159
 Homepage: https://getartcraft.com/apps/photocraft
 Description: An open-source, clean-room reimplementation of Adobe Photoshop in pure Rust
 
@@ -5401,17 +5428,17 @@ Homepage: https://playit.gg
 Description: playit is a global proxy that allows anyone to host a server without port forwarding.
 
 Package: ppsspp
-Version: 1.20.4
+Version: 2.0.2
 Architecture: i686
 Maintainer: @CosmyBeyondStars
-Installed-Size: 40880
-Depends: ffmpeg, fontconfig, glew, libcpufeatures, libcurl, libpng, libsnappy, libzip, miniupnpc, rapidjson, sdl2, sdl2-ttf, spirv-tools, zlib, zstd
+Installed-Size: 43000
+Depends: ffmpeg, fontconfig, fribidi, glew, libcpufeatures, libcurl, libpng, libsnappy, libzip, miniupnpc, rapidjson, sdl3, sdl3-ttf, spirv-tools, zlib, zstd
 Recommends: spirv-cross
-Filename: pool/tur/ppsspp_1.20.4_i686.deb
-Size: 15317344
-MD5sum: 57aee3a0a486a989b1d54cb8e29c5c55
-SHA1: ca179005fe8a69a27e0ada9a27e9c9f97a4df72c
-SHA256: 7d4b9b0fe54c8441f85e3d96ee8a04c8e8ced18d183769b2c7db4a543156d654
+Filename: pool/tur/ppsspp_2.0.2_i686.deb
+Size: 15718240
+MD5sum: 5cfcb71663f3bf5f5c87739333f129d2
+SHA1: 7d54251d27ed5a3bdb96f7a68feb15c3e9d96067
+SHA256: 6a701838111a83c361a2753a2a6ad9e0acc9a9473bab1a23646ec06420882978
 Homepage: https://www.ppsspp.org/
 Description: PlayStation Portable emulator
 
@@ -7663,17 +7690,17 @@ Homepage: https://github.com/pymumu/smartdns
 Description: A local DNS server to obtain the fastest website IP for the best Internet experience, support DoT, DoH
 
 Package: solidcraft
-Version: 0.77.0
+Version: 0.78.0
 Architecture: i686
 Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
-Installed-Size: 642408
+Installed-Size: 649864
 Depends: libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, vulkan-loader-generic
 Recommends: hicolor-icon-theme, vulkan-icd, xdg-utils
-Filename: pool/tur/solidcraft_0.77.0_i686.deb
-Size: 178909796
-MD5sum: b33870bab14eb00863f8e3de96ae486f
-SHA1: 3d72078637cf1a9a5d17eaab958c703f87a4fc1c
-SHA256: f0076b815f1822127995799be31a8f5be82e93d28350d768f24e70286ef7d19f
+Filename: pool/tur/solidcraft_0.78.0_i686.deb
+Size: 183645772
+MD5sum: d8857c2b6a4cb04a24a687bd368ecbb2
+SHA1: d810ff240a6a2607203562a3fb918bf0770a6b3e
+SHA256: 008ff5c5f63bb9fa5bd32ff4b6dfe60724c1d32363e43093fc1fc4149b6834a8
 Homepage: https://solidcraft.io
 Description: An open-source parametric 3D CAD application built in pure Rust
 
@@ -8791,6 +8818,21 @@ SHA1: 854245c7571e7214032e2e7f02b0cd8496e40d8b
 SHA256: 0021ee04a759b21ee75b2a56acf75b0d0f7ccf4888306f2bf0c3248b5d28ded0
 Homepage: http://www.ucw.cz/gitweb/?p=xsv.git;a=summary
 Description: Utility to convert between formats, and rearrange fields on CSV/TSV/xSV input
+
+Package: xviewer
+Version: 3.4.21
+Architecture: i686
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 6392
+Depends: cinnamon-desktop, gdk-pixbuf, glib, gobject-introspection, gsettings-desktop-schemas, gtk3, libcairo, libexif, libjpeg-turbo, libpeas, librsvg, libx11, littlecms, shared-mime-info, xapp, zlib
+Recommends: webp-pixbuf-loader
+Filename: pool/tur/xviewer_3.4.21_i686.deb
+Size: 728628
+MD5sum: 9a5a6a0a1b37ae7846688633bdb666aa
+SHA1: d8eecc52ea2cf2b4c89dd86fed036a28badc7bd1
+SHA256: 819d66db17ad34e429a9754fe4172a17463f7b271a054843ebca98bc6b78b226
+Homepage: https://github.com/linuxmint/xviewer
+Description: A simple and easy to use image viewer from the X-Apps project
 
 Package: youtube-tui
 Version: 0.9.4-1

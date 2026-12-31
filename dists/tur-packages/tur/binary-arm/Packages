@@ -2183,17 +2183,17 @@ Homepage: https://github.com/bestouff/genext2fs
 Description: Build ext2 filesystem image without mounting for copying files (like mkfs.fat + mcopy in one go)
 
 Package: geolibre
-Version: 3.16.0
+Version: 3.17.0
 Architecture: arm
 Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
-Installed-Size: 56864
+Installed-Size: 56928
 Depends: dbus, gdk-pixbuf, glib, gtk3, libcairo, libsoup3, openssl, webkit2gtk-4.1
 Recommends: python, uv
-Filename: pool/tur/geolibre_3.16.0_arm.deb
-Size: 50960552
-MD5sum: 755454b0cf925271b3e3d43cd8c83ea9
-SHA1: 06c98571a451b69c2532b9a084eadb4ced728d47
-SHA256: 187d379bd3994b7236adf55df1063e2374ef1c3ce6e51a6b9d30875207d9e77f
+Filename: pool/tur/geolibre_3.17.0_arm.deb
+Size: 50987740
+MD5sum: 6fc8d8b2416646f0c3bf8659c7b0c449
+SHA1: 266a7b98752135345c87f2643d8cadb1d8c21152
+SHA256: 238abde222e510d2a8e69951096023eaa796244ec5690d0818db79d362635227
 Homepage: https://geolibre.app/
 Description: A lightweight, cloud-native desktop GIS for geospatial data
 
@@ -2210,6 +2210,19 @@ SHA1: 8dde92a8b4daefdd9426515a1e2163ae1b0bd5a2
 SHA256: eea2d8423fa9594d76879738e656ebde23114ad169eed12e3252cb86eeaf6a44
 Homepage: https://github.com/dlvhdr/gh-dash
 Description: A rich terminal UI for GitHub that doesn't break your flow
+
+Package: gibo
+Version: 3.0.23
+Architecture: arm
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 9712
+Filename: pool/tur/gibo_3.0.23_arm.deb
+Size: 2821128
+MD5sum: 34804f20c8e0b66a6a4da63a5dd33b4f
+SHA1: c7cdb47c0736ec6ec45b2e2f8efd5aa2bcf178ec
+SHA256: 2f45c97d82ddd17ef774b1a7d718b8efbc6d906255b4645ef04220acb25f6b7f
+Homepage: https://github.com/simonwhitaker/gibo
+Description: Fast access to .gitignore boilerplates
 
 Package: github-desktop
 Version: 4.0.2.0
@@ -5545,6 +5558,20 @@ SHA256: 74ee52a24dcad30440bbf66287d9409bd02a571408fb2d8cc14309062e796385
 Homepage: https://patchsplit.zitzhen.cn
 Description: A CLI tool for splitting patch files into per-commit patches
 
+Package: pawn
+Version: 4.1.7222.20250926
+Architecture: arm
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 996
+Depends: libandroid-spawn
+Filename: pool/tur/pawn_4.1.7222.20250926_arm.deb
+Size: 220124
+MD5sum: d5294001c959f0bf1c3dca43b076ac74
+SHA1: 4573c59599eaf16aba65dbbfcd44ca7c3c5c99a1
+SHA256: d1fbb93bf987e93482414e29bde48a190a52b52375803645ff6c8fb6e5d4b155
+Homepage: https://www.compuphase.com/pawn/
+Description: A simple, typeless, C-like embeddable scripting language
+
 Package: payload-dumper-go
 Version: 1.3.0
 Architecture: arm
@@ -5631,16 +5658,16 @@ Homepage: https://pencil.evolus.vn/
 Description: Open-source GUI prototyping and wireframing tool
 
 Package: photocraft
-Version: 0.24.6
+Version: 0.25.0
 Architecture: arm
 Maintainer: @termux-user-repository
-Installed-Size: 161128
+Installed-Size: 227228
 Depends: libx11, libxcb, libxcursor, libxi, libxrandr, libxkbcommon, vulkan-loader-android, hicolor-icon-theme
-Filename: pool/tur/photocraft_0.24.6_arm.deb
-Size: 61143932
-MD5sum: 51b20519458ef00480770694fc58b4d7
-SHA1: d735930aa9405c45b0e929e60c1e9c09faa8a52a
-SHA256: e2e1a1cc922c62d39c99819ec4d616d26aa0b681264900593b7329e3716932e5
+Filename: pool/tur/photocraft_0.25.0_arm.deb
+Size: 86024752
+MD5sum: d1c04f61bcfcfa1c69f6c4519be65c7a
+SHA1: e5cf592654c2cdb20505e07341852d482ca04e35
+SHA256: 9130b605321490f639a3c31a22e7db1d69c7373627ce9a9425a6251c66fc8738
 Homepage: https://getartcraft.com/apps/photocraft
 Description: An open-source, clean-room reimplementation of Adobe Photoshop in pure Rust
 
@@ -5775,17 +5802,17 @@ Homepage: https://podman-desktop.io/
 Description: Desktop app for managing containers and Kubernetes
 
 Package: ppsspp
-Version: 1.20.4
+Version: 2.0.2
 Architecture: arm
 Maintainer: @CosmyBeyondStars
-Installed-Size: 34048
-Depends: ffmpeg, fontconfig, glew, libcpufeatures, libcurl, libpng, libsnappy, libzip, miniupnpc, rapidjson, sdl2, sdl2-ttf, spirv-tools, zlib, zstd
+Installed-Size: 34740
+Depends: ffmpeg, fontconfig, fribidi, glew, libcpufeatures, libcurl, libpng, libsnappy, libzip, miniupnpc, rapidjson, sdl3, sdl3-ttf, spirv-tools, zlib, zstd
 Recommends: spirv-cross
-Filename: pool/tur/ppsspp_1.20.4_arm.deb
-Size: 14649932
-MD5sum: acca91abd7db7f96a83d18e280ecebb8
-SHA1: 16442275e4a599b27a0188111cb51d27fcc8ec78
-SHA256: 70841745804fe5cacd8a6ff98a627158cee47fb8acae7a1d51c2aafc94417056
+Filename: pool/tur/ppsspp_2.0.2_arm.deb
+Size: 14989572
+MD5sum: ee50dd74ee3181044f8c5987a13b7eb1
+SHA1: 93089dd121c1bc4b8a51a571c24937fffca19f4e
+SHA256: f5fb9f4310c0232b2fc1a76dd9a714690d39da9bda9a53410742c0de7c5aee44
 Homepage: https://www.ppsspp.org/
 Description: PlayStation Portable emulator
 
@@ -8108,17 +8135,17 @@ Homepage: https://github.com/pymumu/smartdns
 Description: A local DNS server to obtain the fastest website IP for the best Internet experience, support DoT, DoH
 
 Package: solidcraft
-Version: 0.77.0
+Version: 0.78.0
 Architecture: arm
 Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
-Installed-Size: 365788
+Installed-Size: 369224
 Depends: libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, vulkan-loader-generic
 Recommends: hicolor-icon-theme, vulkan-icd, xdg-utils
-Filename: pool/tur/solidcraft_0.77.0_arm.deb
-Size: 147319920
-MD5sum: e97a970e7dcb12fbb3233e49d5db26ab
-SHA1: 0b6ce749d62d0bc9b204ab5b329ed7ebeddcac37
-SHA256: 92d637af8b352184e6c3671d38fc5cbbca837f368eec5987e68004c3e7ec8cda
+Filename: pool/tur/solidcraft_0.78.0_arm.deb
+Size: 150045588
+MD5sum: 785853fee4b77df7583cf37ad4c01894
+SHA1: 984c4e7838904e3045665d323adc1b0308f165e3
+SHA256: 4d572959845823d1400c4894eb8306996d789ff369220ed5c24fa45df2d9f05c
 Homepage: https://solidcraft.io
 Description: An open-source parametric 3D CAD application built in pure Rust
 
@@ -9284,6 +9311,21 @@ SHA1: c42eef5ee47873e11d09476a986e7c0c604cb3be
 SHA256: 3f9031e6f47520d2be0b25521eba622c4d8ffd42605bbafa6a5cb6f19530487e
 Homepage: http://www.ucw.cz/gitweb/?p=xsv.git;a=summary
 Description: Utility to convert between formats, and rearrange fields on CSV/TSV/xSV input
+
+Package: xviewer
+Version: 3.4.21
+Architecture: arm
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 6296
+Depends: cinnamon-desktop, gdk-pixbuf, glib, gobject-introspection, gsettings-desktop-schemas, gtk3, libcairo, libexif, libjpeg-turbo, libpeas, librsvg, libx11, littlecms, shared-mime-info, xapp, zlib
+Recommends: webp-pixbuf-loader
+Filename: pool/tur/xviewer_3.4.21_arm.deb
+Size: 710300
+MD5sum: 657e4a6e9a89cb39c4b5d7346e403352
+SHA1: b87568b8e8165e9cc9fe3544532a9f7f0065b229
+SHA256: a3cca3f980c9cfd21befdcfed81339941d1ed32ae840b02bf928804974a5eb53
+Homepage: https://github.com/linuxmint/xviewer
+Description: A simple and easy to use image viewer from the X-Apps project
 
 Package: youtube-tui
 Version: 0.9.4-1

@@ -695,6 +695,20 @@ SHA256: dd15e9a18a82183302895064d091d7102110c080a0f37cee19001a4abb2ef9c3
 Homepage: http://www.brow.sh/
 Description: A fully-modern text-based browser, rendering to TTY and browsers
 
+Package: c3c
+Version: 0.8.7
+Architecture: aarch64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 123160
+Depends: clang, libandroid-glob, libc++, libcurl, libxml2, zstd
+Filename: pool/tur/c3c_0.8.7_aarch64.deb
+Size: 24331956
+MD5sum: cc18d424b399ed5cd7bfd89aa9c61d79
+SHA1: 7a46531601b38828752e13ea59069350ea770eed
+SHA256: 39384a479b0bb5bfa670188e3881ba4b51483882dc5a9628f10e3cf45a801578
+Homepage: https://c3-lang.org/
+Description: Compiler for the C3 programming language
+
 Package: ca-certificates-java
 Version: 1:2025.09.09
 Architecture: all
@@ -1108,17 +1122,17 @@ Homepage: https://djoffe.com/gnukem
 Description: Dave Gnukem is an open source retro-style 2D scrolling platform shooter, inspired by and similar to Duke Nukem 1 (a famous original 1991 game that launched the Duke Nukem series)
 
 Package: dbdelve
-Version: 0.9.0
+Version: 0.10.0
 Architecture: aarch64
 Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
-Installed-Size: 175028
+Installed-Size: 181088
 Depends: fontconfig, libc++, libwayland, libx11, libxcb, libxkbcommon, vulkan-loader-generic
 Recommends: gnome-keyring, openssh, vulkan-icd, xdg-utils
-Filename: pool/tur/dbdelve_0.9.0_aarch64.deb
-Size: 37381780
-MD5sum: 17174ab3808a893869b24708970b3e7b
-SHA1: bc83058e5ed61a4bbdcc56712d85c52083eaadb4
-SHA256: 85432ec59a187eeb3adfadbb5d757c7ad2083091b274e45b0ac900482ff2e02e
+Filename: pool/tur/dbdelve_0.10.0_aarch64.deb
+Size: 38621760
+MD5sum: 1d65e258ae206e3ebec83e5034b5eed5
+SHA1: 03e6782bd5a366f05ff38b65c8fd89aba0a40b07
+SHA256: 8a1f07582495464a8c2b8706ed36eb2518cd6cf3e62010d7a764025dc3f6cdb0
 Homepage: https://github.com/ShayanAbbas1/dbdelve
 Description: A fast, native, multi-engine database client
 
@@ -2414,17 +2428,17 @@ Homepage: https://github.com/bestouff/genext2fs
 Description: Build ext2 filesystem image without mounting for copying files (like mkfs.fat + mcopy in one go)
 
 Package: geolibre
-Version: 3.16.0
+Version: 3.17.0
 Architecture: aarch64
 Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
-Installed-Size: 60812
+Installed-Size: 60868
 Depends: dbus, gdk-pixbuf, glib, gtk3, libcairo, libsoup3, openssl, webkit2gtk-4.1
 Recommends: python, uv
-Filename: pool/tur/geolibre_3.16.0_aarch64.deb
-Size: 51002024
-MD5sum: e3231f5a61a2a9f2b14b56fc161a4432
-SHA1: c8b23dd9306f5c8d02efc68deb5d2428fe62e89f
-SHA256: 09369d0a74326e93491be745daa3e94b4fd5a330b0b94893a948e99e0874a0af
+Filename: pool/tur/geolibre_3.17.0_aarch64.deb
+Size: 51025096
+MD5sum: 16a6969f814c637ff502b3e703a6437c
+SHA1: 5de65c5db7646096a893f57de8e391c5035c10e7
+SHA256: 83091c1461f0b3e2e96c32fe1b8ef089e1fcc42239cf8d8232534102e78102f7
 Homepage: https://geolibre.app/
 Description: A lightweight, cloud-native desktop GIS for geospatial data
 
@@ -2441,6 +2455,19 @@ SHA1: f213da83d71b6b0b826866bb441e14a2cb9ce2d1
 SHA256: 0484d4e95881350c5875eb2d722ebd902473853174d77aa07b1651481b47a4df
 Homepage: https://github.com/dlvhdr/gh-dash
 Description: A rich terminal UI for GitHub that doesn't break your flow
+
+Package: gibo
+Version: 3.0.23
+Architecture: aarch64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 9776
+Filename: pool/tur/gibo_3.0.23_aarch64.deb
+Size: 2707628
+MD5sum: 3abb43a5ed7dc262b9460c933739c153
+SHA1: f5219d1522406a9b74ca0cb52ac9d3b789e93154
+SHA256: 997faf1b77428e14f15317241d543a338e62c652a70d3cbc9262e345052b4417
+Homepage: https://github.com/simonwhitaker/gibo
+Description: Fast access to .gitignore boilerplates
 
 Package: gitcomet
 Version: 0.4.0
@@ -5749,17 +5776,17 @@ Homepage: https://www.openclonk.org/
 Description: Multiplayer action game of strategy, tactics, and skill
 
 Package: opencode-desktop
-Version: 2.6.4
+Version: 2.7.0
 Architecture: aarch64
 Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
-Installed-Size: 181412
-Depends: fontconfig, freetype, libx11, libxcb, libxkbcommon, opencode (>= 2.6.4), vulkan-loader-generic, xdg-utils
+Installed-Size: 171740
+Depends: fontconfig, freetype, libx11, libxcb, libxkbcommon, opencode (>= 2.7.0), vulkan-loader-generic, xdg-utils
 Recommends: mesa-vulkan-icd-swrast
-Filename: pool/tur/opencode-desktop_2.6.4_aarch64.deb
-Size: 51986376
-MD5sum: 6b47cc0aa5428e02a2fb7621b516a2f9
-SHA1: c8edd2202427114cfda1e6068f46a97c74babeb2
-SHA256: d97abe393d3c1335242eb3d17473ce6ed61e9b9ad5a56dd330873f45163231f4
+Filename: pool/tur/opencode-desktop_2.7.0_aarch64.deb
+Size: 51748644
+MD5sum: 956cdbdb5bd96c098baf01c6ed1f3ee3
+SHA1: ba3e9bbb840f6c10a2f813fbc39d6a92436a70d4
+SHA256: e6ea2ea5eb88fa0dbd9515d99cfe125653a3e57de87b346cd009497218e4959c
 Homepage: https://opencode.ai
 Description: The open source AI coding agent
 
@@ -6151,6 +6178,20 @@ SHA256: a8390f69b77423c36b77f03360e92e5308ee6716acbec4cd2ce650146f1fe6f0
 Homepage: https://patchsplit.zitzhen.cn
 Description: A CLI tool for splitting patch files into per-commit patches
 
+Package: pawn
+Version: 4.1.7222.20250926
+Architecture: aarch64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 1340
+Depends: libandroid-spawn
+Filename: pool/tur/pawn_4.1.7222.20250926_aarch64.deb
+Size: 236452
+MD5sum: 9edd92ad9e5e9a566966b93e5a471857
+SHA1: 8acde8a007fe34d767eb4c2f22dadeea7c296bdf
+SHA256: 2714ea5e0a51a3963acc2550f3f7f4a9c33122e1cae1058487c20228a0f32cd2
+Homepage: https://www.compuphase.com/pawn/
+Description: A simple, typeless, C-like embeddable scripting language
+
 Package: payload-dumper-go
 Version: 1.3.0
 Architecture: aarch64
@@ -6237,16 +6278,16 @@ Homepage: https://pencil.evolus.vn/
 Description: Open-source GUI prototyping and wireframing tool
 
 Package: photocraft
-Version: 0.24.6
+Version: 0.25.0
 Architecture: aarch64
 Maintainer: @termux-user-repository
-Installed-Size: 208276
+Installed-Size: 285500
 Depends: libx11, libxcb, libxcursor, libxi, libxrandr, libxkbcommon, vulkan-loader-android, hicolor-icon-theme
-Filename: pool/tur/photocraft_0.24.6_aarch64.deb
-Size: 58417376
-MD5sum: 9ef1f9ea72c13cfb02f24236b3770f98
-SHA1: a4ba16f530b6eadc91f3d51d0b42807df6f04b81
-SHA256: 4e4a491dbeb7791c3a5402bd46b800d31c64d0e7f4341e0cd3bcd417f1b3188d
+Filename: pool/tur/photocraft_0.25.0_aarch64.deb
+Size: 79574028
+MD5sum: 558b6d55dda3b1a1308d7be2168f6866
+SHA1: 2cd4c7f6163be742b004cf13d79fd0f1e424ab0f
+SHA256: 09dbe5fb97f71788d4c4055373dc12412f4e588bee7353b6ed2910b68e192b6f
 Homepage: https://getartcraft.com/apps/photocraft
 Description: An open-source, clean-room reimplementation of Adobe Photoshop in pure Rust
 
@@ -6381,17 +6422,17 @@ Homepage: https://podman-desktop.io/
 Description: Desktop app for managing containers and Kubernetes
 
 Package: ppsspp
-Version: 1.20.4
+Version: 2.0.2
 Architecture: aarch64
 Maintainer: @CosmyBeyondStars
-Installed-Size: 39160
-Depends: ffmpeg, fontconfig, glew, libcpufeatures, libcurl, libpng, libsnappy, libzip, miniupnpc, rapidjson, sdl2, sdl2-ttf, spirv-tools, zlib, zstd
+Installed-Size: 40784
+Depends: ffmpeg, fontconfig, fribidi, glew, libcpufeatures, libcurl, libpng, libsnappy, libzip, miniupnpc, rapidjson, sdl3, sdl3-ttf, spirv-tools, zlib, zstd
 Recommends: spirv-cross
-Filename: pool/tur/ppsspp_1.20.4_aarch64.deb
-Size: 14541696
-MD5sum: f5e6610f8c69711a2504d624a4f4f0c4
-SHA1: fcc8b5d9d638dd472d155f73920c49e2e7a52eb7
-SHA256: e528968350f5070801c1d9844f7c08912a5057434218921759f241b21971ff9e
+Filename: pool/tur/ppsspp_2.0.2_aarch64.deb
+Size: 14769972
+MD5sum: 56b17a9b2d966d6fc8b28d88cd6c125d
+SHA1: 5aa2b2e614368b648587385c609efcae6747483d
+SHA256: 4a8c06d7494b06dd4361273266c240599563c859e3fe7ff5f1d64e7c5cf22b81
 Homepage: https://www.ppsspp.org/
 Description: PlayStation Portable emulator
 
@@ -8562,17 +8603,17 @@ Homepage: https://github.com/anza-xyz/agave
 Description: Solana CLI binaries package provides the essential tools to interact with the Solana blockchain, including solana-cli, spl-token, agave-validator etc.
 
 Package: solidcraft
-Version: 0.77.0
+Version: 0.78.0
 Architecture: aarch64
 Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
-Installed-Size: 515404
+Installed-Size: 516904
 Depends: libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, vulkan-loader-generic
 Recommends: hicolor-icon-theme, vulkan-icd, xdg-utils
-Filename: pool/tur/solidcraft_0.77.0_aarch64.deb
-Size: 144944388
-MD5sum: cabad6149b8ef851296d5358feaed6f6
-SHA1: 6e9b025aba9f507fade6522e0ea9bf644427bf20
-SHA256: 35a618af97d99e6209055edfd631c218f439434162b4a15bb9e27cce319ef912
+Filename: pool/tur/solidcraft_0.78.0_aarch64.deb
+Size: 148003024
+MD5sum: 3ff33db2350e6bc5e7feb3aee987c07e
+SHA1: 4612e8d5827beddd609a41183326872401819f00
+SHA256: 5c1cdc130910b04e2ea735a7ec3f907c3fc79ca026c57800fccc0101213af460
 Homepage: https://solidcraft.io
 Description: An open-source parametric 3D CAD application built in pure Rust
 
@@ -9775,6 +9816,21 @@ SHA1: 8e432b2d2b0a495d435bbfe20823a6a216ae5d06
 SHA256: c6d20d5fde28b72095311abe11df6a12bc0ba5030ad499c53842bed935618952
 Homepage: http://www.ucw.cz/gitweb/?p=xsv.git;a=summary
 Description: Utility to convert between formats, and rearrange fields on CSV/TSV/xSV input
+
+Package: xviewer
+Version: 3.4.21
+Architecture: aarch64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 6428
+Depends: cinnamon-desktop, gdk-pixbuf, glib, gobject-introspection, gsettings-desktop-schemas, gtk3, libcairo, libexif, libjpeg-turbo, libpeas, librsvg, libx11, littlecms, shared-mime-info, xapp, zlib
+Recommends: webp-pixbuf-loader
+Filename: pool/tur/xviewer_3.4.21_aarch64.deb
+Size: 720312
+MD5sum: b35be83879ea9af95694741b73d83be2
+SHA1: 5bb7f70b03f294dbaadc9077f5d9d14f92b30e01
+SHA256: 0bb88c74fea82ebc8d092a64dcb4dfb2cca52d13fb3501992019fc2868fbad11
+Homepage: https://github.com/linuxmint/xviewer
+Description: A simple and easy to use image viewer from the X-Apps project
 
 Package: youtube-tui
 Version: 0.9.4-1

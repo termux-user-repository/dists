@@ -1,0 +1,87 @@
+{
+  "package": "geolibre",
+  "version": "3.17.0",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libcairo.so.2",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcrypto.so.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libdbus-1.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgdk-3.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgdk_pixbuf-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgio-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libglib-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgobject-2.0.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libgtk-3.so.0",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libjavascriptcoregtk-4.1.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsoup-3.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libssl.so.4",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libwebkit2gtk-4.1.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

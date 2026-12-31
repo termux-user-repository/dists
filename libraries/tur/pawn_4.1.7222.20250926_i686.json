@@ -1,0 +1,26 @@
+{
+  "package": "pawn",
+  "version": "4.1.7222.20250926",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [
+    "lib/amxArgs.so",
+    "lib/amxDGram.so",
+    "lib/amxFile.so",
+    "lib/amxFixed.so",
+    "lib/amxFloat.so",
+    "lib/amxProcess.so",
+    "lib/amxString.so",
+    "lib/amxTime.so",
+    "lib/libamx.so",
+    "lib/libpawnc.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-spawn.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "package": "c3c",
+  "version": "0.8.7",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libandroid-glob.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libcurl.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libxml2.so.16",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libzstd.so.1",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

@@ -1829,6 +1829,44 @@
       "provides": [],
       "libraries": []
     },
+    "c3c": {
+      "version": "0.8.7",
+      "architecture": "aarch64",
+      "component": "tur",
+      "provides": [],
+      "libraries": [
+        {
+          "soname": "libandroid-glob.so",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libc++_shared.so",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libcurl.so",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libxml2.so.16",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libzstd.so.1",
+          "paths": [
+            "lib"
+          ]
+        }
+      ]
+    },
     "cadcraft": {
       "version": "0.22.1",
       "architecture": "aarch64",
@@ -2727,7 +2765,7 @@
       ]
     },
     "dbdelve": {
-      "version": "0.9.0",
+      "version": "0.10.0",
       "architecture": "aarch64",
       "component": "tur",
       "provides": [],
@@ -6797,7 +6835,7 @@
       ]
     },
     "geolibre": {
-      "version": "3.16.0",
+      "version": "3.17.0",
       "architecture": "aarch64",
       "component": "tur",
       "provides": [],
@@ -6884,6 +6922,13 @@
     },
     "gh-dash": {
       "version": "4.28.1",
+      "architecture": "aarch64",
+      "component": "tur",
+      "provides": [],
+      "libraries": []
+    },
+    "gibo": {
+      "version": "3.0.23",
       "architecture": "aarch64",
       "component": "tur",
       "provides": [],
@@ -14863,7 +14908,7 @@
       ]
     },
     "opencode-desktop": {
-      "version": "2.6.4",
+      "version": "2.7.0",
       "architecture": "aarch64",
       "component": "tur",
       "provides": [],
@@ -15944,6 +15989,31 @@
       "provides": [],
       "libraries": []
     },
+    "pawn": {
+      "version": "4.1.7222.20250926",
+      "architecture": "aarch64",
+      "component": "tur",
+      "provides": [
+        "lib/amxArgs.so",
+        "lib/amxDGram.so",
+        "lib/amxFile.so",
+        "lib/amxFixed.so",
+        "lib/amxFloat.so",
+        "lib/amxProcess.so",
+        "lib/amxString.so",
+        "lib/amxTime.so",
+        "lib/libamx.so",
+        "lib/libpawnc.so"
+      ],
+      "libraries": [
+        {
+          "soname": "libandroid-spawn.so",
+          "paths": [
+            "lib"
+          ]
+        }
+      ]
+    },
     "payload-dumper-go": {
       "version": "1.3.0",
       "architecture": "aarch64",
@@ -16046,7 +16116,7 @@
       ]
     },
     "photocraft": {
-      "version": "0.24.6",
+      "version": "0.25.0",
       "architecture": "aarch64",
       "component": "tur",
       "provides": [],
@@ -16987,7 +17057,7 @@
       "libraries": []
     },
     "ppsspp": {
-      "version": "1.20.4",
+      "version": "2.0.2",
       "architecture": "aarch64",
       "component": "tur",
       "provides": [],
@@ -17005,13 +17075,13 @@
           ]
         },
         {
-          "soname": "libSDL2-2.0.so",
+          "soname": "libSDL3.so.0",
           "paths": [
             "lib"
           ]
         },
         {
-          "soname": "libSDL2_ttf-2.0.so.0",
+          "soname": "libSDL3_ttf.so",
           "paths": [
             "lib"
           ]
@@ -17053,6 +17123,12 @@
           ]
         },
         {
+          "soname": "libfribidi.so",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
           "soname": "libminiupnpc.so",
           "paths": [
             "lib"
@@ -17066,12 +17142,6 @@
         },
         {
           "soname": "libsnappy.so",
-          "paths": [
-            "lib"
-          ]
-        },
-        {
-          "soname": "libswresample.so.7",
           "paths": [
             "lib"
           ]
@@ -23908,7 +23978,7 @@
       ]
     },
     "solidcraft": {
-      "version": "0.77.0",
+      "version": "0.78.0",
       "architecture": "aarch64",
       "component": "tur",
       "provides": [],
@@ -26289,6 +26359,149 @@
         {
           "soname": "libpcre.so",
           "paths": [
+            "lib"
+          ]
+        }
+      ]
+    },
+    "xviewer": {
+      "version": "3.4.21",
+      "architecture": "aarch64",
+      "component": "tur",
+      "provides": [
+        "lib/xviewer/libxviewer.so"
+      ],
+      "libraries": [
+        {
+          "soname": "libX11.so",
+          "paths": [
+            "lib/xviewer",
+            "lib"
+          ]
+        },
+        {
+          "soname": "libatk-1.0.so.0",
+          "paths": [
+            "lib/xviewer",
+            "lib"
+          ]
+        },
+        {
+          "soname": "libcairo.so.2",
+          "paths": [
+            "lib/xviewer",
+            "lib"
+          ]
+        },
+        {
+          "soname": "libcinnamon-desktop.so.4",
+          "paths": [
+            "lib/xviewer",
+            "lib"
+          ]
+        },
+        {
+          "soname": "libexif.so",
+          "paths": [
+            "lib/xviewer",
+            "lib"
+          ]
+        },
+        {
+          "soname": "libgdk-3.so.0",
+          "paths": [
+            "lib/xviewer",
+            "lib"
+          ]
+        },
+        {
+          "soname": "libgdk_pixbuf-2.0.so.0",
+          "paths": [
+            "lib/xviewer",
+            "lib"
+          ]
+        },
+        {
+          "soname": "libgio-2.0.so.0",
+          "paths": [
+            "lib/xviewer",
+            "lib"
+          ]
+        },
+        {
+          "soname": "libgirepository-2.0.so.0",
+          "paths": [
+            "lib/xviewer",
+            "lib"
+          ]
+        },
+        {
+          "soname": "libglib-2.0.so.0",
+          "paths": [
+            "lib/xviewer",
+            "lib"
+          ]
+        },
+        {
+          "soname": "libgobject-2.0.so.0",
+          "paths": [
+            "lib/xviewer",
+            "lib"
+          ]
+        },
+        {
+          "soname": "libgtk-3.so.0",
+          "paths": [
+            "lib/xviewer",
+            "lib"
+          ]
+        },
+        {
+          "soname": "libjpeg.so.8",
+          "paths": [
+            "lib/xviewer",
+            "lib"
+          ]
+        },
+        {
+          "soname": "liblcms2.so",
+          "paths": [
+            "lib/xviewer",
+            "lib"
+          ]
+        },
+        {
+          "soname": "libpeas-1.0.so.1",
+          "paths": [
+            "lib/xviewer",
+            "lib"
+          ]
+        },
+        {
+          "soname": "libpeas-gtk-1.0.so.1",
+          "paths": [
+            "lib/xviewer",
+            "lib"
+          ]
+        },
+        {
+          "soname": "librsvg-2.so",
+          "paths": [
+            "lib/xviewer",
+            "lib"
+          ]
+        },
+        {
+          "soname": "libxapp.so.1",
+          "paths": [
+            "lib/xviewer",
+            "lib"
+          ]
+        },
+        {
+          "soname": "libz.so.1",
+          "paths": [
+            "lib/xviewer",
             "lib"
           ]
         }
