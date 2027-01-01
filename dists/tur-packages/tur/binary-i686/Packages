@@ -6649,19 +6649,19 @@ Homepage: https://virgil3d.github.io/
 Description: A virtual 3D GPU for use inside qemu virtual machines over OpenGLES libraries on Android
 
 Package: virglrenderer-mesa-zink
-Version: 20220627
+Version: 20220627-1
 Architecture: i686
 Maintainer: @termux-user-repository
-Installed-Size: 524
+Installed-Size: 435
 Depends: libdrm, libepoxy, libglvnd, libx11, mesa-zink
-Conflicts: virglrenderer
-Replaces: virglrenderer
-Provides: virglrenderer
-Filename: pool/tur/virglrenderer-mesa-zink_20220627_i686.deb
-Size: 174548
-MD5sum: 5367d7eb3a1c53d647cb2588a69fb03d
-SHA1: 1cdc55372e635f21a8e5a938311f42584a732435
-SHA256: ea635bf3abe41a34ecf689bc3f0809d6b89a4b94321d5644f32c9f3bc8a0e14c
+Conflicts: virglrenderer, virglrenderer-bin
+Replaces: virglrenderer, virglrenderer-bin
+Provides: virglrenderer, virglrenderer-bin
+Filename: pool/tur/virglrenderer-mesa-zink_20220627-1_i686.deb
+Size: 161364
+MD5sum: 035374601391a205a1bc996a6f48ea92
+SHA1: beec81fd498a4eefea376d8d62bc1c6a170ccc3f
+SHA256: 4be747d152ee7981c07ada90b1dff8302590d22285c7958c6fafa1c428332331
 Homepage: https://virgil3d.github.io/
 Description: A virtual 3D GPU for use inside qemu virtual machines
 
