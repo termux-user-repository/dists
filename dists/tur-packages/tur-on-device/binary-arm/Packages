@@ -27,48 +27,6 @@ SHA256: 7b2a5ef77cecc9247d76f90921a3caae6e76e7a0bbb74027254e0ab48960817e
 Homepage: https://codeberg.org/schilytools/schilytools
 Description: Tools to create and/or extract ISO-9660 filesystems, verify their integrity, and write them to disc
 
-Package: gnome-chess
-Version: 49.2
-Architecture: arm
-Maintainer: @lunsokhasovan, @termux-user-repository
-Installed-Size: 1812
-Depends: glib, gtk4, gnuchess, libadwaita, libcairo, librsvg, opengl, pango
-Filename: pool/tur-on-device/gnome-chess_49.2_arm.deb
-Size: 432288
-MD5sum: 356d97741e542e7a234f63cf98908c30
-SHA1: d89f9efd762cf1d7a16d893fb94a63e7ea7cfc5a
-SHA256: ac38743340db654445fd229b92cceb20a2337fb8a6d3529a12b68712a1b63792
-Homepage: https://wiki.gnome.org/Apps(2f)Chess.html
-Description: GNOME Chess game
-
-Package: gnome-mahjongg
-Version: 48.1
-Architecture: arm
-Maintainer: @lunsokhasovan, @termux-user-repository
-Installed-Size: 4064
-Depends: glib, gtk4, libadwaita, libcairo, librsvg, opengl
-Filename: pool/tur-on-device/gnome-mahjongg_48.1_arm.deb
-Size: 2952916
-MD5sum: 81537e9d3ad28037afabdd035afac064
-SHA1: 48b4c0c99251d24056fc2aeff6d21b3f982f411c
-SHA256: e0f0a3068472ff4834986851c573ed042c0d614438433cfcfeb4dc2d06a22aac
-Homepage: https://wiki.gnome.org/Apps/Mahjogg
-Description: GNOME Mahjongg game
-
-Package: gnome-sudoku
-Version: 49.0
-Architecture: arm
-Maintainer: @termux-user-repository
-Installed-Size: 1848
-Depends: glib, gtk4, json-glib, libadwaita, libcairo, libgee, opengl, qqwing
-Filename: pool/tur-on-device/gnome-sudoku_49.0_arm.deb
-Size: 224676
-MD5sum: dbd3d760f7939af5e5dbbd29a83563a7
-SHA1: f9e569d652a71066f4edc8c50f40a09fc5983618
-SHA256: 3fefd9ea12a74187faf7948d7f6f1ccae16694bdae35c39cf744667206dee4bc
-Homepage: https://wiki.gnome.org/Apps(2f)Sudoku.html
-Description: GNOME Sudoku game
-
 Package: gprbuild-bootstrap
 Version: 25.0.0
 Architecture: arm
@@ -108,21 +66,6 @@ SHA1: 0f63cb097d435202da95f6871e45622e36ff4fb1
 SHA256: 352ea43393e3e670fa08feacf01d474735bb2a6ccd1b543463382c9894ae4598
 Homepage: https://github.com/AdaCore/gprconfig_kb
 Description: GPR configuration knowledge base
-
-Package: gwc
-Version: 0.22-06r3-0
-Architecture: arm
-Maintainer: @flosnvjx
-Installed-Size: 584
-Depends: fftw,libsndfile,gtk2,alsa-lib
-Suggests: alsa-plugins
-Filename: pool/tur-on-device/gwc_0.22-06r3-0_arm.deb
-Size: 161704
-MD5sum: db0b0b05606bca24ad72167773717975
-SHA1: 80614db8c30454cdd4e0ab1440c11c35129d1c08
-SHA256: dbf52700a7bfcd58b8fecd35228edd102d86c3b5dc9cde42e6c307adaf45a3a4
-Homepage: https://gwc.sourceforge.net/
-Description: GTK2 application for cleaning noise in digital music recordings (e.g. digitized vinyl recordings)
 
 Package: hello-tur-on-device
 Version: 1:0.1-2
@@ -166,33 +109,6 @@ SHA1: ee17465308f469fb85da0d178891f4d0da315de8
 SHA256: 1387d4fd277f6ecd01f16ca15af2bfe1af209c7defa28827efd9db2a4e345b73
 Homepage: https://github.com/AdaCore/gprbuild
 Description: Ada library to handle GPRbuild project files
-
-Package: libgpr
-Version: 25.0.0
-Architecture: arm
-Maintainer: @termux-user-repository
-Installed-Size: 46092
-Depends: xmlada
-Filename: pool/tur-on-device/libgpr_25.0.0_arm.deb
-Size: 7214968
-MD5sum: f2f26c1eefd2eafe195c849f197e7f85
-SHA1: 82a0c3742b36b81e947fc451c48e08f3e260c03c
-SHA256: 2062b1c012dd9bc7cb2ed75d8f016f3dd5358f1966ad0b88a056826f38b0ed6b
-Homepage: https://github.com/AdaCore/gprbuild
-Description: Ada library to handle GPRbuild project files
-
-Package: lpsolve
-Version: 5.5.2.11-1
-Architecture: arm
-Maintainer: @termux-user-repository
-Installed-Size: 1292
-Filename: pool/tur-on-device/lpsolve_5.5.2.11-1_arm.deb
-Size: 328728
-MD5sum: 57627e7abe68abe82e7183674b97add6
-SHA1: db78ff1e773826bec07a82cef0843855c380692b
-SHA256: ab40a5b529c3f9a1f176872c8dfe79b8fd2139e24a2170f8f320569dc0b3a757
-Homepage: http://lpsolve.sourceforge.net/
-Description: a Mixed Integer Linear Programming (MILP) solver
 
 Package: materialx
 Version: 1.39.5-1
@@ -277,20 +193,6 @@ SHA1: 1cd0a17cfa95f30a6834c2c90bdc8057090c043c
 SHA256: 8ea5b7849826465401f6b850925caa9f743b71a28222237d7d311d4f98f015dd
 Homepage: https://doc.qt.io/qtforpython-6/
 Description: Official Python bindings for Qt6
-
-Package: python-pandas
-Version: 2.0.1
-Architecture: arm
-Maintainer: @termux-user-repository
-Installed-Size: 62904
-Depends: libc++, python, python-numpy, python-pip
-Filename: pool/tur-on-device/python-pandas_2.0.1_arm.deb
-Size: 11131924
-MD5sum: 52c418f1c89594a9282f7094bda41fc6
-SHA1: 60407194cd3f746d50fb2a5fce84c96446eaaa2a
-SHA256: b83703673ff48288f2da5e1afce58c0e8222c0a40394205a49adf00c2dcff2e0
-Homepage: https://pandas.pydata.org/
-Description: Powerful Python data analysis toolkit
 
 Package: python2-numpy-static
 Version: 1.16.6-3

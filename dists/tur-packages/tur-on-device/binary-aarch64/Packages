@@ -83,48 +83,6 @@ SHA256: d45c896eedf7f507288de2b692857c80ea851e561417d35ec0f67ea99106eae4
 Homepage: https://www.embree.org/
 Description: High-performance ray tracing library developed at Intel
 
-Package: gnome-chess
-Version: 49.2
-Architecture: aarch64
-Maintainer: @lunsokhasovan, @termux-user-repository
-Installed-Size: 1892
-Depends: glib, gtk4, gnuchess, libadwaita, libcairo, librsvg, opengl, pango
-Filename: pool/tur-on-device/gnome-chess_49.2_aarch64.deb
-Size: 440748
-MD5sum: 8901d4f9513143b1c9ec9643e3e127ed
-SHA1: 6003a9bfcb16adaaf5585814cd03b1e04ab7e115
-SHA256: 26de852163e84e56ae477acc1394d63d618c0eeba53c380cbcfcb3ccc74a026d
-Homepage: https://wiki.gnome.org/Apps(2f)Chess.html
-Description: GNOME Chess game
-
-Package: gnome-mahjongg
-Version: 48.1
-Architecture: aarch64
-Maintainer: @lunsokhasovan, @termux-user-repository
-Installed-Size: 4108
-Depends: glib, gtk4, libadwaita, libcairo, librsvg, opengl
-Filename: pool/tur-on-device/gnome-mahjongg_48.1_aarch64.deb
-Size: 2959880
-MD5sum: 3a5b49d7755ff502c76ac6c627bcf97a
-SHA1: b01a68930a0735b3fb87d1f39c91f76755f89ae9
-SHA256: d515f8434476f10480c5a310fe8493a826edbc34a8322969e5d94d21469d03ab
-Homepage: https://wiki.gnome.org/Apps/Mahjogg
-Description: GNOME Mahjongg game
-
-Package: gnome-sudoku
-Version: 49.0
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 1940
-Depends: glib, gtk4, json-glib, libadwaita, libcairo, libgee, opengl, qqwing
-Filename: pool/tur-on-device/gnome-sudoku_49.0_aarch64.deb
-Size: 241196
-MD5sum: 7ad04135db87c618831679265839d7fa
-SHA1: 7ce229e29fa1a9643747cb7894499ffbabaa57f8
-SHA256: 11445ef4f3dd9d7213aa5309f18f53accec406af89418272551fd7e47067bb71
-Homepage: https://wiki.gnome.org/Apps(2f)Sudoku.html
-Description: GNOME Sudoku game
-
 Package: gprbuild-bootstrap
 Version: 25.0.0
 Architecture: aarch64
@@ -164,21 +122,6 @@ SHA1: c6d33fdafb6c3740442362d38489a6978232bca3
 SHA256: 4867b9f747d7ebe399f79cab5fba52576dd53e917461613f146c86e76430436c
 Homepage: https://github.com/AdaCore/gprconfig_kb
 Description: GPR configuration knowledge base
-
-Package: gwc
-Version: 0.22-06r3-0
-Architecture: aarch64
-Maintainer: @flosnvjx
-Installed-Size: 692
-Depends: fftw,libsndfile,gtk2,alsa-lib
-Suggests: alsa-plugins
-Filename: pool/tur-on-device/gwc_0.22-06r3-0_aarch64.deb
-Size: 169244
-MD5sum: eebe21e72c36629355dc6866202a1c83
-SHA1: b92f06cfcc96896ee4ea9ef518412c2321ddc982
-SHA256: 8308e9c9287cec612befa0eda9cb7ea28c7fe53175518b95e97cbcdee60c5258
-Homepage: https://gwc.sourceforge.net/
-Description: GTK2 application for cleaning noise in digital music recordings (e.g. digitized vinyl recordings)
 
 Package: hello-tur-on-device
 Version: 1:0.1-2
@@ -222,33 +165,6 @@ SHA1: fb09aaea6417dc2d3bf89fbae2a460b3fc2ba92c
 SHA256: 3abf1313c0d817909fd7205e6286c68b01ea4c077f36b0743ed803cadb250ca2
 Homepage: https://github.com/AdaCore/gprbuild
 Description: Ada library to handle GPRbuild project files
-
-Package: libgpr
-Version: 25.0.0
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 55532
-Depends: xmlada
-Filename: pool/tur-on-device/libgpr_25.0.0_aarch64.deb
-Size: 7376764
-MD5sum: 42c81e3d6bf06ed38b8aaa55b4e67cf3
-SHA1: 8ac53fcb5d78a617cbe9c1274e1803f8aea48127
-SHA256: bfa28912728f8ab8193a227ac9656293a57f1b05c0e81b046ecdcc44c6a998d3
-Homepage: https://github.com/AdaCore/gprbuild
-Description: Ada library to handle GPRbuild project files
-
-Package: lpsolve
-Version: 5.5.2.11-1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 1644
-Filename: pool/tur-on-device/lpsolve_5.5.2.11-1_aarch64.deb
-Size: 346220
-MD5sum: 5fceb54bd792e771ee9ddd31d4edd120
-SHA1: 33997cb510aed31cc238518da11dd1396348b041
-SHA256: 7a8f334b21e485d901592179f2e658071a132c7796ef85af9a0196453f7df8f3
-Homepage: http://lpsolve.sourceforge.net/
-Description: a Mixed Integer Linear Programming (MILP) solver
 
 Package: materialx
 Version: 1.39.5-1
@@ -320,20 +236,6 @@ SHA256: 4bdbf97746f55fc524ee8fb08a9c5ed1566e7189a2d8a1dfe041db285b84480c
 Homepage: https://opam.ocaml.org/
 Description: A source-based package manager for OCaml
 
-Package: openimageio
-Version: 3.1.9.0-1
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 13844
-Depends: boost, dcmtk, ffmpeg, fmt, freetype, glew, imath, libc++, libhdf5, libheif, libjpeg-turbo, libjxl, libpng, libraw, libtbb, libtiff, libwebp, libyaml-cpp, opencolorio, opencv, openexr, openjpeg, openvdb, ptex, pybind11, python, qt6-qtbase
-Filename: pool/tur-on-device/openimageio_3.1.9.0-1_aarch64.deb
-Size: 3225316
-MD5sum: 03d35372f86107c0102af660a44d3a76
-SHA1: b767363327c1b465824827e46a36f1a2cc7f17e9
-SHA256: 1ef909357d44c20cfd9647df48430d840e3d08c50f3f07d4d820f25ee34db526
-Homepage: http://www.openimageio.org/
-Description: A library for reading and writing images, including classes, utilities, and applications
-
 Package: openshadinglanguage
 Version: 1.15.7.0
 Architecture: aarch64
@@ -347,34 +249,6 @@ SHA1: 0d86b728cfe0b1f118d25c15016c67882793eb91
 SHA256: a68c9c5f8b6d711284fe7ddfbe126667be095de2b10161bad7ff1a3ae26a8875
 Homepage: https://github.com/AcademySoftwareFoundation/OpenShadingLanguage
 Description: Advanced shading language for production GI renderers
-
-Package: openvdb-static
-Version: 13.0.0-1
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 286764
-Depends: openvdb (= 13.0.0-1)
-Filename: pool/tur-on-device/openvdb-static_13.0.0-1_aarch64.deb
-Size: 11195300
-MD5sum: 084c120193c6ff6b60c31525d37f28b1
-SHA1: 5b120de95545fcb5811a85564f525ab96ae1885f
-SHA256: 2bf9754ac99474b5f73e64fcedb4e5dd86b05fdc8d12643cfc73f98ebca15e02
-Homepage: https://www.openvdb.org/
-Description: Static libraries for openvdb
-
-Package: openvdb
-Version: 13.0.0-1
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 82356
-Depends: boost, imath, libblosc, libtbb, zlib
-Filename: pool/tur-on-device/openvdb_13.0.0-1_aarch64.deb
-Size: 5925092
-MD5sum: 5a3a3a4541cd24064a2fc568e5353c82
-SHA1: e9c19b287546b16eb334b28c094e88a8bdf3f768
-SHA256: 40b8d9c01ba2ccf12ca071d16197be4feff5e0ac769febd53a47fb2b494869d7
-Homepage: https://www.openvdb.org/
-Description: Sparse volume data structure and tools
 
 Package: perl-net-ssleay
 Version: 1.94-3
@@ -431,20 +305,6 @@ SHA1: f2805787897462608c36e868df51f3d74e80a003
 SHA256: 852a54f765ec685ac75e1d7f8e952f46de51966d1d5c12b34c83bde9141e700c
 Homepage: https://doc.qt.io/qtforpython-6/
 Description: Official Python bindings for Qt6
-
-Package: python-pandas
-Version: 2.0.1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 65576
-Depends: libc++, python, python-numpy, python-pip
-Filename: pool/tur-on-device/python-pandas_2.0.1_aarch64.deb
-Size: 11331924
-MD5sum: 3e355de4c18e72b4c26d472bc5bb1286
-SHA1: 8d3a816c9d0b5cae368a50cb3ee118cf3c0b8890
-SHA256: 925f9981d886110b4315e912e0a1e97a44fb52cab9f5ee0eaed9212c9673ca6f
-Homepage: https://pandas.pydata.org/
-Description: Powerful Python data analysis toolkit
 
 Package: python2-numpy-static
 Version: 1.16.6-3

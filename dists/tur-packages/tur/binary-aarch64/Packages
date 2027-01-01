@@ -106,20 +106,6 @@ SHA256: 22ba091f4bdb108bab969583ff513a8cbb9a7a63898f8dc4a8a35046e4397ca8
 Homepage: https://github.com/kena0ki/aconv
 Description: Like iconv(1), but automatically detect input text encoding
 
-Package: adwaita-icon-theme
-Version: 44.0
-Architecture: all
-Maintainer: @termux
-Installed-Size: 15492
-Depends: hicolor-icon-theme, librsvg
-Filename: pool/tur/adwaita-icon-theme_44.0_all.deb
-Size: 668124
-MD5sum: b0364f18d97f9692df9b25ac94d8cd97
-SHA1: 9923dff91e1eba583580e1d1cf9425485d9051dc
-SHA256: 0f52e5a391128fe5159e1a44097db919c52f566ef7de88767519b9d08d0acade
-Homepage: https://gitlab.gnome.org/GNOME/adwaita-icon-theme
-Description: GNOME standard icons
-
 Package: aeri
 Version: 0.5.2
 Architecture: aarch64
@@ -147,32 +133,6 @@ SHA1: d8c4762dd938d8141248dcbba0b3fef956dcff54
 SHA256: 48355485eb0f143d560ed49584c7c79e96a2975df26237427e0da34cffa49c7e
 Homepage: https://github.com/kholtman/afio
 Description: A legacy archiving & backup utility that is capable to work with "large ASCII" cpio archive
-
-Package: afrog
-Version: 1.3.8
-Architecture: aarch64
-Maintainer: @UtermuxBlog
-Installed-Size: 23268
-Filename: pool/tur/afrog_1.3.8_aarch64.deb
-Size: 4939196
-MD5sum: 771bf9a60c7878526080a6896d741e63
-SHA1: ddce478ea353957936b2ce7dbd088d259319d270
-SHA256: 65367e93cd369021b2d5c96cfcc6046040f5577e7855dbc4c6d105ac58271469
-Homepage: https://github.com/zan8in/afrog
-Description: A tool for finding vulnerabilities
-
-Package: agg
-Version: 1.3.0
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 7532
-Filename: pool/tur/agg_1.3.0_aarch64.deb
-Size: 2353736
-MD5sum: db05feffd4627455cfc2aeb991fc45ea
-SHA1: 905c0179d364cb8242f8cfac6168f7b5c9da1abe
-SHA256: 11118e0b63e5500943bdd8135155e6d1432acc7432228c82bbd6438bc49d4d47
-Homepage: https://github.com/asciinema/agg
-Description: asciinema gif generator
 
 Package: akg
 Version: 0.6.0
@@ -626,33 +586,6 @@ SHA256: 5b34186267182285000d7714dd3513be06e8e52b5186b52bf616d87bfee249e3
 Homepage: https://blockbench.net
 Description: Low-poly modeling and animation software
 
-Package: blueprint-compiler
-Version: 0.18.0
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 1176
-Depends: python, pygobject
-Filename: pool/tur/blueprint-compiler_0.18.0_aarch64.deb
-Size: 209144
-MD5sum: f6aa6f2a1aeb9049d2fb1814feaf7bc4
-SHA1: b63d9e26208c933078c7578b9b12c65301d63798
-SHA256: 4682eef24628ab41afe39c8164e64d1c42c57a92232f2259909427dc4fca679c
-Homepage: https://gitlab.gnome.org/jwestman/blueprint-compiler/
-Description: A markup language for GTK user interface files
-
-Package: box2d
-Version: 3.1.1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 644
-Filename: pool/tur/box2d_3.1.1_aarch64.deb
-Size: 148112
-MD5sum: f1a241d8c7cedc0cf0cddd7a0eade4d0
-SHA1: be23970aa64906647df16d12b8ba60bc229860e1
-SHA256: e8f054ca3add9909f133d51bdaa772762adbb4f24569cf757d616fed4f067656
-Homepage: http://www.box2d.org/
-Description: 2D rigid body simulation library for games
-
 Package: boxedwine
 Version: 21.0.1-r344-g963b6e52-1
 Architecture: aarch64
@@ -681,20 +614,6 @@ SHA256: b1354a9a642eb496dcd485be99254e5a8bc6609ee45da7be076fdd784b3b4247
 Homepage: https://brave.com/
 Description: Privacy-focused web browser based on Chromium
 
-Package: browsh
-Version: 1.8.3
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 8236
-Depends: firefox
-Filename: pool/tur/browsh_1.8.3_aarch64.deb
-Size: 2472124
-MD5sum: 367ac72b5fc4e4cf0965ccc00b4e0adf
-SHA1: a128fbc5ddcdeeb1ac9e9ad5c18109f5c847dfe8
-SHA256: dd15e9a18a82183302895064d091d7102110c080a0f37cee19001a4abb2ef9c3
-Homepage: http://www.brow.sh/
-Description: A fully-modern text-based browser, rendering to TTY and browsers
-
 Package: c3c
 Version: 0.8.7
 Architecture: aarch64
@@ -708,33 +627,6 @@ SHA1: 7a46531601b38828752e13ea59069350ea770eed
 SHA256: 39384a479b0bb5bfa670188e3881ba4b51483882dc5a9628f10e3cf45a801578
 Homepage: https://c3-lang.org/
 Description: Compiler for the C3 programming language
-
-Package: ca-certificates-java
-Version: 1:2025.09.09
-Architecture: all
-Maintainer: @termux
-Installed-Size: 212
-Depends: ca-certificates (= 1:2025.09.09)
-Filename: pool/tur/ca-certificates-java_1:2025.09.09_all.deb
-Size: 115188
-MD5sum: cac5f160d66725aa3b4771da988284ac
-SHA1: 9599e5f80957a7769d1dc7fceb9fe1ed44988bbf
-SHA256: bcd7cb599d3ffe8f8ca9c88db24cc5bc5ece8b1ef1ca4c04c623b8ce410cf8a8
-Homepage: https://curl.se/docs/caextract.html
-Description: Common CA certificates (java keystore format)
-
-Package: ca-certificates
-Version: 1:2025.09.09
-Architecture: all
-Maintainer: @termux
-Installed-Size: 268
-Filename: pool/tur/ca-certificates_1:2025.09.09_all.deb
-Size: 125652
-MD5sum: f7151d3e7b5c9d355b353d3ef24a4b21
-SHA1: 39aa168680f46ba8cdf828f50c376fc79015b401
-SHA256: aae3be4ff7e7a0045ae75b718b404a3af86a0eda9002f55b9cbf58b6d964cd85
-Homepage: https://curl.se/docs/caextract.html
-Description: Common CA certificates
 
 Package: cadcraft
 Version: 0.22.1
@@ -778,19 +670,6 @@ SHA256: 331d6e09aadcc4fb4316c66774691dc1f6200d41fdcc2f743296a74b7efa9adc
 Homepage: https://bitbucket.org/chromiumembedded/cef
 Description: Sample application for CEF (From libcef-for-brow6el)
 
-Package: cf
-Version: 0.4.2
-Architecture: aarch64
-Maintainer: @UtermuxBlog
-Installed-Size: 47624
-Filename: pool/tur/cf_0.4.2_aarch64.deb
-Size: 6646128
-MD5sum: 4f0377d73e9bc9ea34ac8fdd6b8871e4
-SHA1: 390f375947d59bdbf5aa540fa650b87d8cf5170a
-SHA256: 4ad022c5464c4b739f9428cd9ef3533b86069b4f26ac266bd89727bed9e0a836
-Homepage: https://wiki.teamssix.com/cf
-Description: Cloud Exploitation Framework
-
 Package: chromium-beta-host-tools
 Version: 161.0.8219.4-1
 Architecture: aarch64
@@ -832,21 +711,6 @@ SHA1: 0b51011f99566d2442fa371a736d030640c3b9fe
 SHA256: 8184546cfb0c9d82bfe6cc932dba7e60b7374ab4eb15f5413eec2aaa73157acd
 Homepage: https://chromium-bsu.sourceforge.io/
 Description: Fast paced, arcade-style, top-scrolling space shooter
-
-Package: chromium
-Version: 133.0.6943.141
-Architecture: aarch64
-Maintainer: @licy183
-Installed-Size: 570724
-Depends: atk, cups, dbus, fontconfig, gtk3, krb5, libc++, libdrm, libevdev, libxkbcommon, libminizip, libnss, libwayland, libx11, mesa, openssl, pango, pulseaudio, zlib
-Suggests: qt5-qtbase
-Filename: pool/tur/chromium_133.0.6943.141_aarch64.deb
-Size: 127523116
-MD5sum: 0b40b967eed3034f2b79ea8a0e94ef21
-SHA1: cdd967354851a44a7717300c8f0b71e3843c20ae
-SHA256: 41332158ea1db8beb9f0c1839f95638582e4100beaf8300472650cd8c1c646fd
-Homepage: https://www.chromium.org/Home
-Description: Chromium web browser
 
 Package: cksfv
 Version: 1.3.15
@@ -903,20 +767,6 @@ SHA256: ebddffdc87778ef934009d7b880a4a5fdecd53b441ad00ea365a06643498ceaa
 Homepage: https://cleanuparr.com
 Description: Queue cleaner and management companion for the *arr suite
 
-Package: clucene
-Version: 2.3.3.4-7
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 4604
-Depends: boost, zlib
-Filename: pool/tur/clucene_2.3.3.4-7_aarch64.deb
-Size: 716732
-MD5sum: 892cff6451cadb6731d665ddd491ea26
-SHA1: 2533e398feb8347d68a088a5631c31d0afd15201
-SHA256: b5242d71c01d75ead046f03d24e30bf067cbf988356e810b6ce67821e096ce01
-Homepage: http://clucene.sourceforge.net/
-Description: C++ port of the high-performance text search engine Lucene
-
 Package: code-server-extension-codelldb
 Version: 1.12.3
 Architecture: aarch64
@@ -971,34 +821,6 @@ SHA256: 5e498a1d4c67cc3ddfbd9fb00d07a66d2122bd7203cd47cb89d2f04dc3c142b3
 Homepage: https://github.com/mistricky/CodeSnap
 Description: Pure Rust tool to generate beautiful code snapshots, provide CLI and Library
 
-Package: codex
-Version: 0.122.0-1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 145472
-Depends: libc++, openssl
-Filename: pool/tur/codex_0.122.0-1_aarch64.deb
-Size: 39129512
-MD5sum: e2fb2918ee26fbaef11ff605de20add9
-SHA1: 2f25b5fa1a17fe34ca89aa1a015074f38f8cb822
-SHA256: 3abf99c70458d790c69c2ad3105a8bc80748409b61658b5ed95b9f829bdb63f6
-Homepage: https://github.com/openai/codex
-Description: Lightweight coding agent that runs in your terminal
-
-Package: codon
-Version: 0.17.0
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 136736
-Depends: libc++, libxml2, zlib, zstd
-Filename: pool/tur/codon_0.17.0_aarch64.deb
-Size: 24022764
-MD5sum: 0c676ba20bc783c7ac2ba442cae2f416
-SHA1: e7723e31db800858825a4c17248be9347d86d9b8
-SHA256: ac2ac481f002471a0edd9a3deaf1c4400edd42c73a069919ea83bed4bc0cf912
-Homepage: https://github.com/exaloop/codon
-Description: A high-performance, zero-overhead, extensible Python compiler using LLVM
-
 Package: comcom64
 Version: 0.5
 Architecture: aarch64
@@ -1012,33 +834,6 @@ SHA1: 7fc0080f493c5e0301336e763fd82b6c616c9acb
 SHA256: 40f659cd64dfd144992a83afa255f41f7dfbb81d2db1faa88f3e75f51b0f6486
 Homepage: https://github.com/dosemu2/comcom64
 Description: 64bit command.com
-
-Package: cppunit-static
-Version: 1.15.1-1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 1084
-Depends: cppunit (= 1.15.1-1)
-Filename: pool/tur/cppunit-static_1.15.1-1_aarch64.deb
-Size: 112208
-MD5sum: 26936f2149304696a8a275bef1cc5e92
-SHA1: 3e3e6a3ea0ee077a7c7b6962d8c876626a927d37
-SHA256: 70b0d168f9a108ac507b1baa6e3e72d191318bf9f7f7b1e81d95d63b734c7922
-Homepage: https://www.freedesktop.org/wiki/Software/cppunit
-Description: Static libraries for cppunit
-
-Package: cppunit
-Version: 1.15.1-1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 896
-Filename: pool/tur/cppunit_1.15.1-1_aarch64.deb
-Size: 127724
-MD5sum: 6a45410a7bb1ad36c3a4c6be603e72e9
-SHA1: 73b745d1335f7ff8bad5867d468c5540a46bec37
-SHA256: e60f6b7087d07731f0d71ea1edf8e7f2c77f1c2a666e4bcbec498c406666f42d
-Homepage: https://www.freedesktop.org/wiki/Software/cppunit
-Description: A C++ unit testing framework
 
 Package: crenox
 Version: 2.2.0
@@ -1905,20 +1700,6 @@ SHA256: 2e874799cea5d447609176813df8f751958fc77759152bda10174855dfdcc13e
 Homepage: https://github.com/storytold/filmcraft
 Description: Native open-source video editor in pure Rust (eframe/wgpu)
 
-Package: flang-16
-Version: 20220907-1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 541092
-Depends: clang-16, lld-16, llvm-16, mlir-16, libllvm-16 (= 20220907-1)
-Filename: pool/tur/flang-16_20220907-1_aarch64.deb
-Size: 21731612
-MD5sum: f76ba6c7028faf04247f6e28cf8815a6
-SHA1: 88bcfc750c766abecc8d452877fd3701b6f0a223
-SHA256: 91f10cfbd38740a90ec3ef4599bc1ac05f881796ab13afac31ab3d0b66d74e0b
-Homepage: https://llvm.org/
-Description: Fortran language frontend for LLVM
-
 Package: flare-data
 Version: 1.15
 Architecture: all
@@ -2068,35 +1849,6 @@ SHA1: 77dfe20425aa01da537be5fa27f9061bd2a9c066
 SHA256: 7389b1e0512ff77b230aefbc4b03dd8398cbcd9e40b531b3da30c4754bffee8a
 Homepage: https://freetubeapp.io/
 Description: A private YouTube client
-
-Package: fscan
-Version: 1.8.1
-Architecture: aarch64
-Maintainer: @UtermuxBlog
-Installed-Size: 23164
-Filename: pool/tur/fscan_1.8.1_aarch64.deb
-Size: 4280920
-MD5sum: 6b4e35ab0706dfba8f7f6cbb802a630b
-SHA1: f4e66e3816c86fd91f121a4507bcd6c110ecf0ae
-SHA256: 7a3d66ac08e145510a2c96b6ad9be9805733cce0ef515a00b37770e5db394472
-Homepage: https://github.com/shadow1ng/fscan
-Description: A comprehensive intranet scanning tool
-
-Package: g-ir-scanner
-Version: 1.80.1-1
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 1064
-Depends: ldd, python, gobject-introspection (= 1.80.1-1)
-Breaks: gobject-introspection (<< 1.74.0-1)
-Replaces: gobject-introspection (<< 1.74.0-1)
-Filename: pool/tur/g-ir-scanner_1.80.1-1_aarch64.deb
-Size: 127424
-MD5sum: de48305db863da94bb873023d24de6bf
-SHA1: e2ba632ac3f6c50f7ed0728dcda2d25ae9b1656d
-SHA256: 6444c414358ac7973fd6996407113414a339a3c3e5e48a83e6d08ac200bbdbae
-Homepage: https://gi.readthedocs.io/
-Description: A tool which generates GIR XML files
 
 Package: gawk-mbs-static
 Version: 1.0.0.git20240116
@@ -2529,64 +2281,6 @@ SHA256: 910f9fe183ca05b4707de515eebc304fc1cca11ea44bf7d879f191f0dac55934
 Homepage: https://sourceforge.net/projects/gl-117/
 Description: 3D action flight simulator with 20 missions, random terrain, lighting, sound, music, and joystick
 
-Package: glib-bin
-Version: 2.80.5-1
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 756
-Depends: python, glib (= 2.80.5-1)
-Filename: pool/tur/glib-bin_2.80.5-1_aarch64.deb
-Size: 201272
-MD5sum: 83e0b7fdfa39e330bab735e4f2e821ae
-SHA1: ee9ddb53207b160d80d14667800822a044806ea9
-SHA256: 5bf836e499cf3a71d7fe261fb600d3b9541ff3dcbd52eae6f483cc6b03c69db2
-Homepage: https://developer.gnome.org/glib/
-Description: Programs for the GLib library
-
-Package: glib-cross
-Version: 2.80.5-1
-Architecture: all
-Maintainer: @termux
-Installed-Size: 80064
-Depends: glib (= 2.80.5-1)
-Filename: pool/tur/glib-cross_2.80.5-1_all.deb
-Size: 11838932
-MD5sum: 222a192ec2b469cc823716f5bea480f7
-SHA1: ca5e9f73ac36d57d96894dcd0c4c742ce7fe738c
-SHA256: 416e34dbc0e03e401203d95e44bf247762241fc0e6c82605abd182f3801eefa6
-Homepage: https://developer.gnome.org/glib/
-Description: glib for host (NOT for Termux)
-
-Package: glib
-Version: 2.80.5-1
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 19856
-Depends: libandroid-support, libffi, libiconv, pcre2, resolv-conf, zlib
-Breaks: glib-dev
-Replaces: glib-dev
-Filename: pool/tur/glib_2.80.5-1_aarch64.deb
-Size: 2341356
-MD5sum: a2bb99e822f150feb3f7b1826352ad61
-SHA1: c33246bd5bc33e87ec90a01a4146945555f07119
-SHA256: ac3bc81d02c5c19ea1c7736fe73d95d36597922f1577e4ce7e1598417cb8117a
-Homepage: https://developer.gnome.org/glib/
-Description: Library providing core building blocks for libraries and applications written in C
-
-Package: glmark2
-Version: 2023.01
-Architecture: aarch64
-Maintainer: @fervi
-Installed-Size: 10736
-Depends: libx11, mesa, libjpeg-turbo
-Filename: pool/tur/glmark2_2023.01_aarch64.deb
-Size: 6841212
-MD5sum: 80bd61ef8e5f9778141c8c3efae849e9
-SHA1: 6c48a4fec9fc50bc01d1e3df221fede9dbb8f386
-SHA256: 532c55e0c05d295f80e1911b998a05bb9940748ce65437f6fc4c6afa560c7348
-Homepage: https://github.com/glmark2/glmark2
-Description: An OpenGL 2.0 and ES 2.0 benchmark.
-
 Package: gloox-static
 Version: 1.0.28
 Architecture: aarch64
@@ -2711,21 +2405,6 @@ SHA256: df97e98dac223fb294e9f78373bb40dae3ed4c8337f8098761a904ae165aa2eb
 Homepage: https://github.com/bluesky-social/goat
 Description: Go AT protocol CLI tool
 
-Package: gobject-introspection
-Version: 1.80.1-1
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 1292
-Depends: glib, libffi
-Suggests: g-ir-scanner
-Filename: pool/tur/gobject-introspection_1.80.1-1_aarch64.deb
-Size: 185488
-MD5sum: d90da4c3457346e5328c828d55cc5422
-SHA1: dc99bbbf1211943b8f7b477ea36aa4eac43b6434
-SHA256: 1f54a59d05c7bdacc3ec089eb1c9796f94469b13f7a376f33d6aab61a54d50da
-Homepage: https://gi.readthedocs.io/
-Description: Uniform machine readable API
-
 Package: golangci-lint-langserver
 Version: 0.0.12
 Architecture: aarch64
@@ -2751,19 +2430,6 @@ SHA1: 3ddbab07c5f0bc570bffe2c60b52d05b141d8006
 SHA256: 63b79c2795bb963ea738f452f3c57ac509df2298b5cea4a125ee89c83aa6b1d4
 Homepage: https://gomi.dev
 Description: Safer alternative to the rm command, with a trash can you can restore from
-
-Package: gopls
-Version: 0.15.0
-Architecture: aarch64
-Maintainer: @SunPodder
-Installed-Size: 22120
-Filename: pool/tur/gopls_0.15.0_aarch64.deb
-Size: 5653604
-MD5sum: e3c46828d03cd74d506c558e5df0aef3
-SHA1: 92dd7b5e81c98cd3aba9f50ec6a232d8ebb126a8
-SHA256: f7e0fd9ba7d4374cff8a7b20d7236b80ecfd6ec040c59eedf24a313e6d0a7c65
-Homepage: https://github.com/golang/tools
-Description: The official Go language server
 
 Package: gridcraft
 Version: 0.20.0
@@ -2833,60 +2499,6 @@ SHA1: a46aae22b6cc0c8abee808c8c557828dd5bb5a75
 SHA256: 52254cf473c5ac5bb9c296a9d915c7ed6655d6a6755fad444e37271ecf2c5654
 Homepage: https://gwc.sourceforge.net/
 Description: GTK2 application for cleaning noise in digital music recordings (e.g. digitized vinyl recordings)
-
-Package: hangover-libarm64ecfex
-Version: 10.0-1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 4660
-Filename: pool/tur/hangover-libarm64ecfex_10.0-1_aarch64.deb
-Size: 801096
-MD5sum: 9e8cf2a15594d2ab34cb11cd9f294250
-SHA1: ba200beccfa990c2dd2a67a2b021095af644d132
-SHA256: b099f6c8144585a8c3bac3aa3e966de1c4beca6905dbb75573776406094c1176
-Homepage: https://github.com/AndreRH/hangover
-Description: FEX based x86-64 emulator library for Hangover
-
-Package: hangover-libwow64fex
-Version: 10.0-1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 4100
-Filename: pool/tur/hangover-libwow64fex_10.0-1_aarch64.deb
-Size: 714820
-MD5sum: 8cde215a0a69bd899ede63baf3e0ca67
-SHA1: 540f95160e99f4b94396ba0cf15f3d286d611b26
-SHA256: 00a68c62f62954e7510d9690fb2a7bf103cb751cdd70215617e5a1a998956043
-Homepage: https://github.com/AndreRH/hangover
-Description: FEX based x86 emulator library for Hangover
-
-Package: hangover-wine
-Version: 10.0-1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 635300
-Depends: fontconfig, freetype, krb5, libandroid-spawn, libc++, libgmp, libgnutls, libxcb, libxcomposite, libxcursor, libxfixes, libxrender, mesa, opengl, pulseaudio, sdl2, vulkan-loader, xorg-xrandr
-Filename: pool/tur/hangover-wine_10.0-1_aarch64.deb
-Size: 65838288
-MD5sum: 8c9efdd28e92a7e95277af61ebb78d3d
-SHA1: 4fb6e043efdee235753f062341cc2bc28feb0d9b
-SHA256: dc9498d11178bfaf9ddfd9e2ba21e2821aaa80aa1bc8f2589ae53e0c4db2ccaf
-Homepage: https://github.com/AndreRH/hangover
-Description: A compatibility layer for running Windows programs (Hangover fork)
-
-Package: hangover
-Version: 10.0-1
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 64
-Depends: hangover-libwow64fex, hangover-libarm64ecfex, hangover-wine (= 10.0-1)
-Filename: pool/tur/hangover_10.0-1_all.deb
-Size: 9676
-MD5sum: feae9a17d1f0398afb5cb8fb825795db
-SHA1: 7d599c2b2962180776b015ae649d630e26fb7978
-SHA256: 49e05ccfa40d471044f644e1ac5046e8918d3f20528e8accbe698d1cee78b87e
-Homepage: https://github.com/AndreRH/hangover
-Description: Hangover runs simple Win64 and Win32 applications on arm64 Linux
 
 Package: hare-cross
 Version: 20230423
@@ -3036,20 +2648,6 @@ SHA1: 1a4ec5dbc225624deb07f9c71aa37ba06abe1677
 SHA256: 59310b381c88f584fe15816cae32e04b5af2d3035bc26efc0175d377c9926203
 Homepage: https://mattdm.org/icebreaker/
 Description: Action-puzzle game in which you capture penguins by cutting pieces out of the ice floe
-
-Package: icewm
-Version: 3.4.1
-Architecture: aarch64
-Maintainer: fervi
-Installed-Size: 6216
-Depends: imlib2, libandroid-wordexp, libandroid-glob, libxcomposite, libxdamage, libxpm
-Filename: pool/tur/icewm_3.4.1_aarch64.deb
-Size: 1300736
-MD5sum: 21619553de2051d64831d25ab7cb5545
-SHA1: a2ef4e3a5f8fcd404e5353b7e666123ec3d004c4
-SHA256: 35af449f638b47b1a2d55b9d6023daa510764241c6858e7c29f4ede28142c6b7
-Homepage: https://ice-wm.org/
-Description: Wonderful Win95-OS/2-Motif-like window manager
 
 Package: instfd
 Version: 0.4-1
@@ -3283,24 +2881,6 @@ SHA256: 9dd759dde9a320c487691ed759198d334b0ae73a8a0935f2afabb35381824247
 Homepage: https://gitlab.com/protesilaos/lemonbar-xft
 Description: Lightweight status bar with Xft support (Protesilaos fork)
 
-Package: lfortran-llvm
-Version: 0.15.0
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 33884
-Depends: libllvm-11, libc++, zlib
-Suggests: libkokkos
-Conflicts: lfortran
-Replaces: lfortran
-Provides: lfortran
-Filename: pool/tur/lfortran-llvm_0.15.0_aarch64.deb
-Size: 8121112
-MD5sum: ce4362e1686c0a7f8860dbf278116ddb
-SHA1: 44fb3807f6afa54b41bee408e329b2c29bece719
-SHA256: f6a001fd2ee2accf41c47b3258109fb514617093c2ee688b3da59e83c5a21883
-Homepage: https://lfortran.org/
-Description: A modern open-source interactive Fortran compiler
-
 Package: lib-tls-client
 Version: 1.16.0
 Architecture: aarch64
@@ -3313,34 +2893,6 @@ SHA1: 027bc09b02641df31b93816171602c5a99abf26b
 SHA256: c136d326e01ff75e182e3918cfb6bad47c5d94867ae131b3f9736d356a92c831
 Homepage: https://github.com/bogdanfinn/tls-client/
 Description: A net/http.Client like HTTP Client with options to select specific client TLS Fingerprints to use for requests
-
-Package: libabw-static
-Version: 0.1.3-4
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 1312
-Depends: libabw (= 0.1.3-4)
-Filename: pool/tur/libabw-static_0.1.3-4_aarch64.deb
-Size: 138808
-MD5sum: a19d29013a89861f2cf181deb858e3a3
-SHA1: b08ad47b0e2b16fb2b992c6f2c174a398a69046d
-SHA256: 71b58a491aeaff88b34b93de6046be995d800f75e2ebba6be5cbbecdfebe30a3
-Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libabw
-Description: Static libraries for libabw
-
-Package: libabw
-Version: 0.1.3-4
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 448
-Depends: librevenge, libxml2, zlib
-Filename: pool/tur/libabw_0.1.3-4_aarch64.deb
-Size: 85000
-MD5sum: 85f643e3dadc5998f65e29a302b4d0ed
-SHA1: 7d906dcd9a83ded09db3594b9eec5fcd3740954b
-SHA256: ca74a5d5d338219e86c087d2dbb943933b9767edbe1190edc953b301b9c8a333
-Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libabw
-Description: a library that parses the file format of AbiWord documents
 
 Package: libandroid-nl-types-static
 Version: 0.1-1
@@ -3398,34 +2950,6 @@ SHA256: bc5ed433663c8776554db3887de6b1dcf607a78266f333aa66a3fa211778315c
 Homepage: https://github.com/mongodb/mongo-c-driver
 Description: A library providing useful routines related to building, parsing, and iterating BSON documents
 
-Package: libcdr-static
-Version: 0.1.7-4
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 2480
-Depends: libcdr (= 0.1.7-4)
-Filename: pool/tur/libcdr-static_0.1.7-4_aarch64.deb
-Size: 432832
-MD5sum: 66727849fe4ba256965879f321bc144b
-SHA1: 0b05babb05ab7b3ad6a6439ada7bb442b5647ce4
-SHA256: 72b5ae8c7171c4b35cafc8ece1e10f79f0fbaa76484d287b77878bd060652449
-Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libcdr
-Description: Static libraries for libcdr
-
-Package: libcdr
-Version: 0.1.7-4
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 960
-Depends: libicu, librevenge, libxml2, littlecms, zlib
-Filename: pool/tur/libcdr_0.1.7-4_aarch64.deb
-Size: 330972
-MD5sum: 8ed2ccd4ef9032c4aaf35a23c9d3c319
-SHA1: aff0bc2ea3a939f58c997281fab1ad0088f7beb5
-SHA256: 7908e2c90a00bdc3a9e5490ed12098a38eb8a5827a9fa17fd86d237ad618202c
-Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libcdr
-Description: CorelDraw file format importer library for LibreOffice
-
 Package: libcef-for-brow6el-dev
 Version: 143.0.14+gdd46a37+chromium-143.0.7499.193-0
 Architecture: aarch64
@@ -3467,20 +2991,6 @@ SHA1: ae661658c1aafdc9643191b0031f4bcaced13fb0
 SHA256: 742e70c7801113ac8a272a0be2026df31382c9071d12d51b570194421773d26d
 Homepage: https://bitbucket.org/chromiumembedded/cef
 Description: Chromium Embedded Framework (Used by brow6el, Host tools)
-
-Package: libcmis
-Version: 0.6.3-1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 1500
-Depends: boost, curl, libxml2
-Filename: pool/tur/libcmis_0.6.3-1_aarch64.deb
-Size: 311064
-MD5sum: c12e13c8d34358596ae2073474787ac5
-SHA1: 8215c3cf7d0fb0fb285304a363b496c232ff74b8
-SHA256: 4277b767a4fb932890e5733f24d3c4922bb2e95059ed16a71a525c6a59ec99ca
-Homepage: https://github.com/tdf/libcmis
-Description: a C/C++ client library for the CMIS protocol
 
 Package: libcompiler-rt-16
 Version: 1:16.0.6-1
@@ -3524,19 +3034,6 @@ SHA256: 539e61b7f13cb570ea129c1225b9f5a82bac7582a470335d8821bceda2e1a4e1
 Homepage: https://salsa.debian.org/cwidget-team/
 Description: high-level terminal interface library for C++
 
-Package: libdav1d
-Version: 1.4.0
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 828
-Filename: pool/tur/libdav1d_1.4.0_aarch64.deb
-Size: 274800
-MD5sum: 002269c36007c36d8db11854d62ad7b1
-SHA1: bc47608e5b1a6adb1c264453653bd3822087efc5
-SHA256: b5db8f9c7b0b8a49b7ea47df9613385afe64f93c1aa4596deea37ee4fa384229
-Homepage: https://code.videolan.org/videolan/dav1d/
-Description: AV1 cross-platform decoder focused on speed and correctness
-
 Package: libdicom
 Version: 1.3.0
 Architecture: aarch64
@@ -3549,187 +3046,6 @@ SHA1: 268995e07b0c44a1f986881c623634fa80022b46
 SHA256: c0db0dfe94850d123c7d798f57e28874a646aa6fcb8ddec5bcb37e8b9d665a74
 Homepage: https://libdicom.readthedocs.io
 Description: C library for reading DICOM files
-
-Package: libdrm
-Version: 2.4.121
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 876
-Filename: pool/tur/libdrm_2.4.121_aarch64.deb
-Size: 174804
-MD5sum: 06a557a28ecab5642240455cf772638f
-SHA1: 1b78fa6e5991710541c614c59e4f9481f8866af1
-SHA256: a86dd1156cda0335ee94f63d158765126bc4a2b29c85ba87b2cf4e6413ada824
-Homepage: https://dri.freedesktop.org/wiki/
-Description: Userspace interface to kernel DRM services
-
-Package: libe-book-static
-Version: 0.1.3-4
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 2648
-Depends: libe-book (= 0.1.3-4)
-Filename: pool/tur/libe-book-static_0.1.3-4_aarch64.deb
-Size: 250244
-MD5sum: 2dc7813ce0c3830889c9ed4b8f82ea43
-SHA1: d00443fab57279f3098ed9a3bf3cce9367d1deba
-SHA256: 4e46315fb727b7244fa4ec7e307b7aa678850ef34dc92f6b99d70c0cf789132e
-Homepage: https://sourceforge.net/projects/libebook/
-Description: Static libraries for libe-book
-
-Package: libe-book
-Version: 0.1.3-4
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 736
-Depends: libicu, liblangtag, librevenge, libxml2, zlib
-Filename: pool/tur/libe-book_0.1.3-4_aarch64.deb
-Size: 130100
-MD5sum: 004fa6971e5f10bb223c9c6f3fdd4031
-SHA1: e1f90a6b6972c8d635431f975e75960182ef3023
-SHA256: bad142e7477d06da5d6834257ec098fafee0bdc7d15c15b07edf40486cae6773
-Homepage: https://sourceforge.net/projects/libebook/
-Description: Library for import of reflowable e-book formats.
-
-Package: libepubgen-static
-Version: 0.1.1-4
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 2032
-Depends: libepubgen (= 0.1.1-4)
-Filename: pool/tur/libepubgen-static_0.1.1-4_aarch64.deb
-Size: 187776
-MD5sum: 53570908b0284930065dc1e7ffb40991
-SHA1: 1eaac779750a3b29e053ba23a56095db5df97428
-SHA256: a8519800f20e97aa0c5414e5eea4a39878cca22f09ea7b879857021f4d8af96e
-Homepage: https://sourceforge.net/projects/libepubgen
-Description: Static libraries for libepubgen
-
-Package: libepubgen
-Version: 0.1.1-4
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 460
-Depends: librevenge
-Filename: pool/tur/libepubgen_0.1.1-4_aarch64.deb
-Size: 95132
-MD5sum: 6d24a9beeab114aae754b53afae6ae7d
-SHA1: 3b3b9e7edcd71c568999fe1f74d2f2af78d564b5
-SHA256: ca79a820e6e9b686610fb448a770cfccfd8ad87d853635626f244a6b8d6dd00c
-Homepage: https://sourceforge.net/projects/libepubgen
-Description: an EPUB generator for librevenge
-
-Package: libetonyek-static
-Version: 0.1.10-3
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 20836
-Depends: libetonyek (= 0.1.10-3)
-Filename: pool/tur/libetonyek-static_0.1.10-3_aarch64.deb
-Size: 1513644
-MD5sum: 79e82ef30c5b516a9667328d0342c2de
-SHA1: 424fce4d9c348e9866a23704836e76fb968c5986
-SHA256: 7b54fe285b9680fb871a7c3261a41bd29817534ae0f26301c9fa8194f13c3649
-Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libetonyek
-Description: Static libraries for libetonyek
-
-Package: libetonyek
-Version: 0.1.10-3
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 2928
-Depends: libxml2, libwpd, librevenge, liblangtag, zlib
-Filename: pool/tur/libetonyek_0.1.10-3_aarch64.deb
-Size: 480832
-MD5sum: 8784585bc9c682f3591f7f976d9ddea6
-SHA1: 8918c11af4e5cd2f8963c9ee02da74df38b6e84d
-SHA256: b611cb1baf2a354c9c005ab759e51c99d937ce2c7d5f0150b6c29fff292fd10d
-Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libetonyek
-Description: CorelDraw file format importer library for LibreOffice
-
-Package: libexttextcat-static
-Version: 3.4.7
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 56
-Depends: libexttextcat (= 3.4.7)
-Filename: pool/tur/libexttextcat-static_3.4.7_aarch64.deb
-Size: 7480
-MD5sum: e94dee1ee013f1e3bb32e71a541b3cf5
-SHA1: f649abcfe7fd87003476b902cfbb8f01197e9702
-SHA256: e2d0e962e57efea449dc128de7f15b18817048e4c10f45c1dc53778fde7e5dbc
-Homepage: https://wiki.documentfoundation.org/Libexttextcat
-Description: Static libraries for libexttextcat
-
-Package: libexttextcat
-Version: 3.4.7
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 144
-Filename: pool/tur/libexttextcat_3.4.7_aarch64.deb
-Size: 13816
-MD5sum: b88becfb4a30aadb87edffe6a8031eea
-SHA1: 4d16127f2b9d470a59f8d47fde05bcd9c536e08f
-SHA256: 77a0e5f068d363e29447bc6be9a18083421bb060fcfe4463bc5cbfe76f419409
-Homepage: https://wiki.documentfoundation.org/Libexttextcat
-Description: N-Gram-Based Text Categorization library primarily intended for language guessing
-
-Package: libffi-static
-Version: 3.4.2-1
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 136
-Depends: libffi (= 3.4.2-1)
-Filename: pool/tur/libffi-static_3.4.2-1_aarch64.deb
-Size: 16500
-MD5sum: 0ecb37118cef725189af64a2de6cad9a
-SHA1: ec33316558fa97133850387a5c9ec06c55a741b1
-SHA256: c809da7b977185ef3ff58caac11e84208d6bc6b45dba11d92652f6a1cab0edba
-Homepage: https://sourceware.org/libffi/
-Description: Static libraries for libffi
-
-Package: libffi
-Version: 3.4.2-1
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 228
-Breaks: libffi-dev
-Replaces: libffi-dev
-Filename: pool/tur/libffi_3.4.2-1_aarch64.deb
-Size: 30728
-MD5sum: 804fe247790df008c52f1c2cd9320b6c
-SHA1: 8b612f84c63763a697a4b02b23d6e082dca47103
-SHA256: 1e4f676abb9990d486d1f1d9bd3c93ad8ac972d6daa599f5ea165091f950db1e
-Homepage: https://sourceware.org/libffi/
-Description: Library providing a portable, high level programming interface to various calling conventions
-
-Package: libfreehand-static
-Version: 0.1.2-4
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 1808
-Depends: libfreehand (= 0.1.2-4)
-Filename: pool/tur/libfreehand-static_0.1.2-4_aarch64.deb
-Size: 318564
-MD5sum: 1ce7eae185d877fd185e509adfaa0a20
-SHA1: 6a797e8b54c27325d6763c852d765dd51b3db4cb
-SHA256: 9caedd5cc63835fc7726f8c8aeed414bb43e627a2bc94d8dfbf8060d628aad0b
-Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libfreehand
-Description: Static libraries for libfreehand
-
-Package: libfreehand
-Version: 0.1.2-4
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 616
-Depends: boost, littlecms, libicu, librevenge, zlib
-Filename: pool/tur/libfreehand_0.1.2-4_aarch64.deb
-Size: 242140
-MD5sum: 476b53df9200c155a1371788bce6dd70
-SHA1: 59d0ed0e388a2b87a125a757ef3d925333e7f41d
-SHA256: bf2dd1c5392999d14f79faa4e0894b12ba799fab3f1469215b7e1f706ac0146c
-Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libfreehand
-Description: a library for import of Aldus/Macromedia/Adobe FreeHand documents
 
 Package: libftgl2
 Version: 2.4.0-1
@@ -3758,33 +3074,6 @@ SHA1: 6773c0a2be7b82a11667bbfde04124028550be1b
 SHA256: d069bc755d7d66f3d349b52b10d2a61e529f7f82ea3afe83a2fecb4d28b36860
 Homepage: http://site.icu-project.org/home
 Description: International Components for Unicode library
-
-Package: libiptcdata-static
-Version: 1.0.4
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 208
-Depends: libiptcdata (= 1.0.4)
-Filename: pool/tur/libiptcdata-static_1.0.4_aarch64.deb
-Size: 36592
-MD5sum: cdc71780a1ea87abb8a342745ed216d6
-SHA1: ffc1116d162f7abd82e61e063a8fdf0b31dfcda7
-SHA256: d52fcea74d277ce4bdfc7a7c4a8198e829a95398d6f28bdf9bbc1e0e5a618504
-Homepage: https://libiptcdata.sourceforge.net/
-Description: Static libraries for libiptcdata
-
-Package: libiptcdata
-Version: 1.0.4
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 488
-Filename: pool/tur/libiptcdata_1.0.4_aarch64.deb
-Size: 47732
-MD5sum: f481503cf91e8f662849e366f8b67868
-SHA1: 17dc88dc1b4f9e722e4359cb0115c244bdf0d9ae
-SHA256: 8b83dfc5383bcb9c522fe2c7eca1d959bc374346be05c15c71a1e1277305a397
-Homepage: https://libiptcdata.sourceforge.net/
-Description: a C library for manipulating the IPTC metadata stored within multimedia files
 
 Package: libisl-static
 Version: 0.26-2
@@ -3816,34 +3105,6 @@ SHA256: 08d6b3e61bb37102318b4e6d0fcd5f48ecac06e5564ccbfa0bd7a5f50a531f22
 Homepage: https://libisl.sourceforge.io/
 Description: Library for manipulating sets and relations of integer points bounded by linear constraints
 
-Package: libixion-static
-Version: 0.20.0-2
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 3084
-Depends: libixion (= 0.20.0-2)
-Filename: pool/tur/libixion-static_0.20.0-2_aarch64.deb
-Size: 343252
-MD5sum: d62b7e4b87df1fec4f0874e59f6677cb
-SHA1: e80096c9cfc66436823d7b693592b3ae4b18e814
-SHA256: 7e124cd0372772d7225f01d88ce0fa93eb89c195d6d088e0a67a394290a6d1f7
-Homepage: https://gitlab.com/ixion/ixion/blob/master/README.md
-Description: Static libraries for libixion
-
-Package: libixion
-Version: 0.20.0-2
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 1484
-Depends: boost, libc++
-Filename: pool/tur/libixion_0.20.0-2_aarch64.deb
-Size: 307920
-MD5sum: 51fe98f7ba4bca95b9d969abbcae1bb2
-SHA1: af8e68c8fcf548b84a26b961e3ed84d458b78865
-SHA256: 69f495b42634179b264304d487815ac7fd7673f27d0488a04830a6d8af9f845b
-Homepage: https://gitlab.com/ixion/ixion/blob/master/README.md
-Description: A general purpose formula parser & interpreter
-
 Package: libjemalloc-static
 Version: 5.3.0
 Architecture: aarch64
@@ -3870,48 +3131,6 @@ SHA1: 1f16f53c308935ebd4fc5758e374d4a23205c4b1
 SHA256: 4d60db6c1b4c58b422b0c6cf4753d77e63a15048b43661c6b51057f49162b53a
 Homepage: http://www.canonware.com/jemalloc/
 Description: General-purpose scalable concurrent malloc(3) implementation
-
-Package: libkeyfinder
-Version: 2.2.8
-Architecture: aarch64
-Maintainer: @flosnvjx
-Installed-Size: 272
-Depends: fftw
-Filename: pool/tur/libkeyfinder_2.2.8_aarch64.deb
-Size: 45068
-MD5sum: 0e21a9d00187910edfd5a1cd4aca35b1
-SHA1: ad8ca5667cb6e86286fa0111fb137f770d859d02
-SHA256: 836f934320298a001f9c8085e2d025c573ef6eec809829a18c0fcaff5dcb8f95
-Homepage: https://github.com/mixxxdj/libkeyfinder
-Description: Library to estimate the key in digital music recordings
-
-Package: liblangtag-static
-Version: 0.6.7-1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 388
-Depends: liblangtag (= 0.6.7-1)
-Filename: pool/tur/liblangtag-static_0.6.7-1_aarch64.deb
-Size: 52336
-MD5sum: dfeeff6e61373e3944262c5b9951b7ca
-SHA1: b2099ecaedac2cfc9226ee6c3a1b6d85d1f2d162
-SHA256: 0ebf526d307364bc348eafba188312ebd431fec01157baf6d721a5a1b2792afd
-Homepage: https://bitbucket.org/tagoh/liblangtag/wiki/Home
-Description: Static libraries for liblangtag
-
-Package: liblangtag
-Version: 0.6.7-1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 2576
-Depends: libxml2
-Filename: pool/tur/liblangtag_0.6.7-1_aarch64.deb
-Size: 244372
-MD5sum: cd4f7813f1560699e44a386c02dfb87c
-SHA1: 8ab90c7868b83aebe762f236cd4e5e570f9daf3f
-SHA256: 2032dec4bfdc7359e65f4d821d1882434c6cd6f961f930591fbe9c622aeaf503
-Homepage: https://bitbucket.org/tagoh/liblangtag/wiki/Home
-Description: interface library to access/deal with tags for identifying languages
 
 Package: libllvm-11
 Version: 11.1.0-2
@@ -4086,62 +3305,6 @@ SHA256: c3145d00f35675b58653469e01a20ea1a40e8bdb6b515d326bc9ad3083e7a319
 Homepage: https://sourceforge.net/p/libmp4tag/
 Description: Library and CLI utility for tagging MP4 file
 
-Package: libmspub-static
-Version: 0.1.4-4
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 1912
-Depends: libmspub (= 0.1.4-4)
-Filename: pool/tur/libmspub-static_0.1.4-4_aarch64.deb
-Size: 204628
-MD5sum: a134cee2ca9356e465e80213db372b08
-SHA1: 11a7c15f257c05615e2195aa0c9934fe123d7094
-SHA256: 920767a86729da35b08904725e491ba4d8099e33506b8c54c56dffcfc95d3665
-Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libcdr
-Description: Static libraries for libmspub
-
-Package: libmspub
-Version: 0.1.4-4
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 568
-Depends: libwpd, libicu, libxml2, librevenge, zlib
-Filename: pool/tur/libmspub_0.1.4-4_aarch64.deb
-Size: 114904
-MD5sum: 4054a85bea53d445f43178b4e6de69b2
-SHA1: cfbfa3eff22557b7b103b19a503780dc2af36d07
-SHA256: aff8a0f0f990d66d83883e60441c49fa3492fe55c52516585a3b0d9d95931ff4
-Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libcdr
-Description: Microsoft Publisher file format parser library (latest snapshot)
-
-Package: libmwaw-static
-Version: 0.3.22
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 46856
-Depends: libmwaw (= 0.3.22)
-Filename: pool/tur/libmwaw-static_0.3.22_aarch64.deb
-Size: 4453140
-MD5sum: 539d4eb281e503350013621d0c00ea58
-SHA1: cc000f8d0e6d58ec739175404cfd7d1623a1810b
-SHA256: 4062a43003718cc40bc6cddcacb414736f1f85c4a5ae4c7a16b1a159628bc2b7
-Homepage: https://sourceforge.net/projects/libmwaw/
-Description: Static libraries for libmwaw
-
-Package: libmwaw
-Version: 0.3.22
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 6064
-Depends: doxygen, librevenge
-Filename: pool/tur/libmwaw_0.3.22_aarch64.deb
-Size: 1606716
-MD5sum: 92a3f83d5b190fd9371bd91255fc890c
-SHA1: fad509e92c9d600457e377d3767853a591383e67
-SHA256: 25bc6d0cd83c492a7de9ae0f5d55c9abd6ba5433951b6b6fb496d326046fa897
-Homepage: https://sourceforge.net/projects/libmwaw/
-Description: Import library for some old mac text documents.
-
 Package: libnids-static
 Version: 1.26-1
 Architecture: aarch64
@@ -4198,203 +3361,6 @@ SHA256: d524027c5858d052a5fa6519f0ddb3a1e777fb774a39773e608df0e9e59670ba
 Homepage: https://github.com/thkukuk/libnsl
 Description: This library contains the public client interface for NIS(YP) and NIS+ in a IPv6 ready version
 
-Package: libnumbertext-static
-Version: 1.0.11
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 1048
-Depends: libnumbertext (= 1.0.11)
-Filename: pool/tur/libnumbertext-static_1.0.11_aarch64.deb
-Size: 107240
-MD5sum: 7eb40f333d01d47f9bab368845643fc4
-SHA1: d263251846e5ab4adef4ed58a7848818b980ded0
-SHA256: 2e05c12aa0a0ec9ac04d532ce9a446d4ef92ef4820be9d69f2e90bd1b54e3a7d
-Homepage: https://github.com/Numbertext/libnumbertext
-Description: Static libraries for libnumbertext
-
-Package: libnumbertext
-Version: 1.0.11
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 564
-Filename: pool/tur/libnumbertext_1.0.11_aarch64.deb
-Size: 95928
-MD5sum: 4e16a102ddd81281bc0665190f05cf24
-SHA1: 1257374d2f6d01aff0a666409dbbc254f5a22366
-SHA256: f96755e3816bdda9e9921868bd9b528133695548286b29b834cb513dc6b4673c
-Homepage: https://github.com/Numbertext/libnumbertext
-Description: Number to number name and money text conversion library
-
-Package: libodfgen-static
-Version: 0.1.8-3
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 3424
-Depends: libodfgen (= 0.1.8-3)
-Filename: pool/tur/libodfgen-static_0.1.8-3_aarch64.deb
-Size: 345684
-MD5sum: be6643357565314281301a02e5f9f645
-SHA1: 61b287ee9ae12108575aea43c0a925aaaf3570b8
-SHA256: 8546a53851c027b27fcd20621654a26372a18427784b9b8630906cd285a7abb8
-Homepage: https://sourceforge.net/p/libwpd/wiki/libodfgen/
-Description: Static libraries for libodfgen
-
-Package: libodfgen
-Version: 0.1.8-3
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 824
-Depends: libxml2, librevenge, liblangtag, zlib
-Filename: pool/tur/libodfgen_0.1.8-3_aarch64.deb
-Size: 196528
-MD5sum: c1a0c0f611b451ba77ede69fcde5e6af
-SHA1: 1b08bb161d29e4b59efd3af1e3d6f64fbb012545
-SHA256: d32964432bc47677e47c342c4d7b746eef9673a63e197239b2996456aaa33b4e
-Homepage: https://sourceforge.net/p/libwpd/wiki/libodfgen/
-Description: Library for generating documents in Open Document Format
-
-Package: liborcus-static
-Version: 0.21.0-1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 7020
-Depends: liborcus (= 0.21.0-1)
-Filename: pool/tur/liborcus-static_0.21.0-1_aarch64.deb
-Size: 831444
-MD5sum: dc88a8aa35e13370d6d135b673a22106
-SHA1: d89ed94f386ee09ea1ff3436584079d987e6d9e1
-SHA256: bf8f98fedea9f1717856182af93d6af47e2e8017f9d00bf10f4e045006aa61ef
-Homepage: https://gitlab.com/orcus/orcus/
-Description: Static libraries for liborcus
-
-Package: liborcus
-Version: 0.21.0-1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 4192
-Depends: boost, libc++, libixion, zlib
-Filename: pool/tur/liborcus_0.21.0-1_aarch64.deb
-Size: 729988
-MD5sum: b2364e7df273f7961a38f0b445c9dcbe
-SHA1: 3b6231bdf31b64857f7a64c49c7e4274947bdd75
-SHA256: df18ff1d77a50141843ae51d1b90f6fb18bc9adde4be238c8427d9243946a9ab
-Homepage: https://gitlab.com/orcus/orcus/
-Description: File import filter library for spreadsheet documents.
-
-Package: libpagemaker-static
-Version: 0.0.4-3
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 704
-Depends: libpagemaker (= 0.0.4-3)
-Filename: pool/tur/libpagemaker-static_0.0.4-3_aarch64.deb
-Size: 79860
-MD5sum: 887258f0e7eb1f7b83ca2e8840bf9564
-SHA1: f962b82860ec62ab4acecb0baebcb2cf5c8bca3e
-SHA256: 894d5a8ab7578a7e38e3aa07556161c0c986ba0ce267e6e8f4e285a1a0bb3d06
-Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libpagemaker
-Description: Static libraries for libpagemaker
-
-Package: libpagemaker
-Version: 0.0.4-3
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 360
-Depends: librevenge
-Filename: pool/tur/libpagemaker_0.0.4-3_aarch64.deb
-Size: 62964
-MD5sum: a9dee53df9d51019005d4534ab09747d
-SHA1: 9a0acba7993ff437572b4b4bbaec70c210a1e038
-SHA256: 56548e42775881be80481b86bf8fa9bf9626af9041a07e7dee12ba400f077e50
-Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libpagemaker
-Description: a library that parses the file format of Aldus/Adobe PageMaker documents
-
-Package: libpng-static
-Version: 1.6.52
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 332
-Depends: libpng (= 1.6.52)
-Filename: pool/tur/libpng-static_1.6.52_aarch64.deb
-Size: 86500
-MD5sum: 870f18537dfc5bcb4dff00ace38b7c24
-SHA1: 9df410be7d2e537fed2d896880afd9fe905c6b22
-SHA256: 82bef8086df8bc89992693ceb33abd8f89f01e51193df9a75379ac4d60d81e2e
-Homepage: http://www.libpng.org/pub/png/libpng.html
-Description: Static libraries for libpng
-
-Package: libpng
-Version: 1.6.52
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 524
-Depends: zlib
-Breaks: libpng-dev
-Replaces: libpng-dev
-Filename: pool/tur/libpng_1.6.52_aarch64.deb
-Size: 195544
-MD5sum: 7b5172a9b94a34976a18a03d6cb8f2bd
-SHA1: 9c5af86619590267b092ff4c4718368683e5c2ef
-SHA256: 9409cde41ffa8f0c504eb8395a01dde97252904132c9de450f251607e01095b7
-Homepage: http://www.libpng.org/pub/png/libpng.html
-Description: Official PNG reference library
-
-Package: libqxp-static
-Version: 0.0.2-5
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 1856
-Depends: libqxp (= 0.0.2-5)
-Filename: pool/tur/libqxp-static_0.0.2-5_aarch64.deb
-Size: 177080
-MD5sum: 1e41226755652a0c76d52545cfa6626a
-SHA1: 8a0bbffda6b08718e191596a10fde3d67c4f065d
-SHA256: 85bedb8d1e4ba13f6576482ef7bf3cc298d803564eb6821118de8c424fe9967e
-Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libqxp
-Description: Static libraries for libqxp
-
-Package: libqxp
-Version: 0.0.2-5
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 528
-Depends: libicu, librevenge
-Filename: pool/tur/libqxp_0.0.2-5_aarch64.deb
-Size: 98940
-MD5sum: 5cba3a3ee05b8bf48d6490ec71bf0d66
-SHA1: 1a7a9eb3a40529233a5d7497850c329810b2011b
-SHA256: 78fab3f36a17536e7959a32795f8ac39a13e3f57e373fcae2a4e33a14c02e113
-Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libqxp
-Description: a library that parses the file format of QuarkXPress documents
-
-Package: libraw-static
-Version: 0.21.1-1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 4012
-Depends: libraw (= 0.21.1-1)
-Filename: pool/tur/libraw-static_0.21.1-1_aarch64.deb
-Size: 367092
-MD5sum: b749ced52c57b1884790b55e3e437782
-SHA1: afcc4afc52961fccfafe33ba6c26b878487ee880
-SHA256: 4e3edcf4a4d6192cf73468e5ff4beb59aff1985df1444ce93a8b1ebde5346831
-Homepage: https://www.libraw.org
-Description: Static libraries for libraw
-
-Package: libraw
-Version: 0.21.1-1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 3368
-Depends: littlecms, libjasper
-Filename: pool/tur/libraw_0.21.1-1_aarch64.deb
-Size: 571384
-MD5sum: 014793a64b2daeb08e041feb916c6e11
-SHA1: 8aa4f70494598d006b91eadd877d0f987c447754
-SHA256: 0d5ec2c8880f72aaf2b844fd80a4a762a88a500b9eb4293a806cabae48b25365
-Homepage: https://www.libraw.org
-Description: A library for reading RAW files obtained from digital photo cameras (CRW/CR2, NEF, RAF, DNG, and others
-
 Package: librequake
 Version: 0.09~beta
 Architecture: all
@@ -4408,34 +3374,6 @@ SHA1: c86e1b22f2e76d671cf3343a420285213907a97f
 SHA256: 766fdedbe8a5f2ec67096467c1f6d93329c94c51c8c7438d2f2d983e579a200f
 Homepage: https://librequake.queer.sh/
 Description: Complete, free content replacement for Quake 1
-
-Package: librevenge-static
-Version: 0.0.5-2
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 2160
-Depends: librevenge (= 0.0.5-2)
-Filename: pool/tur/librevenge-static_0.0.5-2_aarch64.deb
-Size: 237992
-MD5sum: 48b64e2cdf37926d8d79ef46ade07859
-SHA1: f9003275ef45bc403ebe128df21c869485a62370
-SHA256: 9541d4ac23370b48e1f0447a1c930b518cf141a80ea9d3948eee498d1f81f0a2
-Homepage: https://sf.net/p/libwpd/librevenge/
-Description: Static libraries for librevenge
-
-Package: librevenge
-Version: 0.0.5-2
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 968
-Depends: boost, zlib
-Filename: pool/tur/librevenge_0.0.5-2_aarch64.deb
-Size: 168728
-MD5sum: faf27ad749f1acc3fd03569861f75b9d
-SHA1: 99c71a11c591585f96d71cd02e8ec32649cb6c19
-SHA256: 2f5520038da9aba43850ae03e9ec84e57089834efd8a490ab9a356afc718e922
-Homepage: https://sf.net/p/libwpd/librevenge/
-Description: library for REVerses ENGineered formats filters
 
 Package: librime-with-lua
 Version: 1.17.0-2
@@ -4481,248 +3419,6 @@ SHA1: 5ae0316e2ad84436846123495ac9ff11b235c579
 SHA256: 588b28a5af4a50474a9aa6da6aae075c896eddd4ba93530faec2ee7782e307f1
 Homepage: https://github.com/FreeSpacenav/libspnav
 Description: Library for communicating with spacenavd or 3dxsrv to get input from 6-dof devices
-
-Package: libstaroffice-static
-Version: 0.0.8
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 10656
-Depends: libstaroffice (= 0.0.8)
-Filename: pool/tur/libstaroffice-static_0.0.8_aarch64.deb
-Size: 1046688
-MD5sum: d1b950b34d1a68a3347d80fc04cdf2a6
-SHA1: ab0b6e95912ceb715a3b712ca8c4019b9c6ea0be
-SHA256: 03bc80c5817b02ada2d1925116f3c09f4c4b0255e5aea12940c9e2b5852bfff5
-Homepage: https://github.com/fosnola/libstaroffice
-Description: Static libraries for libstaroffice
-
-Package: libstaroffice
-Version: 0.0.8
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 2292
-Depends: librevenge, zlib
-Filename: pool/tur/libstaroffice_0.0.8_aarch64.deb
-Size: 531788
-MD5sum: fbbb7f40bfbf6a53ea6db8545bc382f2
-SHA1: 8f740a8a6741a7d51e6660d08d043ea4ed500e0f
-SHA256: 45ab204ee53808f8a309fc657a8b62f71244bea2e7a0a133e711122ffca2c006
-Homepage: https://github.com/fosnola/libstaroffice
-Description: filter for old StarOffice documents(.sdc, .sdw, ...) based on librevenge
-
-Package: libvisio-static
-Version: 0.1.7-3
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 4060
-Depends: libvisio (= 0.1.7-3)
-Filename: pool/tur/libvisio-static_0.1.7-3_aarch64.deb
-Size: 358980
-MD5sum: cbd58964666257585ce06d26d5168c58
-SHA1: b609de37d42fb23b21a20fd81fed0f5370898bc2
-SHA256: e954bf32a476064706f033b7600dfe621ce4be74a2a642754058dee86214a679
-Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libvisio
-Description: Static libraries for libvisio
-
-Package: libvisio
-Version: 0.1.7-3
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 876
-Depends: libxml2, libicu, librevenge
-Filename: pool/tur/libvisio_0.1.7-3_aarch64.deb
-Size: 173848
-MD5sum: f1f6699bc367fa8e14b7cb743e19acc0
-SHA1: c4d8d6e69151263e73d738ac3fe6ba3ad45dbd4c
-SHA256: 3f381059e6e2650ba054385a28c210777ba96e205f61d84457174cb71fed2fdf
-Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libvisio
-Description: Library providing ability to interpret and import visio diagrams
-
-Package: libwebp
-Version: 1.6.0-1
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 1264
-Depends: giflib, libjpeg-turbo, libpng, libtiff, zlib
-Breaks: libwebp-dev
-Replaces: libwebp-dev
-Filename: pool/tur/libwebp_1.6.0-1_aarch64.deb
-Size: 330540
-MD5sum: b92f46633225c12c1b3ce29efc23560c
-SHA1: 78023307058a2c3fdf033d916e0af1c572fa13a4
-SHA256: e007aee1aa9a1f60053f99e6efd399ec202b1ba1b1c515365a8ef02b92939c76
-Homepage: https://github.com/webmproject/libwebp
-Description: Library to encode and decode images in WebP format
-
-Package: libwebrtc-audio-processing
-Version: 1.3-1
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 1588
-Depends: libc++, abseil-cpp
-Filename: pool/tur/libwebrtc-audio-processing_1.3-1_aarch64.deb
-Size: 415992
-MD5sum: be7d031f0cb30fb97cb15e06d27827a9
-SHA1: 5cf2c35641cc714f5807743c02fd46d7109ac0d8
-SHA256: 0e771cbea0e6ef883c9547281623afb6c715236336bb2c1878ba16f2ec16eb80
-Homepage: https://www.freedesktop.org/software/pulseaudio/webrtc-audio-processing/
-Description: A library containing the AudioProcessing module from the WebRTC project
-
-Package: libwpd
-Version: 0.10.3-2
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 796
-Depends: librevenge
-Filename: pool/tur/libwpd_0.10.3-2_aarch64.deb
-Size: 160136
-MD5sum: 211a6c72c3866fb1ca979deed9794ee6
-SHA1: 98a45657a761174c7ccb7890cc4fd2f1405525b7
-SHA256: 700250a4a08fb0beaa87f855cc6941a72554e3becd2683b033d1ebfb1957417c
-Homepage: https://libwpd.sourceforge.net/
-Description: Library for importing WordPerfect (tm) documents
-
-Package: libwpg-static
-Version: 0.3.4-2
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 432
-Depends: libwpg (= 0.3.4-2)
-Filename: pool/tur/libwpg-static_0.3.4-2_aarch64.deb
-Size: 59692
-MD5sum: f6c7f6531c8e491ddcdaa94b81c3f898
-SHA1: 5e993e066d8e881d8435d248df448eb931eb12e0
-SHA256: 8301264de495adc1ece8ba80f610288a5df39c78e537854bb94242a62f558eab
-Homepage: https://libwpg.sourceforge.net/
-Description: Static libraries for libwpg
-
-Package: libwpg
-Version: 0.3.4-2
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 292
-Depends: libwpd, perl, librevenge
-Filename: pool/tur/libwpg_0.3.4-2_aarch64.deb
-Size: 56128
-MD5sum: 2147affcaec75bc5e44b7fce79c541f0
-SHA1: 186192bbf088d2e460da88350fac0dc8b413ad6e
-SHA256: b6775fa147c2f206a0ac0b97e40159a48bea8343d84e59009306a30fa74ed978
-Homepage: https://libwpg.sourceforge.net/
-Description: Library for importing and converting Corel WordPerfect(tm) Graphics images.
-
-Package: libwps
-Version: 0.4.14-1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 2176
-Depends: libwpd, librevenge
-Filename: pool/tur/libwps_0.4.14-1_aarch64.deb
-Size: 573204
-MD5sum: 7f4b3a21c832d7715a31cd986c6cb922
-SHA1: 3931f55f4931a9ea91b427c89e84430674d85e8c
-SHA256: 541ca12ed68006fa5ce69fe74db1197c85412ee96bd60efb49cbb97094789172
-Homepage: https://sourceforge.net/projects/libwps/
-Description: a Microsoft Works file word processor format import filter library
-
-Package: libxml2-python-static
-Version: 2.13.4-1
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 636
-Depends: libxml2-python, libxml2 (= 2.13.4-1)
-Filename: pool/tur/libxml2-python-static_2.13.4-1_aarch64.deb
-Size: 73784
-MD5sum: 7815d07823a4a6b6f0b6f9497b1c69aa
-SHA1: a5ea191f20b7a1144849439a0c0d09cc14544d76
-SHA256: f50c4c932bfa99dfb1dd0a51116bf86b599e73e43bf0612426431eb5926aa0df
-Homepage: http://www.xmlsoft.org
-Description: Static libraries for libxml2-python
-
-Package: libxml2-python
-Version: 2.13.4-1
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 1788
-Depends: python, libxml2 (= 2.13.4-1)
-Filename: pool/tur/libxml2-python_2.13.4-1_aarch64.deb
-Size: 193828
-MD5sum: d25530cfcae52bcd70352c4f18fd9f74
-SHA1: 53f5c5be9781861077fe88794ce1a99d1301a333
-SHA256: aa2ad17f3ee3c430ce3c901ac2bd091a6657f944344fdb6bf55bdb1955aee14d
-Homepage: http://www.xmlsoft.org
-Description: Python bindings for libxml2
-
-Package: libxml2-static
-Version: 2.13.4-1
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 1992
-Depends: libxml2 (= 2.13.4-1)
-Filename: pool/tur/libxml2-static_2.13.4-1_aarch64.deb
-Size: 454336
-MD5sum: af3a7d514e69b21677835af0c2f67c75
-SHA1: baa10026a692f0ee8c623901c517c55c10af70d6
-SHA256: 99a292ab004702c3898006914c74e979f9a445e52c71c6c064abb8654e1665c5
-Homepage: http://www.xmlsoft.org
-Description: Static libraries for libxml2
-
-Package: libxml2-utils
-Version: 2.13.4-1
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 128
-Depends: libxml2 (= 2.13.4-1)
-Filename: pool/tur/libxml2-utils_2.13.4-1_aarch64.deb
-Size: 30956
-MD5sum: 04753d9bf92a18acdafebdffda0c9230
-SHA1: ff43bda20108fd90a24509f09267aa17808a2163
-SHA256: 1da48d342cf9186456ecb6a6975e9a9566a430d168a8902752f377b7bd75c4c6
-Homepage: http://www.xmlsoft.org
-Description: XML utilities
-
-Package: libxml2
-Version: 2.13.4-1
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 1832
-Depends: libiconv, liblzma, zlib
-Breaks: libxml2-dev
-Replaces: libxml2-dev
-Filename: pool/tur/libxml2_2.13.4-1_aarch64.deb
-Size: 466748
-MD5sum: a408a63e8080c02ac7c96c7bb13bd6a7
-SHA1: 9d276d91a4188b5ccd52d9d90eb4e74fe3a3f6d5
-SHA256: 2ee940383e3c4eae91944b029a0423cc2a3d57a9c4693d9fd884ba2455b3a914
-Homepage: http://www.xmlsoft.org
-Description: Library for parsing XML documents
-
-Package: libzmf-static
-Version: 0.0.2-4
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 840
-Depends: libzmf (= 0.0.2-4)
-Filename: pool/tur/libzmf-static_0.0.2-4_aarch64.deb
-Size: 94036
-MD5sum: e1f7b64234cd73db475479fa159b9a6b
-SHA1: 2c376bd937f92d058fa4b4505fca7e89c37baad2
-SHA256: f81a8381fc27063b8fe7c5c7100a7b85674c65c49948d4c864b02d61da93197e
-Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libzmf
-Description: Static libraries for libzmf
-
-Package: libzmf
-Version: 0.0.2-4
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 336
-Depends: libicu, libpng, librevenge, zlib
-Filename: pool/tur/libzmf_0.0.2-4_aarch64.deb
-Size: 64964
-MD5sum: 382559085ffbd1cc684acddf25688ec7
-SHA1: 6356bf8f6d76a6b12f2980956ad1347590d95e3b
-SHA256: 536b42450c1653480cd8123d1cb03afe0e39022b309577fa62ce010f786a2e73
-Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libzmf
-Description: a library for import of Zoner drawing and bitmap files
 
 Package: lierolibre
 Version: 0.5-1
@@ -4981,19 +3677,6 @@ SHA1: a73743210b8cd2ce14b98ff3b98f6439df3a3fb9
 SHA256: 9cc774e8fbfdc48801d5fc10cf96c7e3a9bf73808ebd14ac27a889c38a92ab7b
 Homepage: https://getartcraft.com/apps/materialcraft
 Description: An open-source procedural material authoring tool in pure Rust
-
-Package: mdds
-Version: 3.2.0
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 1268
-Filename: pool/tur/mdds_3.2.0_aarch64.deb
-Size: 126284
-MD5sum: 9ed9af633ec3f99440087c87151fc45f
-SHA1: c26219085c4100da5522c2c04579d3f693f8eaec
-SHA256: 2a929e312aaae170566d4131ad48c7f7b0f7aa1c9cdbadc8d08387887de35377
-Homepage: https://gitlab.com/mdds/mdds
-Description: A collection of multi-dimensional data structures and indexing algorithms
 
 Package: megaglest-data
 Version: 3.13.0-1
@@ -5319,33 +4002,6 @@ SHA1: 302816697cc1bab0c994852adf9561b0873bb063
 SHA256: 377e59afa6bfda3599c65efc3ba9cc897a9b0802d62d60dea39dafb8152cfda2
 Homepage: https://naev.org/
 Description: 2D space trading and combat game
-
-Package: nasm-segelf-cross
-Version: 2.16.01-4-1
-Architecture: all
-Maintainer: @stsp
-Installed-Size: 3556
-Depends: nasm-segelf (= 2.16.01-4-1)
-Filename: pool/tur/nasm-segelf-cross_2.16.01-4-1_all.deb
-Size: 798192
-MD5sum: fb3ff95b19403ed9a4270b6e017392c1
-SHA1: 63ec068195d60d8ed32bb67d6665f0c8027c9cc3
-SHA256: 2ff7b6501ac810da2988bd443096ad605ba18ccba9539a62d86bd6ac210ca4d0
-Homepage: https://github.com/stsp/nasm-segelf
-Description: nasm-segelf for host (NOT for Termux)
-
-Package: nasm-segelf
-Version: 2.16.01-4-1
-Architecture: aarch64
-Maintainer: @stsp
-Installed-Size: 1844
-Filename: pool/tur/nasm-segelf_2.16.01-4-1_aarch64.deb
-Size: 221708
-MD5sum: 6e877bb009f30c4f84adee9fb5409583
-SHA1: cdfc5909863ee5c74ea9d2c3589b3ab50ccc35e8
-SHA256: d3f3032caf63e5bfe5618490482fd1440462a07c959c69c9b9b9073ed551e975
-Homepage: https://github.com/stsp/nasm-segelf
-Description: nasm fork with segelf patches
 
 Package: ndk-sysroot-gcc-compact
 Version: 30
@@ -5747,22 +4403,6 @@ SHA256: 634b0e49eef2f977781c8c51079ebed334f99a8aaeacf05f33320cacc173196e
 Homepage: https://openarena.ws
 Description: OpenArena game engine
 
-Package: openblas
-Version: 0.3.21-1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 11772
-Conflicts: libopenblas
-Replaces: libopenblas
-Provides: libopenblas
-Filename: pool/tur/openblas_0.3.21-1_aarch64.deb
-Size: 2724088
-MD5sum: b08517cb239d46f788fab375968ca851
-SHA1: ea3302c98eb5d3852a0b3c503aaaf960451b8fef
-SHA256: 06724d997255f0e7b350d2b43e7c458844fece95c82e184d382627513962a1c6
-Homepage: http://www.openblas.net/
-Description: An optimized BLAS library
-
 Package: openclonk-data
 Version: 8.1
 Architecture: all
@@ -5804,20 +4444,6 @@ SHA1: ba3e9bbb840f6c10a2f813fbc39d6a92436a70d4
 SHA256: e6ea2ea5eb88fa0dbd9515d99cfe125653a3e57de87b346cd009497218e4959c
 Homepage: https://opencode.ai
 Description: The open source AI coding agent
-
-Package: openimageio
-Version: 2.5.6.0-5
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 18880
-Depends: boost, dcmtk, ffmpeg, freetype, glew, libhdf5, libheif, libjpeg-turbo, libpng, libraw, libtbb, libtiff, libwebp, opencolorio, opencv, openexr, openjpeg, openvdb, ptex-static, pybind11, python, qt6-qtbase
-Filename: pool/tur/openimageio_2.5.6.0-5_aarch64.deb
-Size: 3824064
-MD5sum: 34f52ec321385f425b22d48fb3b6aa54
-SHA1: 54d192bf40ca7daf60ae6e6ad33d578541b07e6e
-SHA256: fd7edda805c023de1a54d4371e761db9d1c2a58519804211e314982c35fc54a0
-Homepage: http://www.openimageio.org/
-Description: A library for reading and writing images, including classes, utilities, and applications
 
 Package: openjdk-11-source
 Version: 11.0.33
@@ -5977,34 +4603,6 @@ SHA256: d276ad575719d7838615fff42df14e28728f7d83aecb0fa649394ee8f226d9b8
 Homepage: https://www.openssl.org/
 Description: Library implementing the SSL and TLS protocols as well as general purpose cryptography functions
 
-Package: openssl-static
-Version: 1:3.5.2
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 11892
-Depends: openssl (= 1:3.5.2)
-Filename: pool/tur/openssl-static_1:3.5.2_aarch64.deb
-Size: 2596256
-MD5sum: 5fee06f1f12fe8cf5ae87204a204127b
-SHA1: ac90b26baac024f4bbbb7bc212120c01b103ce1c
-SHA256: d073d1a769b5bab352dc67cf64bc3c52defffe9730778eebd7c5184ad2056171
-Homepage: https://www.openssl.org/
-Description: Static libraries for openssl
-
-Package: openssl-tool
-Version: 1:3.5.2
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 960
-Depends: openssl (= 1:3.5.2)
-Filename: pool/tur/openssl-tool_1:3.5.2_aarch64.deb
-Size: 271408
-MD5sum: 4777922bb5bffbffdfe1be67667ae8da
-SHA1: e54348f0c3c6e77c99783e41adccc82a47035e12
-SHA256: 0661a182bf2d1fb7b241d771c55c88f6c6f94977c5f8dc096e0d2bec253b957b
-Homepage: https://www.openssl.org/
-Description: The openssl command line cryptographic tool
-
 Package: openssl1.1-tool
 Version: 1:1.1.1w
 Architecture: aarch64
@@ -6019,23 +4617,6 @@ SHA256: 12cd96ef3dfec2f14efb77fa2cdab11bcce98dbdd521d18c900a45604597c279
 Homepage: https://www.openssl.org/
 Description: The openssl command line cryptographic tool
 
-Package: openssl
-Version: 1:3.5.2
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 8516
-Depends: ca-certificates, zlib
-Conflicts: libcurl (<< 7.61.0-1)
-Breaks: openssl-tool (<< 1.1.1b-1), openssl-dev
-Replaces: openssl-tool (<< 1.1.1b-1), openssl-dev
-Filename: pool/tur/openssl_1:3.5.2_aarch64.deb
-Size: 2444456
-MD5sum: be649a9e56e81f8e930925221021c2d0
-SHA1: bf01bb52c313520b324239fa62dadec023b7abe6
-SHA256: 93bbe960a2f9e8330c54529d90088081dfc44680bce5d3dfc6290c07428ffda7
-Homepage: https://www.openssl.org/
-Description: Library implementing the SSL and TLS protocols as well as general purpose cryptography functions
-
 Package: opentui
 Version: 0.4.3
 Architecture: aarch64
@@ -6049,34 +4630,6 @@ SHA256: 65444635d016cb6b5c160f607d628f427d01a0867874daf0234b216601751140
 Homepage: https://github.com/anomalyco/opentui
 Description: High-performance terminal user interface library
 
-Package: openvdb-static
-Version: 10.0.1-3
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 260336
-Depends: openvdb (= 10.0.1-3)
-Filename: pool/tur/openvdb-static_10.0.1-3_aarch64.deb
-Size: 10527664
-MD5sum: 20c3b603c71401a404bea03ec7bfe4bb
-SHA1: 22254b9a6e995e572671f6588e836088c8e058af
-SHA256: bdd821b0d9c2ff1cc30bd8cee6b2478230784669262d131c1921b94c9743761f
-Homepage: https://github.com/dreamworksanimation/openvdb
-Description: Static libraries for openvdb
-
-Package: openvdb
-Version: 10.0.1-3
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 77220
-Depends: boost, libblosc, libtbb, zlib
-Filename: pool/tur/openvdb_10.0.1-3_aarch64.deb
-Size: 5591496
-MD5sum: 125b95ae8f8a7e0018c4e2fa447a1916
-SHA1: 9f329dcd825b635f6994cfa973cfb1f9bc221fed
-SHA256: ae1c985071f1bec7d5abfa365e0dd83a7b10ea5cc1f93724821f670d00085cb1
-Homepage: https://github.com/dreamworksanimation/openvdb
-Description: A large suite of tools for the efficient storage and manipulation of sparse volumetric data discretized on three-dimensional grids
-
 Package: optivorbis
 Version: 0.3.2
 Architecture: aarch64
@@ -6089,20 +4642,6 @@ SHA1: c2048cdbf02b890f908d2c2a7cf24fc25e8f4e5e
 SHA256: 0bff0ac915a995826b9c29c7f15f6299bbbf27b39c29e933df7f4f218ef3efdc
 Homepage: https://github.com/OptiVorbis/OptiVorbis
 Description: Vorbis optimizer that reconstruct ogg files to a smaller size, without losing any audio quality
-
-Package: opustags
-Version: 1.10.1+r13
-Architecture: aarch64
-Maintainer: @termux-user-repository, @flosnvjx
-Installed-Size: 176
-Depends: libogg, libiconv, libc++
-Filename: pool/tur/opustags_1.10.1+r13_aarch64.deb
-Size: 45044
-MD5sum: a695a3976e20f89041f5c6b0c01ac15f
-SHA1: 4b88f5cafd45fc60de912bf9894f140c386d12a3
-SHA256: 56d08e560881a50cbc559dc9127e1ec51f934d0d4f02e614e7019d53cc0c21d0
-Homepage: https://github.com/fmang/opustags
-Description: A CLI utility for editing metadata tags of Ogg Opus file
 
 Package: osmesa-zink
 Version: 22.0.5-5
@@ -6120,19 +4659,6 @@ SHA1: 900507df19a439b318779affe9c3b1a7ac7c2a8a
 SHA256: ce743d3d43202308a18414eb145159a40bf835522966ac08f7d964ed5e9df9d3
 Homepage: https://www.mesa3d.org
 Description: Mesa Off-screen Rendering Library
-
-Package: oxipng
-Version: 10.2.1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 1176
-Filename: pool/tur/oxipng_10.2.1_aarch64.deb
-Size: 442304
-MD5sum: a35d33e1df8464fc66d96fab49b02bac
-SHA1: a6f9f0778733115f9b3a912234789d63680f5f86
-SHA256: b23555ea25fae4eac3f328409e849f76a624f17f2a8ff687cfb3a5b538529500
-Homepage: https://github.com/oxipng/oxipng
-Description: Multithreaded PNG optimizer written in Rust
 
 Package: pacman-contrib
 Version: 1.13.1
@@ -6220,49 +4746,6 @@ SHA1: 3583ec55a3767f2f3ea9224450b666823744aa76
 SHA256: f8f15af4f7893bcf6c8e96f3084ad06be9abfdbf84f886baf71d4d7c58418e94
 Homepage: https://github.com/ssut/payload-dumper-go
 Description: An android OTA payload dumper written in Go
-
-Package: pcre2-static
-Version: 10.41
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 1596
-Depends: pcre2 (= 10.41)
-Filename: pool/tur/pcre2-static_10.41_aarch64.deb
-Size: 331848
-MD5sum: 5a2d9fe6d902849ca7f8ed59f1e40810
-SHA1: 888a869937063d5059a0b73b3443f8aad490d26c
-SHA256: 50a5714cee1337e710a6c3140f68c2dcf674c59ffae890bc362c052ebd69cac7
-Homepage: https://www.pcre.org
-Description: Static libraries for pcre2
-
-Package: pcre2
-Version: 10.41
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 3920
-Breaks: pcre2-dev
-Replaces: pcre2-dev
-Filename: pool/tur/pcre2_10.41_aarch64.deb
-Size: 855476
-MD5sum: 5e9d2cdf978fdb7dd02501a267eeb52f
-SHA1: 2095c32b6706ed3c686e4dbb0fee13a83587532b
-SHA256: 0420a4ba482cc0ae6f8885e69402cb415cbecf0d1b451068321a0e5a5d934067
-Homepage: https://www.pcre.org
-Description: Perl 5 compatible regular expression library
-
-Package: pcre2grep
-Version: 10.41
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 100
-Depends: pcre2 (= 10.41)
-Filename: pool/tur/pcre2grep_10.41_aarch64.deb
-Size: 32364
-MD5sum: 38a18679a7767422d4c0cc349d42ec6c
-SHA1: 1f7b51f84c5d3d6404a8dbeb711b98d78001ebd2
-SHA256: 008aa296fbf88cc09dfdc26e8bd12f1e8ddeef30cd68688ff82d88c6845bc083
-Homepage: https://www.pcre.org
-Description: A grep with Perl-compatible regular expressions
 
 Package: pdfcraft
 Version: 0.23.2
@@ -6480,64 +4963,6 @@ SHA256: 8ae0dc979367d1fadf584f5ddc3111f123bbc805b6562e38c8524e943d3573b8
 Homepage: https://pulsar-edit.dev/
 Description: A community-led hyper-hackable text editor
 
-Package: pybind11
-Version: 2.13.6-2
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 996
-Depends: python
-Filename: pool/tur/pybind11_2.13.6-2_aarch64.deb
-Size: 160508
-MD5sum: fd028e1855df0293e4722ca5fbb3f9b9
-SHA1: 25d04764098a4df3603a2163ca9dadbd05be7ee7
-SHA256: 81bfbe3736737bc17668b175c2fbf007c9b60adf0269ecfadf7fe1394e8a7256
-Homepage: https://pybind11.readthedocs.org
-Description: A lightweight header-only library that exposes C++ types in Python and vice versa
-
-Package: python-brotli
-Version: 1.1.0-1
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 808
-Depends: python, python-pip
-Filename: pool/tur/python-brotli_1.1.0-1_aarch64.deb
-Size: 267004
-MD5sum: 1965dbaa0e9f3887fe1278b33deef8b8
-SHA1: 9876dd76c715dc340fe1b8c6aead44cf6f0e6a96
-SHA256: 441371170d8e69ac521d0f84032ff76b6001375cf4d63b0431029a55ffe3e1cd
-Homepage: https://github.com/google/brotli
-Description: lossless compression algorithm and format (Python bindings)
-
-Package: python-cryptography
-Version: 38.0.1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 3900
-Depends: libffi, openssl, python
-Filename: pool/tur/python-cryptography_38.0.1_aarch64.deb
-Size: 683632
-MD5sum: 6d47fe49a095df698346de6bd00cad7b
-SHA1: 5efc2e062e689f3cdbfe66f74a14259464a2d2f0
-SHA256: a129d44e2339df454ac3b12bd0edd1f42921dda7634271e924dac4b7fb7da899
-Homepage: https://cryptography.io/
-Description: cryptography is a package designed to expose cryptographic primitives and recipes to Python developers.
-
-Package: python-ensurepip-wheels
-Version: 3.13.12-3
-Architecture: all
-Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
-Installed-Size: 1780
-Depends: python (= 3.13.12-3)
-Breaks: python (<< 3.11.1-3)
-Replaces: python (<< 3.11.1-3)
-Filename: pool/tur/python-ensurepip-wheels_3.13.12-3_all.deb
-Size: 1704184
-MD5sum: d61b92a6995707b3664fc52620852c3f
-SHA1: cb17a8789681a0465d6c28421fce8e6e82ef3135
-SHA256: 1fce7c17595f8842fcf4bb2df17e78bfa5ecf4d749c33f3427fbcbe01e7eba0e
-Homepage: https://python.org/
-Description: Wheels for Python ensurepip
-
 Package: python-fitsio
 Version: 1.4.2
 Architecture: aarch64
@@ -6748,35 +5173,6 @@ SHA256: 475f368a4904cef55b5b4523fb33a0b06ddb22be87609c1f8db72279b8c16c27
 Homepage: https://github.com/jax-ml/ml_dtypes
 Description: A stand-alone implementation of several NumPy dtype extensions used in machine learning
 
-Package: python-numpy-static
-Version: 1.23.0
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 484
-Depends: python-numpy (= 1.23.0)
-Filename: pool/tur/python-numpy-static_1.23.0_aarch64.deb
-Size: 93208
-MD5sum: f990b197787b2e96fea330f9287c4376
-SHA1: 844b3a8619eee8c33ded71176e9a40dc90546de2
-SHA256: 9e7c9b7d59a5dde01494a5fa5316e6d52166df8c9746cfc70611a04226b5a895
-Homepage: https://numpy.org/
-Description: Static libraries for python-numpy
-
-Package: python-numpy
-Version: 1.23.0
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 29124
-Depends: libc++, python
-Provides: python-numpy
-Filename: pool/tur/python-numpy_1.23.0_aarch64.deb
-Size: 5039796
-MD5sum: a62c57ab1cce1e4a8e6b8fdb0a09be43
-SHA1: e30cd841371998414bce2a9f258d3eb9bf206080
-SHA256: 84962562bc6254a5773f8c8626941b61961e8f4e373bd4702e3ae9d8559d4a44
-Homepage: https://numpy.org/
-Description: The fundamental package for scientific computing with Python
-
 Package: python-opengl
 Version: 3.1.6-5
 Architecture: all
@@ -6804,34 +5200,6 @@ SHA1: 8062ffd155c52f42bfc75308bdaa2912dd990190
 SHA256: 06571f3c123a3b2b94381f62148dd1ee50f9ffecc25973206e3d91a6e7bbcefb
 Homepage: https://github.com/metaopt/optree
 Description: Optimized PyTree Utilities
-
-Package: python-pandas
-Version: 3.0.6
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 52900
-Depends: libc++, python, python-numpy, python-pip
-Filename: pool/tur/python-pandas_3.0.6_aarch64.deb
-Size: 7261324
-MD5sum: 37ede188865b5c09ff3f6fa70588b79a
-SHA1: b63674c7e232831ca6fc630b0321affc74ea3cf7
-SHA256: 826863699d56ef47ac252c37baba5eaf2a8833ec776df09879ce05d65bdf840b
-Homepage: https://pandas.pydata.org/
-Description: Powerful Python data analysis toolkit
-
-Package: python-pillow
-Version: 9.2.0
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 1304
-Depends: freetype, libimagequant, libjpeg-turbo, libraqm, libtiff, libxcb, littlecms, python, zlib
-Filename: pool/tur/python-pillow_9.2.0_aarch64.deb
-Size: 1257656
-MD5sum: 3bc88675e1a87050ac12842d6b61e582
-SHA1: 1dc26d7a89e46bf5050a34e73fd609e2367e4954
-SHA256: f005c3420337ecf7b09c23ed4b1937f0841f5a5fc967bdf9cdbff11f879e901f
-Homepage: https://github.com/python-pillow/Pillow
-Description: The friendly PIL fork (Python Imaging Library)
 
 Package: python-ply
 Version: 3.11-1
@@ -6903,20 +5271,6 @@ SHA256: 483110a7f806f16bf61478a2a88f262abca7383baefc278e2897f6371ecea637
 Homepage: https://github.com/pola-rs/polars
 Description: Dataframes powered by a multithreaded, vectorized query engine, written in Rust
 
-Package: python-pycryptodomex
-Version: 3.22.0
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 7660
-Depends: python, python-pip
-Filename: pool/tur/python-pycryptodomex_3.22.0_aarch64.deb
-Size: 1498412
-MD5sum: 7e70abab904be2fef1847ddee5036b7c
-SHA1: 08968d10cbec0195bc4697624e41af81f52e91d2
-SHA256: 247d052a01076c0f48b6f891c658f07dde04800bd7e82e06d22aecb0b7af82fa
-Homepage: https://www.pycryptodome.org/
-Description: A self-contained Python package of low-level cryptographic primitives
-
 Package: python-pygame
 Version: 2.6.1-5
 Architecture: aarch64
@@ -6958,23 +5312,6 @@ SHA1: ba111f905efbe819a826b7e3c29fe8d5af9b893d
 SHA256: e45bace00fff14f1824b65b7003d0dffad209698c22c52cf12a9881a756a61fb
 Homepage: https://github.com/scikit-image/scikit-image
 Description: Image processing in Python
-
-Package: python-scipy-2
-Version: 1.11.4
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 101332
-Depends: libc++, libopenblas, python, python-numpy
-Conflicts: python-scipy
-Replaces: python-scipy
-Provides: python-scipy
-Filename: pool/tur/python-scipy-2_1.11.4_aarch64.deb
-Size: 21117996
-MD5sum: 40c9043b43bed0e1123f5932c015b953
-SHA1: 6a0235a7909afe8cba90937aaba1f565f7b8de9f
-SHA256: 8bc6fddb5e18805385c28cb3c4e2445c436d1115ce56f43c5742882fdf2675a6
-Homepage: https://scipy.org/
-Description: Fundamental algorithms for scientific computing in Python
 
 Package: python-scipy-static
 Version: 1:1.15.1
@@ -7032,20 +5369,6 @@ SHA256: 3964d07ee9cded6411cef0a698971bb0a79e2a26eac6b0d8f659716ab9ae3187
 Homepage: https://github.com/nacho00112/tur
 Description: A browser automation framework and ecosystem. This dummy selenium uses seledroid as his backend.
 
-Package: python-static
-Version: 3.13.12-3
-Architecture: aarch64
-Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
-Installed-Size: 49684
-Depends: python (= 3.13.12-3)
-Filename: pool/tur/python-static_3.13.12-3_aarch64.deb
-Size: 7278932
-MD5sum: aaf96c01fa1e3b07f08e4bf3536ab945
-SHA1: eb37905d3b87b57fec17dd1e9be9e73d1bf935e9
-SHA256: 9f2b380df37378e12a1efb22ea471d0ffd27cb5790c332b12e54493ad580d8e8
-Homepage: https://python.org/
-Description: Static libraries for python
-
 Package: python-tensorflow
 Version: 2.22.0-1
 Architecture: aarch64
@@ -7074,22 +5397,6 @@ SHA256: 3449fcc9c15b7a89f5b4d1823d4952e77dedf3877b69c34eee77668a91a5ca4d
 Homepage: https://github.com/openai/tiktoken
 Description: A fast BPE tokeniser for use with OpenAI's models
 
-Package: python-tkinter
-Version: 3.13.12-3
-Architecture: aarch64
-Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
-Installed-Size: 2628
-Depends: tcl, tk, python (= 3.13.12-3)
-Breaks: python (<< 3.11.1-3)
-Replaces: python (<< 3.11.1-3)
-Filename: pool/tur/python-tkinter_3.13.12-3_aarch64.deb
-Size: 506216
-MD5sum: 725bec2aa01cb42add30ec10ff21f8a2
-SHA1: 84aced7bdccaca95ddce03f79b8cc3c75aa4409b
-SHA256: ac5528fa5183e78a6aaf8b89f69b423172d98a804438ac619c2431f087e38795
-Homepage: https://python.org/
-Description: Tkinter support for Python 3
-
 Package: python-tls-client
 Version: 1.0.1-4
 Architecture: aarch64
@@ -7117,21 +5424,6 @@ SHA1: 501743b975e8ca344129150562a9ccd1bc58f026
 SHA256: f24513187347fc26f083f9a63e1266c9d55248d8d97bc8b15b8480bf56680a1a
 Homepage: https://github.com/huggingface/tokenizers
 Description: Fast State-of-the-Art Tokenizers optimized for Research and Production
-
-Package: python-yt-dlp
-Version: 2025.02.19
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 23344
-Depends: libc++, libexpat, openssl, python, python-brotli, python-pip, python-pycryptodomex
-Suggests: ffmpeg
-Filename: pool/tur/python-yt-dlp_2025.02.19_aarch64.deb
-Size: 4789204
-MD5sum: 9d9059b0f829f67eaebad30d3332c5c3
-SHA1: 46e5501cb2ecf3770e6dfc480d8a3c9f1a2c80f2
-SHA256: cba76fb5309746204afe72cc3f7b16375bec620e80ae5a28ae9f1c97ae9222b6
-Homepage: https://github.com/yt-dlp/yt-dlp
-Description: A youtube-dl fork with additional features and fixes
 
 Package: python3.10-cross
 Version: 3.10.22
@@ -7533,25 +5825,6 @@ SHA256: a3e04df94f2bc16d0417c3a6821c6e555bde29b83395fd4a4c96b90cbc11faef
 Homepage: https://python.org/
 Description: Python programming language intended to enable clear programs (version 3.9)
 
-Package: python
-Version: 3.13.12-3
-Architecture: aarch64
-Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
-Installed-Size: 24580
-Depends: gdbm, libandroid-posix-semaphore, libandroid-support, libbz2, libcrypt, libexpat, libffi, liblzma, libsqlite, ncurses, ncurses-ui-libs, openssl, readline, zlib
-Recommends: python-ensurepip-wheels, python-pip
-Suggests: python-tkinter
-Breaks: python2 (<= 2.7.15), python-dev
-Replaces: python-dev
-Provides: python3
-Filename: pool/tur/python_3.13.12-3_aarch64.deb
-Size: 4541520
-MD5sum: 2864ae20164314fabca30bb413ecf265
-SHA1: 3eed1c2b2d41d49b7d359b12a5eff34280b72a4e
-SHA256: ea23021de99d464e302f4a8ad04222423a095f63a4528dffa421976735ffba6d
-Homepage: https://python.org/
-Description: Python 3 programming language intended to enable clear programs
-
 Package: qbe-cross
 Version: 1.1-1
 Architecture: aarch64
@@ -7717,20 +5990,6 @@ SHA256: 1676e6d33f3e1c3b3845fd1fea8832574cd3345559fc7165c9cbc07839ffd5b0
 Homepage: https://www.nongnu.org/ratpoison/
 Description: Ratpoison is a keyboard-driven tiling window manager for X11, inspired by GNU Screen
 
-Package: rawtherapee
-Version: 5.12-1
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 119592
-Depends: exiv2, fftw, glib, gtk3, gtkmm3, lensfun, libcanberra, libexpat, libglibmm-2.4, libiptcdata, libjpeg-turbo, libpng, libraw, librsvg, libsigc++-2.0, libtiff, littlecms, zlib
-Filename: pool/tur/rawtherapee_5.12-1_aarch64.deb
-Size: 18558196
-MD5sum: 2d073a3327f58fd0c7a09d8d9d4cf6c4
-SHA1: bef763aec9a40f4522872559b4b2f203bdb6ac26
-SHA256: fdf94c05bd49c11f38b5938365bfd50235e2e07bd9dc5d037814df79da2f5e14
-Homepage: https://www.rawtherapee.com/
-Description: raw image converter and digital photo processor
-
 Package: realesrgan-ncnn-vulkan
 Version: 0.2.0
 Architecture: aarch64
@@ -7744,20 +6003,6 @@ SHA1: 96b38c280d1106bbe8f730a7590a1c1fb71973c0
 SHA256: c25e5d31ffb15d56d4dfc256cde18329bb84796678427385e33ecce04ef7b368
 Homepage: https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan
 Description: NCNN implementation of Real-ESRGAN for General Image Restoration.
-
-Package: rebuild-detector
-Version: 4.4.1
-Architecture: aarch64
-Maintainer: @flosnvjx
-Installed-Size: 68
-Depends: pacman, binutils, pacman-contrib, pacutils, parallel
-Filename: pool/tur/rebuild-detector_4.4.1_aarch64.deb
-Size: 3944
-MD5sum: debbfad9e7efd6e620018acbb86fe050
-SHA1: 914488932f8c5ddc083e9e7e0bfb9cf8a50d4362
-SHA256: 831d37832f263c6e93c2e4dc827b831db7038656a293f1bd389042cbcc42d904
-Homepage: https://github.com/maximbaz/rebuild-detector
-Description: Detects which installed libalpm packages need to be rebuilt
 
 Package: recoil
 Version: 2026.09.03
@@ -7813,20 +6058,6 @@ SHA1: 5401f2f751ab6efd9ef36b0387b40452c480baee
 SHA256: 0688a152da8832d5387372c77c22954ebb7203ff3389b7c63b200f5428ee782d
 Homepage: https://redis.io/insight/
 Description: Redis GUI by Redis Ltd.
-
-Package: redland
-Version: 1.0.17
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 696
-Depends: libltdl, libraptor2, librasqal, mariadb, postgresql, sqlite, unixodbc
-Filename: pool/tur/redland_1.0.17_aarch64.deb
-Size: 134224
-MD5sum: be69ba219f07d0dad9c58b399a5cb296
-SHA1: fbdb48f93cb9692254fad950dc4fb0eed43139e5
-SHA256: da0fd661237b9fb36594836f80ac99a082872f5d9cc7246265a11766a098c232
-Homepage: http://librdf.org/
-Description: Library that provides a high-level interface to RDF data
 
 Package: repoctl
 Version: 0.21
@@ -8045,163 +6276,6 @@ SHA256: 508413e0bca4362cb245f7790b77787063e02bd59dabfb10684a388752ee5859
 Homepage: https://github.com/rvben/rumdl
 Description: Markdown Linter and Formatter written in Rust
 
-Package: rust-nightly-docs
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 940516
-Filename: pool/tur/rust-nightly-docs_1.100.0-2026.08.24-nightly-0_all.deb
-Size: 36191196
-MD5sum: 0c8dcb03cc771d16578fd907f7c6fb11
-SHA1: d708579b4e111ed73db77ddd58d23f07b6fc893a
-SHA256: 951b3d4aad55f857c89d9893cd8a0291cd0f9b5cbdb612ef5c577187c0238486
-Homepage: https://www.rust-lang.org/
-Description: Rust documentation (nightly version)
-
-Package: rust-nightly-std-aarch64-linux-android
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 20812
-Filename: pool/tur/rust-nightly-std-aarch64-linux-android_1.100.0-2026.08.24-nightly-0_aarch64.deb
-Size: 3635176
-MD5sum: 9ca9d63b7fe27ed632bbe662361f17fb
-SHA1: d2b722bd6d4c4c91f2fd82aa16da949351383209
-SHA256: 23c1b907f2b3d39d9cfd67e6f8774609b92718944f9513095f1f3765dec657a1
-Homepage: https://www.rust-lang.org/
-Description: Rust std for target aarch64-linux-android (nightly version)
-
-Package: rust-nightly-std-armv7-linux-androideabi
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 15708
-Filename: pool/tur/rust-nightly-std-armv7-linux-androideabi_1.100.0-2026.08.24-nightly-0_aarch64.deb
-Size: 3365016
-MD5sum: c8786d958665e4a9b53e05fed44b13b5
-SHA1: c56557f0441dbd409d84b34e1fe04202c680ae1b
-SHA256: b1fa57caf59a7d54b5df786700e50e96a7b68950c11b1e7278fd0c329c933272
-Homepage: https://www.rust-lang.org/
-Description: Rust std for target armv7-linux-androideabi (nightly version)
-
-Package: rust-nightly-std-i686-linux-android
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 14980
-Filename: pool/tur/rust-nightly-std-i686-linux-android_1.100.0-2026.08.24-nightly-0_aarch64.deb
-Size: 3353344
-MD5sum: 7042f6c17c817e1285d455d54a190dd9
-SHA1: 3543a66da959f9a27813689d26020a7f8cc35ed0
-SHA256: 7bb986be5e890b54fc4aac4da4ce6e304309e73ab3e271338e6109f7986530d8
-Homepage: https://www.rust-lang.org/
-Description: Rust std for target i686-linux-android (nightly version)
-
-Package: rust-nightly-std-wasm32-unknown-unknown
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 90180
-Filename: pool/tur/rust-nightly-std-wasm32-unknown-unknown_1.100.0-2026.08.24-nightly-0_all.deb
-Size: 21105064
-MD5sum: 86fcf17d3ec679c9a7df245d914dbde6
-SHA1: a06270bf85caa1929c46d137ceceb338b6d93cc4
-SHA256: 364aa88e5ff4244b4eba07a948900c2af0627943f561830864de8d727c7b5a69
-Homepage: https://www.rust-lang.org/
-Description: Rust std for target wasm32-unknown-unknown (nightly version)
-
-Package: rust-nightly-std-wasm32-wasi
-Version: 1.84.0-2024.10.16-nightly-0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 74136
-Filename: pool/tur/rust-nightly-std-wasm32-wasi_1.84.0-2024.10.16-nightly-0_all.deb
-Size: 19054228
-MD5sum: cdf59ed10797e23340f979b7c2db253d
-SHA1: 8889a68deecbae0f0747b61af464746172ec4a05
-SHA256: 9853bd1c2c1fe48d5ff4345ca09e903c8a94ee40abaa308580146fb29ca22811
-Homepage: https://www.rust-lang.org
-Description: Rust std for target wasm32-wasi (nightly version)
-
-Package: rust-nightly-std-wasm32-wasip1
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 94708
-Filename: pool/tur/rust-nightly-std-wasm32-wasip1_1.100.0-2026.08.24-nightly-0_all.deb
-Size: 22265968
-MD5sum: 7b0916893b8af70e3fb45856e47b2008
-SHA1: 6943635112e0faee23917371b34b88ab78ed0b36
-SHA256: 3eea476c9c253f38da79a84d9ec4563cbed2fdfd951d941419dd57f59e0d3c8d
-Homepage: https://www.rust-lang.org/
-Description: Rust std for target wasm32-wasip1 (nightly version)
-
-Package: rust-nightly-std-wasm32-wasip2
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 97376
-Filename: pool/tur/rust-nightly-std-wasm32-wasip2_1.100.0-2026.08.24-nightly-0_all.deb
-Size: 22823300
-MD5sum: 97de2f1638e24d90556fde449a2617ef
-SHA1: 17f148a5d924a115578f091ebab774b754cb3b29
-SHA256: 638e6c15d5c2c735f0ff6e4d58f2ca27b54e0df9f91ab1ae83ca9a2a1078f9b4
-Homepage: https://www.rust-lang.org/
-Description: Rust std for target wasm32-wasip2 (nightly version)
-
-Package: rust-nightly-std-wasm32-wasip3
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 97824
-Filename: pool/tur/rust-nightly-std-wasm32-wasip3_1.100.0-2026.08.24-nightly-0_all.deb
-Size: 22910032
-MD5sum: d947c49e5f5f1a297c51db9696633dac
-SHA1: 9921d1699cf0e845c11fa62d977ea3c00cb3412c
-SHA256: 47bbb9847d2517bc4d6b852b785a11aee5c755dfa3d7dfe45dcb52012f736cdd
-Homepage: https://www.rust-lang.org/
-Description: Rust std for target wasm32-wasip3 (nightly version)
-
-Package: rust-nightly-std-wasm32v1-none
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 57348
-Filename: pool/tur/rust-nightly-std-wasm32v1-none_1.100.0-2026.08.24-nightly-0_all.deb
-Size: 12409320
-MD5sum: 84b8de1453b2d63923f13c75779ffbef
-SHA1: 735c92b4bedf77cd427385f03711c384c2dd0da2
-SHA256: 9f68953a03e4f422306304d274efb3936d031533ea8530cccac3fcad91aea962
-Homepage: https://www.rust-lang.org/
-Description: Rust std for target wasm32v1-none (nightly version)
-
-Package: rust-nightly-std-x86-64-linux-android
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 16424
-Filename: pool/tur/rust-nightly-std-x86-64-linux-android_1.100.0-2026.08.24-nightly-0_aarch64.deb
-Size: 3246588
-MD5sum: 7400ec1a2b423c623267d27cb52b871f
-SHA1: 33159b55114c3119597e103eff84bb9294c78ae5
-SHA256: 77026ad23c66a7a14add05c27c6b1d3a3c813ac1ee87dc71918da59657a46c7d
-Homepage: https://www.rust-lang.org/
-Description: Rust std for target x86_64-linux-android (nightly version)
-
-Package: rust-nightly-wasm32-unknown-unknown
-Version: 1.67.1-2023.02.27-nightly-0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 85472
-Depends: rustc-nightly (= 1.67.1-2023.02.27-nightly-0)
-Filename: pool/tur/rust-nightly-wasm32-unknown-unknown_1.67.1-2023.02.27-nightly-0_all.deb
-Size: 17715148
-MD5sum: 849705041666e7c36023ff02a220cbcd
-SHA1: fb3970540089924621e5ff22df246d732e47d27e
-SHA256: bb304fb5858e1fe217e0887b2055ad5cf7f6ae1a8747a135b6be70ef01f79498
-Homepage: https://www.rust-lang.org
-Description: rust std for wasm32-unknown-unknown target
-
 Package: rust-script
 Version: 0.36.0
 Architecture: aarch64
@@ -8215,73 +6289,6 @@ SHA1: 299579176bf9b31292122a7809ff5a449140c04f
 SHA256: 14fa10e72e49747b2f9159d49da1b5914bfbaa549ffabb74b4daeda907b494e2
 Homepage: https://rust-script.org/
 Description: Run Rust files and expressions as scripts without any setup or compilation step
-
-Package: rust-src-nightly
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 84288
-Filename: pool/tur/rust-src-nightly_1.100.0-2026.08.24-nightly-0_all.deb
-Size: 6247988
-MD5sum: 882a4099312f230e3d2f2816c37fa650
-SHA1: fa216c4cb0f8b5e01f9d720f7b3de2e1fd49bd17
-SHA256: b858d1ca1e9354ab238221688117f1f4a9d22522d6eebefdcd18e98a3338db1f
-Homepage: https://www.rust-lang.org/
-Description: Rust source code files (nightly version)
-
-Package: rustc-cranelift-codegen-aarch64-linux-android
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 14584
-Depends: rustc-nightly (= 1.100.0-2026.08.24-nightly-0)
-Filename: pool/tur/rustc-cranelift-codegen-aarch64-linux-android_1.100.0-2026.08.24-nightly-0_aarch64.deb
-Size: 2480412
-MD5sum: 507f9666e7bad07e0ec21e3746bf8197
-SHA1: 9052b17b129889ca273be7a88de9f38b95caf018
-SHA256: 3fecaa9d3d2f17abcf933bd038878f8164c423c6982c7f87334d56b4e43e44ca
-Homepage: https://www.rust-lang.org/
-Description: Rust cranelift codegen for target aarch64-linux-android (nightly version)
-
-Package: rustc-dev-nightly
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 316092
-Filename: pool/tur/rustc-dev-nightly_1.100.0-2026.08.24-nightly-0_aarch64.deb
-Size: 75132808
-MD5sum: c9e1eb3e9300d91d0564365701fa4369
-SHA1: 2d30e28d5ab0de9fea588d1f7be537f64b352ec0
-SHA256: f2c6d586cb684f82d488e576b16e2c6e4cbbe08e7ecaded3d5265c33362c6837
-Homepage: https://www.rust-lang.org/
-Description: Rust compiler development libs (nightly version)
-
-Package: rustc-nightly
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 680844
-Depends: clang, libandroid-execinfo, libc++, libllvm (<< 22), lld, openssl, zlib, rust-nightly-std-aarch64-linux-android
-Filename: pool/tur/rustc-nightly_1.100.0-2026.08.24-nightly-0_aarch64.deb
-Size: 136836992
-MD5sum: c8834872049c03fc02e2014d9fa9aea5
-SHA1: 1578f792a7d8f08e13890c31d40ef68c70cade41
-SHA256: 607c103e9ed258997192899fa5c8ee5d7918659c071f45633b5c8b3b57dd6a00
-Homepage: https://www.rust-lang.org/
-Description: Rust compiler and utilities (nightly version)
-
-Package: rustc-src-nightly
-Version: 1.100.0-2026.08.24-nightly-0
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 43728
-Filename: pool/tur/rustc-src-nightly_1.100.0-2026.08.24-nightly-0_all.deb
-Size: 5649492
-MD5sum: 17821a9218802c979a06f540190b38d0
-SHA1: 8c52d431ddcab5706197574c91bc685b4c456c56
-SHA256: 9f159afb516b80822221adfdf36c19ba6a2fdf8f73e5c5dfcb77dce695e11b5e
-Homepage: https://www.rust-lang.org/
-Description: Rust compiler source code files (nightly version)
 
 Package: rustcord
 Version: 0.4.67
@@ -8368,20 +6375,6 @@ SHA256: 5933dff52e5c9cd519fffba120cef5236b1a0ac513659670afa521e155d099af
 Homepage: https://www.ferzkopp.net/wordpress/2016/01/02/sdl_gfx-sdl2_gfx/
 Description: SDL-1.2 graphics drawing primitives, rotozoom and other supporting functions
 
-Package: sdl3-ttf
-Version: 3.2.2
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 344
-Depends: freetype, opengl, sdl3
-Filename: pool/tur/sdl3-ttf_3.2.2_aarch64.deb
-Size: 63480
-MD5sum: c01b269be5bc350e51c64955fb618fa9
-SHA1: f3c5c0a747ac1e300c879933a695b7c6413a7f7c
-SHA256: df83493af7af9a9ad516377e543670708ce94b4ee629f7bbe419f23cce625b65
-Homepage: https://github.com/libsdl-org/SDL_ttf
-Description: A library that allows you to use TrueType fonts in your SDL applications (version 3)
-
 Package: sdlpal
 Version: 2.0.2024.08.06
 Architecture: aarch64
@@ -8450,19 +6443,6 @@ SHA256: 4131faf4868e1fe8d33f598c345fa5822400d6580927f2ec135450787485d555
 Homepage: https://github.com/luanon404/android-webdrivers
 Description: Chromium-based android webdriver application used by seledroid.
 
-Package: sentinel
-Version: 2.0.7
-Architecture: aarch64
-Maintainer: @KhaledHani
-Installed-Size: 9260
-Filename: pool/tur/sentinel_2.0.7_aarch64.deb
-Size: 2566896
-MD5sum: 9b35bded582d0ba8b3b3560bb81318bc
-SHA1: 311abf3c92999089d504e6a769ba1bba2f74fb3c
-SHA256: 5e3a8be0028fdc210d2e2024cf3b8044a53ae9b0e36ce9de1deb2b17912fe27b
-Homepage: https://github.com/sentinel-cli/sentinel
-Description: Statically compiled, zero-dependency Git pre-commit secret detector
-
 Package: serein
 Version: 1.0.0-nightly.20261231.152-0
 Architecture: aarch64
@@ -8490,34 +6470,6 @@ SHA1: d5ca3d0c2159e7e2c9ca786d0f594ead5598f3fd
 SHA256: 75ceb5a56b771a1a2ab03ec1e7e8a99bb6666b8c374d30b082b9e911713354c7
 Homepage: https://shopify.github.io/shadowenv/
 Description: Reversible directory-local environment variable manipulations
-
-Package: shared-mime-info
-Version: 2.4-1
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 2592
-Depends: coreutils, glib, libxml2
-Filename: pool/tur/shared-mime-info_2.4-1_aarch64.deb
-Size: 268668
-MD5sum: ab015df593bec047c54c9c2b2974bf87
-SHA1: a4533b10c6ede572fa325a5a5878de6505c45d3f
-SHA256: 3d19c5b8bed2c4a9cb1c6a60ffb0d4715d697b8684c7eb624aaed4c5d0b79673
-Homepage: https://freedesktop.org/Software/shared-mime-info
-Description: Freedesktop.org Shared MIME Info
-
-Package: shark
-Version: 2.5.1.0-beta-0
-Architecture: all
-Maintainer: @E343IO
-Installed-Size: 18912
-Depends: curl, php, unzip, p7zip, ncurses-utils, proot, resolv-conf, sox, ffmpeg, dialog
-Filename: pool/tur/shark_2.5.1.0-beta-0_all.deb
-Size: 19242544
-MD5sum: 6e10ca9ea21ac2dc69a32883eb558d2b
-SHA1: 37bde0ca97602c15134412f5927c1429f7d8ac84
-SHA256: 9b17e7f12dada4b83b8623c0cdd8658faa2abe7a639e4c500c9f9fc7dc185e52
-Homepage: https://github.com/Bhaviktutorials/shark
-Description: 🦈Future Of Phishing With less delay!!🦈
 
 Package: sheets
 Version: 0.3.0
@@ -8962,20 +6914,6 @@ SHA1: db3801e64f04e4150cb3b49061fb70d8f3b6dd7f
 SHA256: 7a295d216398b1171b40ac32de946522e8854528603ffa5bc3d807c527dd945e
 Homepage: https://apps.gnome.org/Converter/
 Description: Convert and manipulate images easily (GTK4/libadwaita frontend to ImageMagick)
-
-Package: tabby
-Version: 0.32.0
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 116512
-Depends: graphviz, libc++, libopenblas, libsqlite
-Filename: pool/tur/tabby_0.32.0_aarch64.deb
-Size: 20812424
-MD5sum: 24d9d95fb41af58377fe12611aa7ae93
-SHA1: 0f63f0a84a70e6684ac5d624b833a9609909ad19
-SHA256: 7d8f01b46d05051c5527e1a28b53b4813db4e38d479ea3b1de02b9c3abd5107d
-Homepage: https://tabby.tabbyml.com/
-Description: Self-hosted AI coding assistant
 
 Package: tabbyml
 Version: 0.32.0
@@ -9453,21 +7391,6 @@ SHA256: 0eaa41a971fdb3e75398cdcb1943efad61181b3dcc3a0a8ddf1d541beee0c2e3
 Homepage: https://github.com/storytold/vectorcraft
 Description: An open-source, clean-room reimplementation of Adobe Illustrator in pure Rust
 
-Package: vhs
-Version: 0.11.0
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 23720
-Depends: ttyd, ffmpeg
-Suggests: chromium
-Filename: pool/tur/vhs_0.11.0_aarch64.deb
-Size: 6852504
-MD5sum: 637e8f4c1e54ae432b0bf65dfad5bda7
-SHA1: 6d64db851ee75b12e9bc01de29f6a16cdf8f0454
-SHA256: 02b65d329848f980fd9bd4f477ca6020aec792a2f584c0a472900359e1ef8b00
-Homepage: https://github.com/charmbracelet/vhs
-Description: Your CLI home video recorder
-
 Package: virglrenderer-android
 Version: 0.10.4
 Architecture: aarch64
@@ -9528,34 +7451,6 @@ SHA256: a618e3bd47191a6c4fa9ecdd13255c386dfdff339848ce122d03a082e8697643
 Homepage: https://git.sr.ht/~bitfehler/vomit
 Description: Utility to manage your local emails in Maildir++ format with IMAP synchronization support
 
-Package: vulkan-headers
-Version: 1.3.285
-Architecture: all
-Maintainer: @termux
-Installed-Size: 26944
-Filename: pool/tur/vulkan-headers_1.3.285_all.deb
-Size: 1338016
-MD5sum: af24c0b11e1ed7b8a65e41b00eb5f2a0
-SHA1: 9ccbb1c5f26874cc3387a283e56d209ab649819a
-SHA256: 71398cf4ffbca64cfab2b9e97b0606ff350ae05d9bd078b8bf00969f1765e212
-Homepage: https://github.com/KhronosGroup/Vulkan-Headers
-Description: Vulkan Header files and API registry
-
-Package: vulkan-loader-generic
-Version: 1.3.279
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 588
-Conflicts: vulkan-loader-android
-Provides: vulkan-loader-android
-Filename: pool/tur/vulkan-loader-generic_1.3.279_aarch64.deb
-Size: 109208
-MD5sum: 3c5e022c8846a2d3b4f796a19537abd8
-SHA1: 6e86e6c391bf7873b74fc3b22c59401354244a5e
-SHA256: b8004b7bf3f9405195b60b6f9a716e6276ac9fcd689e6277ddce3caae6923a78
-Homepage: https://github.com/KhronosGroup/Vulkan-Loader
-Description: Vulkan Loader
-
 Package: warmux
 Version: 11.04.1
 Architecture: aarch64
@@ -9569,20 +7464,6 @@ SHA1: 5ddfe5cda95542c8bd44f643016b88607982feee
 SHA256: 02b8870a25683a4d4e2e144eb4dde51c9e9922aa7f3fdb5a8bf2bc37c8138591
 Homepage: http://www.warmux.org
 Description: Worms-like game
-
-Package: wcslib-static
-Version: 8.2.2
-Architecture: aarch64
-Maintainer: @termux-user-repository
-Installed-Size: 1696
-Depends: wcslib (= 8.2.2)
-Filename: pool/tur/wcslib-static_8.2.2_aarch64.deb
-Size: 199848
-MD5sum: 33f8205a49826f2865fe8fc5ac459fb4
-SHA1: d3859b1e387cd7319154b8bc6d0c1a87497be621
-SHA256: b07b93a8ecf06895927e09e1b5076c9dd5474cff0344052c39624fb4c7753b5b
-Homepage: https://www.atnf.csiro.au/people/Mark.Calabretta/WCS/
-Description: Static libraries for wcslib
 
 Package: wesnoth-data
 Version: 1.18.8-1
@@ -9889,47 +7770,4 @@ SHA1: 1702dec494859811082ac9d52016bdd6fc13196e
 SHA256: 4046b0a2b00ef231b36c83c116dd9836847ec86a04fae311383164f9b3bae012
 Homepage: https://www.zerotier.com
 Description: Creates virtual Ethernet networks of almost unlimited size.
-
-Package: zlib-static
-Version: 1.3.1-1
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 136
-Depends: zlib (= 1.3.1-1)
-Filename: pool/tur/zlib-static_1.3.1-1_aarch64.deb
-Size: 34392
-MD5sum: 3c93dae7f3397b9855a9b7ed800bbdc5
-SHA1: 7f0c070674e2306f7127978de42316d44a4d8b37
-SHA256: b796ad20275a72cb869a22e18c91b77aca938547dc0cf3595c0113d150bbfa2e
-Homepage: https://www.zlib.net/
-Description: Static libraries for zlib
-
-Package: zlib
-Version: 1.3.1-1
-Architecture: aarch64
-Maintainer: @termux
-Installed-Size: 256
-Breaks: ndk-sysroot (<< 19b-3), zlib-dev
-Replaces: ndk-sysroot (<< 19b-3), zlib-dev
-Filename: pool/tur/zlib_1.3.1-1_aarch64.deb
-Size: 60116
-MD5sum: 51c2f50ba1852f0d9fe2eace5ed0c7e4
-SHA1: 343b6058aa3dd3d16927aca6973bab22423a74fa
-SHA256: 354368c63dbc33cbf97890abc6ecdc7b96b2c0b964c65e01a518292b817666aa
-Homepage: https://www.zlib.net/
-Description: Compression library implementing the deflate compression method found in gzip and PKZIP
-
-Package: zphisher
-Version: 2.3.2
-Architecture: all
-Maintainer: @termux-user-repository
-Installed-Size: 39440
-Depends: curl, php, unzip, ncurses-utils, proot, resolv-conf
-Filename: pool/tur/zphisher_2.3.2_all.deb
-Size: 10355972
-MD5sum: c5295ae0c875d784fbeb75f9df04eff5
-SHA1: 986fe6fcc49892b17bb51704393dd460cc66f025
-SHA256: 71cf76a2404f995ad3460d4d6e379873cbb2cd22e8d549c7d7b5fb2ef9475da9
-Homepage: https://github.com/htr-tech/zphisher
-Description: An automated phishing tool with 30+ templates
 
