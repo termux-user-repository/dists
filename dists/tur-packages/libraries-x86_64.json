@@ -10499,7 +10499,7 @@
       ]
     },
     "meli": {
-      "version": "0.8.13-1",
+      "version": "0.9.0",
       "architecture": "x86_64",
       "component": "tur",
       "provides": [],
@@ -10512,6 +10512,24 @@
         },
         {
           "soname": "libcurl.so",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libgmp.so",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libhogweed.so.6",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libnettle.so.8",
           "paths": [
             "lib"
           ]
