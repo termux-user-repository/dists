@@ -1,0 +1,45 @@
+{
+  "package": "ffplayout",
+  "version": "2.12.1",
+  "architecture": "i686",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libavcodec.so.63",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libavformat.so.63",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libavutil.so.61",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsrt.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libswresample.so.7",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libswscale.so.10",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

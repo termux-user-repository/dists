@@ -1645,16 +1645,16 @@ Homepage: https://ffmpeg.org
 Description: Tools and libraries to manipulate a wide range of multimedia formats and protocols
 
 Package: ffplayout
-Version: 1.1.1
+Version: 2.12.1
 Architecture: x86_64
 Maintainer: @termux-user-repository
-Installed-Size: 23688
-Depends: ffmpeg
-Filename: pool/tur/ffplayout_1.1.1_x86_64.deb
-Size: 7180568
-MD5sum: c62064aff4f7261fd5eea82157b08395
-SHA1: 076655c634fbce6dc5e12676643510ff82407822
-SHA256: 9cde1b4e1eeabf9d3f8b566c82335e551e637fe5ab7321541a8707e341d61f8e
+Installed-Size: 53085
+Depends: ffmpeg, libsrt
+Filename: pool/tur/ffplayout_2.12.1_x86_64.deb
+Size: 16430244
+MD5sum: bb03bbcbb1b65e4f7fddbc5b7f0ffd78
+SHA1: d612382869acd6cda4600a432e6d7589a30fc571
+SHA256: 15650cbd471e96f01fea11da6b6c490df092fb33f26631069e56fced797156e5
 Homepage: https://ffplayout.github.io
 Description: Rust and ffmpeg based playout
 

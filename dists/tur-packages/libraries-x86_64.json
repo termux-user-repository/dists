@@ -5741,11 +5741,48 @@
       ]
     },
     "ffplayout": {
-      "version": "1.1.1",
+      "version": "2.12.1",
       "architecture": "x86_64",
       "component": "tur",
       "provides": [],
-      "libraries": []
+      "libraries": [
+        {
+          "soname": "libavcodec.so.63",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libavformat.so.63",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libavutil.so.61",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libsrt.so",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libswresample.so.7",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libswscale.so.10",
+          "paths": [
+            "lib"
+          ]
+        }
+      ]
     },
     "figcraft": {
       "version": "0.21.0",
