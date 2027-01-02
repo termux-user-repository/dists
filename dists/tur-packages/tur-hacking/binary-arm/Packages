@@ -205,6 +205,20 @@ SHA256: 041e887357ceca81dc8cf5dcfbf129de23507462c6c9b29ce12471c4063d3a28
 Homepage: https://github.com/shekyan/slowhttptest
 Description: Application Layer DoS attack simulator
 
+Package: thc-hydra
+Version: 9.7-2
+Architecture: arm
+Maintainer: @termux-user-repository
+Installed-Size: 1501
+Depends: libgcrypt, libidn, libssh, ncurses, openssl, pcre2, zlib
+Filename: pool/tur-hacking/thc-hydra_9.7-2_arm.deb
+Size: 425620
+MD5sum: f47d57467bcba0b9052fd6eab4ee2665
+SHA1: 924244b621e0389c008dd747942205b9db74acfc
+SHA256: c060a14f2cbbfc729bae73779fe5a587b181da8321a1edc9c985759ddf5f4256
+Homepage: https://github.com/vanhauser-thc/thc-hydra
+Description: hydra
+
 Package: zaproxy
 Version: 2.17.0
 Architecture: all
