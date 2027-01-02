@@ -5258,58 +5258,58 @@ Homepage: https://www.dabeaz.com/ply/
 Description: Implementation of lex and yacc in Python
 
 Package: python-polars-runtime-32
-Version: 1.41.2-1
+Version: 2.2.0
 Architecture: aarch64
 Maintainer: @termux-user-repository
-Installed-Size: 196612
+Installed-Size: 162358
 Depends: python, python-pip
-Filename: pool/tur/python-polars-runtime-32_1.41.2-1_aarch64.deb
-Size: 28114316
-MD5sum: 802fcc35e6223e94748ff8561bbd62d8
-SHA1: 7aeeb35dc8d3a88329954272406bdc3fefb59f9d
-SHA256: 636ef55f7b292f54da05de0343e98b3e9c66e8fe997ecb2729f882b740c669ee
+Filename: pool/tur/python-polars-runtime-32_2.2.0_aarch64.deb
+Size: 29343476
+MD5sum: cff4352dc4a755cb65fe3950d83d10cd
+SHA1: 40f6ed2f7222d0a31778a0ad4915bdeafa96f4a9
+SHA256: 1d45f49db6250bc19f1363996a0fc6ec24cc3a2849f067108637dedf72aedf01
 Homepage: https://github.com/pola-rs/polars
 Description: Extremely fast Query Engine for DataFrames (runtime 32)
 
 Package: python-polars-runtime-64
-Version: 1.41.2-1
+Version: 2.2.0
 Architecture: aarch64
 Maintainer: @termux-user-repository
-Installed-Size: 195192
+Installed-Size: 162449
 Depends: python, python-pip
-Filename: pool/tur/python-polars-runtime-64_1.41.2-1_aarch64.deb
-Size: 27983424
-MD5sum: 48ad33d56660295910da45db5e5f9058
-SHA1: 480480828ce735c41786d4c58af407e9070e6783
-SHA256: 209a3f64f3d85054feba0e19e675d375411f4ab1c6fb9d7ba5d0e66a8c3760a6
+Filename: pool/tur/python-polars-runtime-64_2.2.0_aarch64.deb
+Size: 29357548
+MD5sum: 0afc136059f99ea09960ec7f0014887d
+SHA1: a3868ed13940731e39e2414e843348a7bc771a45
+SHA256: 05aa344b9be110b930cd4386c4b9e5be6a1dbf60a8abd9f054987c46484e9423
 Homepage: https://github.com/pola-rs/polars
 Description: Extremely fast Query Engine for DataFrames (runtime 64 for large dataset support)
 
 Package: python-polars-runtime-compat
-Version: 1.41.2-1
+Version: 2.2.0
 Architecture: aarch64
 Maintainer: @termux-user-repository
-Installed-Size: 195192
+Installed-Size: 162451
 Depends: python, python-pip
-Filename: pool/tur/python-polars-runtime-compat_1.41.2-1_aarch64.deb
-Size: 27976712
-MD5sum: bd4082780382568b44ee5e44d31b8a28
-SHA1: c438a92e8497b996bd38cf0cc97669d58d7233bb
-SHA256: 36211d8f72b78f346b6bce62f31b41e4638080eeb57d44ea74bfce252f16adfb
+Filename: pool/tur/python-polars-runtime-compat_2.2.0_aarch64.deb
+Size: 29359904
+MD5sum: 7f1a551fa87ed38ee8231075dfc3f01d
+SHA1: c9ecb9ee40854611c673ee48dc8979420ca3e0e0
+SHA256: 3efb3a2d6efad7564bcd77674c1d1260bdfa52c31568bd4eb56cedd340db4fe8
 Homepage: https://github.com/pola-rs/polars
 Description: Extremely fast Query Engine for DataFrames (runtime compat for older CPU compatibility)
 
 Package: python-polars
-Version: 1.41.2-1
+Version: 2.2.0
 Architecture: aarch64
 Maintainer: @termux-user-repository
-Installed-Size: 4760
+Installed-Size: 4985
 Depends: libc++, python, python-pip, python-polars-runtime-32 | python-polars-runtime-64 | python-polars-runtime-compat
-Filename: pool/tur/python-polars_1.41.2-1_aarch64.deb
-Size: 477212
-MD5sum: 54d00462b1c7c53861b13dce0c913e12
-SHA1: 27b3e77c4c079e1ef21d94f6b82465e979ecbb45
-SHA256: 483110a7f806f16bf61478a2a88f262abca7383baefc278e2897f6371ecea637
+Filename: pool/tur/python-polars_2.2.0_aarch64.deb
+Size: 607308
+MD5sum: e13254ee84865039fd4ca6d898e3de3d
+SHA1: 605cfa3944f7905f31290e98744794ab69c98df8
+SHA256: 3f357a86452353fb1bc5eef63dc28f2095c0d67dd040f0befc1753696336e793
 Homepage: https://github.com/pola-rs/polars
 Description: Dataframes powered by a multithreaded, vectorized query engine, written in Rust
 

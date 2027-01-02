@@ -15501,38 +15501,59 @@
       ]
     },
     "python-polars": {
-      "version": "1.41.2-1",
+      "version": "2.2.0",
       "architecture": "aarch64",
       "component": "tur",
       "provides": [],
       "libraries": []
     },
     "python-polars-runtime-32": {
-      "version": "1.41.2-1",
+      "version": "2.2.0",
       "architecture": "aarch64",
       "component": "tur",
       "provides": [
         "lib/python3.14/site-packages/_polars_runtime_32/_polars_runtime.abi3.so"
       ],
-      "libraries": []
+      "libraries": [
+        {
+          "soname": "libpython3.so",
+          "paths": [
+            "lib"
+          ]
+        }
+      ]
     },
     "python-polars-runtime-64": {
-      "version": "1.41.2-1",
+      "version": "2.2.0",
       "architecture": "aarch64",
       "component": "tur",
       "provides": [
         "lib/python3.14/site-packages/_polars_runtime_64/_polars_runtime.abi3.so"
       ],
-      "libraries": []
+      "libraries": [
+        {
+          "soname": "libpython3.so",
+          "paths": [
+            "lib"
+          ]
+        }
+      ]
     },
     "python-polars-runtime-compat": {
-      "version": "1.41.2-1",
+      "version": "2.2.0",
       "architecture": "aarch64",
       "component": "tur",
       "provides": [
         "lib/python3.14/site-packages/_polars_runtime_compat/_polars_runtime.abi3.so"
       ],
-      "libraries": []
+      "libraries": [
+        {
+          "soname": "libpython3.so",
+          "paths": [
+            "lib"
+          ]
+        }
+      ]
     },
     "python-pygame": {
       "version": "2.6.1-5",
