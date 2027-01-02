@@ -1,0 +1,36 @@
+{
+  "package": "php7.2-apache-pgsql",
+  "version": "7.2.34-3",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [
+    "opt/php7.2/lib/php-apache/pdo_pgsql.so",
+    "opt/php7.2/lib/php-apache/pgsql.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libpcre.so",
+      "paths": [
+        "libexec/apache2",
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libphp7.2.so",
+      "paths": [
+        "libexec/apache2",
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpq.so",
+      "paths": [
+        "libexec/apache2",
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    }
+  ]
+}
