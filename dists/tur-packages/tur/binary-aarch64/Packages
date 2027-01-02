@@ -2772,6 +2772,20 @@ SHA256: 9c36170064ae4e589f8749a66842d13e05a4a7e973fe9ffb92c840c81a8e47b5
 Homepage: https://github.com/ximimoments/katifetch
 Description: A cross-platform system information tool written in Bash
 
+Package: kchess
+Version: 2026.12.2
+Architecture: aarch64
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 138020
+Depends: alsa-lib, alsa-plugins, fontconfig, freetype, libc++, libwayland, libx11, libxcb, libxkbcommon, pulseaudio, stockfish, vulkan-loader, xdg-utils
+Filename: pool/tur/kchess_2026.12.2_aarch64.deb
+Size: 42974832
+MD5sum: 80b1cc8acca52b9f0bb7a4b48e741c02
+SHA1: 8834209aacbcfda64e39fcbd4faf80df7bb58382
+SHA256: 7b82e6731d50c8bffda8fc0a02fd46323cf510ec3b8ed73357cb9965debe98f5
+Homepage: https://github.com/ketansingrole/KChess
+Description: Chess app with Stockfish analysis, Lichess play and puzzles
+
 Package: keyfinder-cli
 Version: 1.1.5
 Architecture: aarch64
@@ -6319,17 +6333,17 @@ Homepage: https://rust-script.org/
 Description: Run Rust files and expressions as scripts without any setup or compilation step
 
 Package: rustcord
-Version: 0.4.67
+Version: 0.4.67-1
 Architecture: aarch64
 Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
 Installed-Size: 77980
-Depends: alsa-lib, dbus, gdk-pixbuf, glib, gst-plugins-base, gstreamer, gtk3, libc++, libcairo, libglvnd, libsoup3, libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, pango, pulseaudio, webkit2gtk-4.1
+Depends: alsa-lib, alsa-plugins, dbus, gdk-pixbuf, glib, gst-plugins-base, gstreamer, gtk3, libc++, libcairo, libglvnd, libsoup3, libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, pango, pulseaudio, webkit2gtk-4.1
 Recommends: gst-libav, gst-plugins-bad, gst-plugins-good
-Filename: pool/tur/rustcord_0.4.67_aarch64.deb
-Size: 24082788
-MD5sum: b4186a4c0ce42a28a513146c214b9762
-SHA1: 543d49e7c007e7a0eec3cb2a8c31b8872c6a6c6f
-SHA256: fde665ee3663579b985e2301bed1196bfbb856fe34f9defd33d18ad95f909e07
+Filename: pool/tur/rustcord_0.4.67-1_aarch64.deb
+Size: 24080316
+MD5sum: 02ab4a6b9176adf230df4e6d1db2c94c
+SHA1: af483a09cb68ce9417a4429167718ef0b5e1148c
+SHA256: 2a690312ceb112e2e4b6c08923a3b976b4c116b8b43bfc734beb1fd8952973f8
 Homepage: https://github.com/VRonGitHub/RustCord
 Description: Lightweight native Discord client written in Rust
 

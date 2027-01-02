@@ -2457,6 +2457,20 @@ SHA256: 9c36170064ae4e589f8749a66842d13e05a4a7e973fe9ffb92c840c81a8e47b5
 Homepage: https://github.com/ximimoments/katifetch
 Description: A cross-platform system information tool written in Bash
 
+Package: kchess
+Version: 2026.12.2
+Architecture: arm
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 113531
+Depends: alsa-lib, alsa-plugins, fontconfig, freetype, libc++, libwayland, libx11, libxcb, libxkbcommon, pulseaudio, stockfish, vulkan-loader, xdg-utils
+Filename: pool/tur/kchess_2026.12.2_arm.deb
+Size: 45853300
+MD5sum: 06354659fdfc7133f5bc3f3073fb43e4
+SHA1: df36f756b918b492840656f55f606681ccf55cf5
+SHA256: 55628ec27230a6d55832264e6d1db843ae1bee55cc5186b401aac6e76e548985
+Homepage: https://github.com/ketansingrole/KChess
+Description: Chess app with Stockfish analysis, Lichess play and puzzles
+
 Package: keyfinder-cli
 Version: 1.1.5
 Architecture: arm
@@ -6011,17 +6025,17 @@ Homepage: https://rust-script.org/
 Description: Run Rust files and expressions as scripts without any setup or compilation step
 
 Package: rustcord
-Version: 0.4.67
+Version: 0.4.67-1
 Architecture: arm
 Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
 Installed-Size: 56892
-Depends: alsa-lib, dbus, gdk-pixbuf, glib, gst-plugins-base, gstreamer, gtk3, libc++, libcairo, libglvnd, libsoup3, libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, pango, pulseaudio, webkit2gtk-4.1
+Depends: alsa-lib, alsa-plugins, dbus, gdk-pixbuf, glib, gst-plugins-base, gstreamer, gtk3, libc++, libcairo, libglvnd, libsoup3, libwayland, libx11, libxcb, libxcursor, libxi, libxkbcommon, libxrandr, pango, pulseaudio, webkit2gtk-4.1
 Recommends: gst-libav, gst-plugins-bad, gst-plugins-good
-Filename: pool/tur/rustcord_0.4.67_arm.deb
-Size: 24742376
-MD5sum: 036fc6a390fc2f2339b2b5b34907804f
-SHA1: 8aeb1b5a99f733721a0604aec95853f7cca50ad2
-SHA256: 360b071b26a668d499f65a0cdf4e010e4a5b31c13f63918fb5d3fb7709a6a261
+Filename: pool/tur/rustcord_0.4.67-1_arm.deb
+Size: 24734412
+MD5sum: 4c7e79120aa3d0bfd79f15b264d8544b
+SHA1: 084477f059bc04aa262ac525b6b2637a01464f8a
+SHA256: ad5a073b66b1379da51329021ef37557866cfc8ecc04abfe4364e7f4ec84bfba
 Homepage: https://github.com/VRonGitHub/RustCord
 Description: Lightweight native Discord client written in Rust
 

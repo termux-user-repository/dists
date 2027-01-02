@@ -8434,6 +8434,44 @@
         }
       ]
     },
+    "kchess": {
+      "version": "2026.12.2",
+      "architecture": "x86_64",
+      "component": "tur",
+      "provides": [],
+      "libraries": [
+        {
+          "soname": "libasound.so",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libc++_shared.so",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libxcb.so",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libxkbcommon-x11.so",
+          "paths": [
+            "lib"
+          ]
+        },
+        {
+          "soname": "libxkbcommon.so",
+          "paths": [
+            "lib"
+          ]
+        }
+      ]
+    },
     "keyfinder-cli": {
       "version": "1.1.5",
       "architecture": "x86_64",
