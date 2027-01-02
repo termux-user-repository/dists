@@ -1,0 +1,33 @@
+{
+  "package": "7kaa",
+  "version": "2.15.6",
+  "architecture": "x86_64",
+  "component": "tur",
+  "provides": [],
+  "libraries": [
+    {
+      "soname": "libSDL2-2.0.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libandroid-glob.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libc++_shared.so",
+      "paths": [
+        "lib"
+      ]
+    },
+    {
+      "soname": "libopenal.so",
+      "paths": [
+        "lib"
+      ]
+    }
+  ]
+}

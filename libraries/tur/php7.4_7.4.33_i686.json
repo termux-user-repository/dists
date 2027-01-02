@@ -1,13 +1,10 @@
 {
-  "package": "php7.2",
-  "version": "7.2.34-2",
+  "package": "php7.4",
+  "version": "7.4.33",
   "architecture": "i686",
   "component": "tur",
   "provides": [
-    "lib/php/opcache.so",
-    "lib/php/pdo_pgsql.so",
-    "lib/php/pgsql.so",
-    "libexec/apache2/libphp7.so"
+    "opt/php7.4/lib/php/opcache.so"
   ],
   "libraries": [
     {
@@ -18,14 +15,7 @@
       ]
     },
     {
-      "soname": "libapr-1.so",
-      "paths": [
-        "lib/openssl-1.1",
-        "lib"
-      ]
-    },
-    {
-      "soname": "libaprutil-1.so",
+      "soname": "libandroid-support.so",
       "paths": [
         "lib/openssl-1.1",
         "lib"
@@ -39,7 +29,7 @@
       ]
     },
     {
-      "soname": "libcrypt.so",
+      "soname": "libc++_shared.so",
       "paths": [
         "lib/openssl-1.1",
         "lib"
@@ -60,7 +50,14 @@
       ]
     },
     {
-      "soname": "libfreetype.so",
+      "soname": "libexslt.so",
+      "paths": [
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libffi.so",
       "paths": [
         "lib/openssl-1.1",
         "lib"
@@ -74,6 +71,13 @@
       ]
     },
     {
+      "soname": "libgmp.so",
+      "paths": [
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
       "soname": "libiconv.so",
       "paths": [
         "lib/openssl-1.1",
@@ -81,42 +85,35 @@
       ]
     },
     {
-      "soname": "libicudata.so.78",
+      "soname": "libicui18n.so.79",
       "paths": [
         "lib/openssl-1.1",
         "lib"
       ]
     },
     {
-      "soname": "libicuuc.so.78",
+      "soname": "libicuio.so.79",
       "paths": [
         "lib/openssl-1.1",
         "lib"
       ]
     },
     {
-      "soname": "libncursesw.so.6",
+      "soname": "libicuuc.so.79",
       "paths": [
         "lib/openssl-1.1",
         "lib"
       ]
     },
     {
-      "soname": "libpcre.so",
+      "soname": "libonig.so",
       "paths": [
         "lib/openssl-1.1",
         "lib"
       ]
     },
     {
-      "soname": "libpng16.so",
-      "paths": [
-        "lib/openssl-1.1",
-        "lib"
-      ]
-    },
-    {
-      "soname": "libpq.so",
+      "soname": "libpcre2-8.so",
       "paths": [
         "lib/openssl-1.1",
         "lib"
@@ -130,7 +127,28 @@
       ]
     },
     {
+      "soname": "libresolv_wrapper.so",
+      "paths": [
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libsqlite3.so",
+      "paths": [
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
       "soname": "libssl.so.1.1",
+      "paths": [
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libtidy.so",
       "paths": [
         "lib/openssl-1.1",
         "lib"
@@ -144,7 +162,21 @@
       ]
     },
     {
+      "soname": "libxslt.so",
+      "paths": [
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
       "soname": "libz.so.1",
+      "paths": [
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libzip.so",
       "paths": [
         "lib/openssl-1.1",
         "lib"

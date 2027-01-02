@@ -1,31 +1,12 @@
 {
-  "package": "php7.2",
-  "version": "7.2.34-2",
-  "architecture": "arm",
+  "package": "php7.2-fpm",
+  "version": "7.2.34-3",
+  "architecture": "aarch64",
   "component": "tur",
-  "provides": [
-    "lib/php/opcache.so",
-    "lib/php/pdo_pgsql.so",
-    "lib/php/pgsql.so",
-    "libexec/apache2/libphp7.so"
-  ],
+  "provides": [],
   "libraries": [
     {
       "soname": "libandroid-glob.so",
-      "paths": [
-        "lib/openssl-1.1",
-        "lib"
-      ]
-    },
-    {
-      "soname": "libapr-1.so",
-      "paths": [
-        "lib/openssl-1.1",
-        "lib"
-      ]
-    },
-    {
-      "soname": "libaprutil-1.so",
       "paths": [
         "lib/openssl-1.1",
         "lib"
@@ -39,7 +20,7 @@
       ]
     },
     {
-      "soname": "libcrypt.so",
+      "soname": "libc++_shared.so",
       "paths": [
         "lib/openssl-1.1",
         "lib"
@@ -60,13 +41,6 @@
       ]
     },
     {
-      "soname": "libfreetype.so",
-      "paths": [
-        "lib/openssl-1.1",
-        "lib"
-      ]
-    },
-    {
       "soname": "libgd.so",
       "paths": [
         "lib/openssl-1.1",
@@ -81,21 +55,21 @@
       ]
     },
     {
-      "soname": "libicudata.so.78",
+      "soname": "libicui18n.so.79",
       "paths": [
         "lib/openssl-1.1",
         "lib"
       ]
     },
     {
-      "soname": "libicuuc.so.78",
+      "soname": "libicuio.so.79",
       "paths": [
         "lib/openssl-1.1",
         "lib"
       ]
     },
     {
-      "soname": "libncursesw.so.6",
+      "soname": "libicuuc.so.79",
       "paths": [
         "lib/openssl-1.1",
         "lib"
@@ -109,21 +83,14 @@
       ]
     },
     {
-      "soname": "libpng16.so",
-      "paths": [
-        "lib/openssl-1.1",
-        "lib"
-      ]
-    },
-    {
-      "soname": "libpq.so",
-      "paths": [
-        "lib/openssl-1.1",
-        "lib"
-      ]
-    },
-    {
       "soname": "libreadline.so.8",
+      "paths": [
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libresolv_wrapper.so",
       "paths": [
         "lib/openssl-1.1",
         "lib"

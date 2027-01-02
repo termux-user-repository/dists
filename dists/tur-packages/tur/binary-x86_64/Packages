@@ -52,6 +52,33 @@ SHA256: f29ae23e146e8cc9ff7c5bea5a9c27e64192c20ab0502c341326af5d4b3b016f
 Homepage: https://tass64.sourceforge.net/
 Description: Cross (turbo) assembler targeting the MOS 65xx series of micro processors
 
+Package: 7kaa-data
+Version: 2.15.6
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 104436
+Filename: pool/tur/7kaa-data_2.15.6_all.deb
+Size: 30845304
+MD5sum: 5d15a6184e5a8dfaf46796544c88e001
+SHA1: ba5053f10845aa2445372c70f696a733dbf1a675
+SHA256: 05ca33bb7f59293f958b0273494d484471e7505be7c0f90a225e66a8c98cbf7e
+Homepage: https://www.7kfans.com/
+Description: Data files for Seven Kingdoms: Ancient Adversaries
+
+Package: 7kaa
+Version: 2.15.6
+Architecture: x86_64
+Maintainer: @IntinteDAO
+Installed-Size: 1484
+Depends: 7kaa-data, libandroid-glob, libc++, libcurl, libenet, openal-soft, sdl2 | sdl2-compat
+Filename: pool/tur/7kaa_2.15.6_x86_64.deb
+Size: 590952
+MD5sum: e3d5e2415144f8c9387ccb903b9f64d6
+SHA1: 012e8be74aba9b9d6c402c42432a2ca345b94a1e
+SHA256: f7ed9bde59852a0e6f2f109983048c532a079ac0e6fece292e2a67085031dc80
+Homepage: https://www.7kfans.com/
+Description: Seven Kingdoms: Ancient Adversaries real-time strategy game
+
 Package: a4
 Version: 2.0
 Architecture: x86_64

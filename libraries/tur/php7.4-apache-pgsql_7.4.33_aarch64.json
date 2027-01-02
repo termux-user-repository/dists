@@ -1,0 +1,44 @@
+{
+  "package": "php7.4-apache-pgsql",
+  "version": "7.4.33",
+  "architecture": "aarch64",
+  "component": "tur",
+  "provides": [
+    "opt/php7.4/lib/php-apache/pdo_pgsql.so",
+    "opt/php7.4/lib/php-apache/pgsql.so"
+  ],
+  "libraries": [
+    {
+      "soname": "libandroid-support.so",
+      "paths": [
+        "libexec/apache2",
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpcre2-8.so",
+      "paths": [
+        "libexec/apache2",
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libphp7.4.so",
+      "paths": [
+        "libexec/apache2",
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    },
+    {
+      "soname": "libpq.so",
+      "paths": [
+        "libexec/apache2",
+        "lib/openssl-1.1",
+        "lib"
+      ]
+    }
+  ]
+}

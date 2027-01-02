@@ -52,6 +52,33 @@ SHA256: 3fa2f012fe71ed20e2fa1f61e4fbda46d6ab4a90cf06cd2d78292137fd0af0bd
 Homepage: https://tass64.sourceforge.net/
 Description: Cross (turbo) assembler targeting the MOS 65xx series of micro processors
 
+Package: 7kaa-data
+Version: 2.15.6
+Architecture: all
+Maintainer: @IntinteDAO
+Installed-Size: 104436
+Filename: pool/tur/7kaa-data_2.15.6_all.deb
+Size: 30845304
+MD5sum: 5d15a6184e5a8dfaf46796544c88e001
+SHA1: ba5053f10845aa2445372c70f696a733dbf1a675
+SHA256: 05ca33bb7f59293f958b0273494d484471e7505be7c0f90a225e66a8c98cbf7e
+Homepage: https://www.7kfans.com/
+Description: Data files for Seven Kingdoms: Ancient Adversaries
+
+Package: 7kaa
+Version: 2.15.6
+Architecture: i686
+Maintainer: @IntinteDAO
+Installed-Size: 1588
+Depends: 7kaa-data, libandroid-glob, libc++, libcurl, libenet, openal-soft, sdl2 | sdl2-compat
+Filename: pool/tur/7kaa_2.15.6_i686.deb
+Size: 583140
+MD5sum: 9f744f4df71e8b5783f8abf25a18952d
+SHA1: 2934b5105a91c0e692d14a989d4115f80c4eb28c
+SHA256: a4f2bcd04e40e2f9cd87311caad5afdc9f70cd1e223bfc2fb9aeb740c8a999ab
+Homepage: https://www.7kfans.com/
+Description: Seven Kingdoms: Ancient Adversaries real-time strategy game
+
 Package: a4
 Version: 2.0
 Architecture: i686
@@ -4052,21 +4079,145 @@ SHA256: 6a01d2d2cdddf0dd89e41438e812862155ced742bb5a0e4085c80d6ba6b87801
 Homepage: https://php.net
 Description: PostgreSQL modules for PHP
 
-Package: php7.2
-Version: 7.2.34-2
+Package: php7.2-apache-pgsql
+Version: 7.2.34-3
 Architecture: i686
 Maintainer: @termux-user-repository
-Installed-Size: 69872
-Depends: libandroid-glob, libxml2, liblzma, openssl-1.1, pcre, libbz2, libcrypt, libcurl, libgd, readline, freetype, postgresql, apache2
-Conflicts: php, php7
-Replaces: php, php7
-Filename: pool/tur/php7.2_7.2.34-2_i686.deb
-Size: 14302400
-MD5sum: b25bc42cb9e178f5c3c16b6b2d575883
-SHA1: 17177f7112f54e57c98d675040dee1c80cf8deab
-SHA256: 9efd636043e45ee8ff3b513abd452710d0eace977234e99855ce59cfcc4bdb00
+Installed-Size: 180
+Depends: php7.2-apache, postgresql, php7.2 (= 7.2.34-3)
+Filename: pool/tur/php7.2-apache-pgsql_7.2.34-3_i686.deb
+Size: 49824
+MD5sum: a851a5c257854ef153111a183221ecdb
+SHA1: 4340383944122220c19dfca48eb57313f798ba35
+SHA256: 4333def461675f2727376654c35d2b39ddbd4df51ef06a76362b9bb2a275132c
 Homepage: https://php.net
-Description: Server-side, HTML-embedded scripting language
+Description: PostgreSQL modules for PHP 7.2/Apache
+
+Package: php7.2-apache
+Version: 7.2.34-3
+Architecture: i686
+Maintainer: @termux-user-repository
+Installed-Size: 12904
+Depends: apache2, apr-util, php7.2 (= 7.2.34-3)
+Filename: pool/tur/php7.2-apache_7.2.34-3_i686.deb
+Size: 2779660
+MD5sum: 6bbe8e5dfdc4fb6b490c8ccdd7b6ec7a
+SHA1: 780918e0a670d566caf4794a3752a1d29ed9a356
+SHA256: a7cb369405c736c3147b5b9eb7804e30c8300ec801ed6f8b8ef016f103c34d24
+Homepage: https://php.net
+Description: Apache 2.0 Handler module for PHP 7.2
+
+Package: php7.2-fpm
+Version: 7.2.34-3
+Architecture: i686
+Maintainer: @termux-user-repository
+Installed-Size: 13809
+Depends: php7.2 (= 7.2.34-3)
+Filename: pool/tur/php7.2-fpm_7.2.34-3_i686.deb
+Size: 3019724
+MD5sum: da2bb793fca2efda8b1b2e117d9c21ee
+SHA1: 0b584161bf1083f665160902ada1783a6cef5f31
+SHA256: 26337340c2e45ed0f0e9b2de0f6e01709831b6fde1fc8edca43323ec3ac616ec
+Homepage: https://php.net
+Description: FastCGI Process Manager for PHP 7.2
+
+Package: php7.2-pgsql
+Version: 7.2.34-3
+Architecture: i686
+Maintainer: @termux-user-repository
+Installed-Size: 168
+Depends: postgresql, php7.2 (= 7.2.34-3)
+Filename: pool/tur/php7.2-pgsql_7.2.34-3_i686.deb
+Size: 49684
+MD5sum: 8f2f4523af8d40927f6cbc78c87ca397
+SHA1: 56dca8e2a2b652a0771eb316612d085717f3af6c
+SHA256: 96551df3e1414c29dc1c0792850bfe4bd92b1829562c0f884aa6b639cb054124
+Homepage: https://php.net
+Description: PostgreSQL modules for PHP 7.2
+
+Package: php7.2
+Version: 7.2.34-3
+Architecture: i686
+Maintainer: @termux-user-repository
+Installed-Size: 47798
+Depends: freetype, libandroid-glob, libbz2, libc++, libcrypt, libcurl, libgd, libiconv, libicu, liblzma, libresolv-wrapper, libxml2, openssl-1.1, pcre, readline, zlib
+Filename: pool/tur/php7.2_7.2.34-3_i686.deb
+Size: 9802140
+MD5sum: 9b29e8ffb38a22582a2ec742924a69c6
+SHA1: 985f0caaac5a8ad87036b20c7c25c51fedeced22
+SHA256: 442394279bc488f26544cf201f8d29d0812a04a76a1f033ee8a825094dd24836
+Homepage: https://php.net
+Description: Server-side, HTML-embedded scripting language (version 7.2)
+
+Package: php7.4-apache-pgsql
+Version: 7.4.33
+Architecture: i686
+Maintainer: @termux-user-repository
+Installed-Size: 176
+Depends: php7.4-apache, postgresql, php7.4 (= 7.4.33)
+Filename: pool/tur/php7.4-apache-pgsql_7.4.33_i686.deb
+Size: 49224
+MD5sum: d94c13c0d0923568dbda24154618e8a2
+SHA1: 17c0f8894ec14067dc32c0f4cccde4bac1657447
+SHA256: e125d2cad4127cab941efeea777873f65433d28d5db63e5c3208b377e0ab00d3
+Homepage: https://php.net
+Description: PostgreSQL modules for PHP 7.4/Apache
+
+Package: php7.4-apache
+Version: 7.4.33
+Architecture: i686
+Maintainer: @termux-user-repository
+Installed-Size: 12220
+Depends: apache2, apr-util, php7.4 (= 7.4.33)
+Filename: pool/tur/php7.4-apache_7.4.33_i686.deb
+Size: 2369148
+MD5sum: 01a9ab8a7588a609d4fced514f78f01b
+SHA1: 060e306a425b55ae1e7bf39c4026281b0e6fbb3c
+SHA256: 1b9e471ff46cbc9fc389aeb7964a79949e76517b1766174534a4176256b9581c
+Homepage: https://php.net
+Description: Apache 2.0 Handler module for PHP 7.4
+
+Package: php7.4-fpm
+Version: 7.4.33
+Architecture: i686
+Maintainer: @termux-user-repository
+Installed-Size: 13025
+Depends: php7.4 (= 7.4.33)
+Filename: pool/tur/php7.4-fpm_7.4.33_i686.deb
+Size: 2584068
+MD5sum: 40bf9a311456dde092e7ad210c1523f7
+SHA1: 4407499f5c26a7208b9f619739f0e6e6180396b5
+SHA256: bf282748b23befe8ac64170919e2a48e860fd4abb28e87ac77c172ae7a456ad4
+Homepage: https://php.net
+Description: FastCGI Process Manager for PHP 7.4
+
+Package: php7.4-pgsql
+Version: 7.4.33
+Architecture: i686
+Maintainer: @termux-user-repository
+Installed-Size: 164
+Depends: postgresql, php7.4 (= 7.4.33)
+Filename: pool/tur/php7.4-pgsql_7.4.33_i686.deb
+Size: 49116
+MD5sum: 61a78d0d3a1402557d3f434055067a8c
+SHA1: 2908b03bcb5d7a38db6d0a029313b8a04ed533a5
+SHA256: 64b5e15f2d39a300b6473520cb96c1391b7d44b284655dccfcdb459600f38fe5
+Homepage: https://php.net
+Description: PostgreSQL modules for PHP 7.4
+
+Package: php7.4
+Version: 7.4.33
+Architecture: i686
+Maintainer: @termux-user-repository
+Installed-Size: 44765
+Depends: freetype, libandroid-glob, libandroid-support, libbz2, libc++, libcrypt, libcurl, libffi, libgd, libgmp, libiconv, libicu, liblzma, libresolv-wrapper, libsqlite, libxml2, libxslt, libzip, oniguruma, openssl-1.1, pcre2, readline, tidy, zlib
+Filename: pool/tur/php7.4_7.4.33_i686.deb
+Size: 8380332
+MD5sum: 4a64403de3060b57d4a4bbedd2e69c38
+SHA1: b91edc0c5a93d95e23ce2f4c4eb3181bf3accc4b
+SHA256: d6667b87d079b09632e9de2aa0d53f504dc9108b37579872e3747b4bc0d24567
+Homepage: https://php.net
+Description: Server-side, HTML-embedded scripting language (version 7.4)
 
 Package: php7
 Version: 7.4.33-5
