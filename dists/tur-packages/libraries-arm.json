@@ -13519,10 +13519,12 @@
       ]
     },
     "python-tls-client": {
-      "version": "1.0.1-4",
+      "version": "2.0.0",
       "architecture": "arm",
       "component": "tur",
-      "provides": [],
+      "provides": [
+        "lib/python3.14/site-packages/tls_client/dependencies/tls-client-android-arm.so"
+      ],
       "libraries": []
     },
     "python-tokenizers": {
